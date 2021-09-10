@@ -1,0 +1,30 @@
+Welcome to the SPOT wiki! Here you will find all the documentation you need to get started at the Spacecraft Robotics and Control Laboratory. As an alumni of the facility, I sincerely hope you find this repository and Wiki to be helpful as you conduct research for your Master's or PhD. Here are the sections of the Wiki in it's current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
+
+## General Information
+* [Frequently Asked Questions](https://github.com/Carleton-SRCL/SPOT/wiki/Frequently-Asked-Questions)
+* [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
+* [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
+* [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
+* [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
+
+## Getting Started
+* [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
+* [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
+* [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
+* [Setting up the Laboratory for an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
+
+## Using the Software
+* [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
+
+## Worked Examples
+* [Example #1: Constant Angular Rate](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #2: Circular Trajectory](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #3: Running at a High Sampling Rate](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #4: Lyapunov Tracking](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #5: Lyapunov Docking](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #6: Simple Adaptive Control](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #7: Optimal Trajectory Tracking for a Robot Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #8: L1 Adaptive Control](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Example #9: Optimized Simple Adaptive Control](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+
