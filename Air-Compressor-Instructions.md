@@ -4,7 +4,7 @@ Disconnecting an air tank while the system is pressurized will cause injury.
 
 There are 4 places where air can escape, as seen on the diagram (A,B, C, and D) [KIRK, IMAGE MISSING!!)
 
-## The instructions
+## The Instructions
 1. Plug in the air tank (D -> tank). It is only safe to disconnect the air tank when the entire system is depressurized.
 2. Ensure A is open
 3. Open B
