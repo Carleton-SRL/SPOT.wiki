@@ -36,4 +36,10 @@ The LED positions, mass, and thruster locations must be correctly modified in yo
 
 * Navigate to your working folder and open _Run_Initializer.m_.
 * Scroll to approximately line 156 (labelled *Load any required required data).
+* Change the parameter _model_param_ so that mass is equal to what was measured.
+* Change the parameter _thruster_dist2CG_XXX_ to match the output of the script.
+* Navigate to \SPOT\Custom_Library\PhaseSpase_Cameras\PHASESPACE\src\ and open _phasespace_functions.cpp_.
+* Native to line 40, which contains the strings defining the positions of each LED relative to the COM. 
+* Change the values to match the output of the script (unless significant weight was added, these should not change much, and the signs should not flip).
 
+![Tracker ID Code](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/tracker_id_code.png)
