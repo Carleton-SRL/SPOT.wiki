@@ -1,9 +1,14 @@
+# Introduction
+
 To ensure any simulations of the platforms is representative of the experiment, it is important that the mass properties be correct. Generally, this step only needs to be completed when there is a significant weight change to the platform (for example, adding the robotic manipulator with a heavy gripper attachment). The mass properties that are required for an accurate simulation are:
 
 * Spacecraft mass
 * Spacecraft center of mass
-* Spacecraft inertia
 * Phasespace LED positions relative to the center of mass
+* Thruster locations relative to center of mass
+* Spacecraft inertia
+
+# Center of Mass, LED Locations, and Thruster Locations
 
 The measurement of mass and the center of mass can be performed using the three point method. This technique requires three scales in the following configuration:
 
@@ -23,7 +28,7 @@ Where A, B, and C are the force readings at each corner (or in this case, the sc
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LED_pos_for_com.png)
 
-From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A script has been prepared and it located here. The script will print the following information:
+From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A [script]() has been prepared and it located here. The script will print the following information:
 
 ![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_script_output.png)
 
@@ -43,3 +48,5 @@ The LED positions, mass, and thruster locations must be correctly modified in yo
 * Change the values to match the output of the script (unless significant weight was added, these should not change much, and the signs should not flip).
 
 ![Tracker ID Code](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/tracker_id_code.png)
+
+It is important to note that the 
