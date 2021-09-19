@@ -62,7 +62,9 @@ When you want to run an experiment, you must deploy the code to each platform se
 * Set the device address according to the platform to which you are deploying code:
 
 RED: 192.168.0.100
+
 BLACK: 192.168.0.101
+
 BLUE: 192.168.0.102
 
 * Ensure the username is "pi" and the password is "raspberry".
@@ -83,24 +85,24 @@ At this point you should be ready to deploy the code. Under the main "Hardware" 
 
     runModel(RED,** MODEL NAME **); % Run Model
 
-BLACK = raspberrypi('192.168.0.101','pi','raspberry');
+    BLACK = raspberrypi('192.168.0.101','pi','raspberry');
 
-if isModelRunning(BLACK ,'FloatPlatform') == true
+    if isModelRunning(BLACK ,'FloatPlatform') == true
 
-    stopModel(BLACK ,'FloatPlatform');   
+        stopModel(BLACK ,'FloatPlatform');   
 
-end  
+    end  
 
-runModel(BLACK ,** MODEL NAME **); % Run Model
+    runModel(BLACK ,** MODEL NAME **); % Run Model
 
 To stop the models, use the following code:
 
-stopModel(RED ,** MODEL NAME **); 
+    stopModel(RED ,** MODEL NAME **); 
 
-stopModel(BLACK ,** MODEL NAME **); 
+    stopModel(BLACK ,** MODEL NAME **); 
 
 To retrieve data from the Raspberry Pi, use the following function:
 
-getFile(RED,['./ExperimentSoftware/' **MODEL NAME** '*.mat']);
+    getFile(RED,['./ExperimentSoftware/' **MODEL NAME** '*.mat']);
                     
 
