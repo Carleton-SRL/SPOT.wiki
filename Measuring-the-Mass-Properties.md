@@ -8,3 +8,7 @@ To ensure any simulations of the platforms is representative of the experiment, 
 The measurement of mass and the center of mass can be performed using the three point method. This technique requires three scales in the following configuration:
 
 ![Configuration for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/config_for_com.png)
+
+A free-body diagram for this configuration would take the form:
+
+![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fbd_for_com.png)
