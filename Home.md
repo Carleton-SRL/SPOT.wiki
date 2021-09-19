@@ -6,7 +6,6 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
-* [SRCL Shared Photos + Videos](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
