@@ -4,7 +4,7 @@ Disconnecting an air tank while the system is pressurized will cause injury.
 
 There are 4 places where air can escape, as seen on the diagram (A,B, C, and D)
 
-![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/compressor_diagram.jpg)
+![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Compressor_diagram.jpg)
 
 ## The Instructions
 1. Plug in the air tank (D -> tank). It is only safe to disconnect the air tank when the entire system is depressurized.
