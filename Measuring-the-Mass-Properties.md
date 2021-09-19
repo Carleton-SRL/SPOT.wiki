@@ -20,9 +20,9 @@ A free-body diagram (FBD) for this configuration would take the form:
 
 From this FBD, the following equations can be derived by taking the moments about A:
 
-_x = (B+C) E W <sup>-1<sup>_
+![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28B&plus;C%29E%29%7D%7BW%7D)
 
-_y = (C-B) D (2W) <sup>-1<sup>_
+![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28C-B%29D%7D%7B2W%7D)
 
 Where A, B, and C are the force readings at each corner (or in this case, the scale measurement multiplied by gravity), and W is the total of all three force measurements. A visual representation of the measurements made in 2017 is shown below:
 
@@ -55,7 +55,7 @@ The LED positions, mass, and thruster locations must be correctly modified in yo
 
 Measurement of the moment of inertia can be performed using a few different techniques. One simple method is to use the reaction wheel, with known inertia, torque, and RPM, to apply a torque to the spacecraft. The angular acceleration of the spacecraft and the known applied torque can then be used to calculate the inertia via the simple equation:
 
-_Torque= AngularAccel X Inertia_
+![](https://latex.codecogs.com/gif.latex?%5Ctau%20%3D%20%5Calpha%20I)
 
 Another way of measuring the inertia is the bifilar pendulum (BP) technique. This method involves suspending the rigid body at two points approximately equidistant from the center of mass, applying a torque to induce oscillations, and then measuring the frequency of said oscillations:
 
@@ -64,4 +64,6 @@ Another way of measuring the inertia is the bifilar pendulum (BP) technique. Thi
 A video demonstration of the technique is also available [here](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ/photo/AF1QipNuVf5q6gG1Ae69QvhOEZ26Zs-wHxugczR7xO8H?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3). Once the frequency of the oscillations has been measured, the mass moment of inertia can be approximated as:
 
 ![](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cfrac%7Bmgd_%7Bc%7D%5E2%7D%7B4L_c%5Comega%5E2%7D)
+
+
 
