@@ -73,15 +73,15 @@ BLUE: 192.168.0.102
 
 At this point you should be ready to deploy the code. Under the main "Hardware" tab in Simulink, click on the "Build" button. Once it is done building, this needs to be repeated for each platform. Remember to change _WhoAmI_ and the device address accordingly. To execute the model, use the following code:
 
-RED = raspberrypi('192.168.0.100','pi','raspberry');
+    RED = raspberrypi('192.168.0.100','pi','raspberry');
 
-if isModelRunning(RED,'FloatPlatform') == true
+    if isModelRunning(RED,'FloatPlatform') == true
 
-    stopModel(RED,'FloatPlatform');   
+        stopModel(RED,'FloatPlatform');   
 
-end  
+    end  
 
-runModel(RED,** MODEL NAME **); % Run Model
+    runModel(RED,** MODEL NAME **); % Run Model
 
 BLACK = raspberrypi('192.168.0.101','pi','raspberry');
 
