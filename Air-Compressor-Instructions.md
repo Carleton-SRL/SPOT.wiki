@@ -2,14 +2,15 @@
 
 Disconnecting an air tank while the system is pressurized will cause injury.
 
-There are 4 places where air can escape, as seen on the diagram (A,B, C, and D)
+There are 4 places where air can escape, as seen on the diagram (A,B, C, and D):
 
 ![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Compressor_diagram.jpg)
 
-## The Instructions
-1. Plug in the air tank (D -> tank). It is only safe to disconnect the air tank when the entire system is depressurized.
-2. Ensure A is open
-3. Open B
+To fill up an empty air tank, follow these steps:
+
+1. Plug in the air tank (D -> tank). **It is only safe to disconnect the air tank when the entire system is depressurized.**
+2. Ensure valve A is open.
+3. Open valve B.
 4. Turn on compressor with A and B open.
 5. When compressor is up to speed and air is venting from B (~5 seconds), close B.
 6. After ~1 minute, you will hear air flowing through A. When you do, close A.
