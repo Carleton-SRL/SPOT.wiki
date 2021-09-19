@@ -24,7 +24,7 @@ From this FBD, the following equations can be derived by taking the moments abou
 
 ![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28C-B%29D%7D%7B2W%7D)
 
-Where A, B, and C are the force readings at each corner (or in this case, the scale measurement multiplied by gravity), and W is the total of all three force measurements. A visual representation of the measurements made in 2017 is shown below:
+Where A, B, and C are the force readings at each corner (or in this case, the scale measurement multiplied by gravity), W is the total of all three force measurements, and D/E are distance measurements between the various scales, as shown in the free-body diagram. A visual representation of the measurements made in 2017 is shown below:
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LED_pos_for_com.png)
 
