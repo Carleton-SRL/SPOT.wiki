@@ -1,0 +1,10 @@
+To ensure any simulations of the platforms is representative of the experiment, it is important that the mass properties be correct. Generally, this step only needs to be completed when there is a significant weight change to the platform (for example, adding the robotic manipulator with a heavy gripper attachment). The mass properties that are required for an accurate simulation are:
+
+* Spacecraft mass
+* Spacecraft center of mass
+* Spacecraft inertia
+* Phasespace LED positions relative to the center of mass
+
+The measurement of mass and the center of mass can be performed using the three point method. This technique requires three scales in the following configuration:
+
+![Configuration for COM Measurement](https://github.com/Carleton-SRCL/SPOT/Pictures/config_for_com.png)
