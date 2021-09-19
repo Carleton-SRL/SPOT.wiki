@@ -46,6 +46,61 @@ Inside the initialization script add the parameter _simMode_ and set it equal to
 
 This variable is a flag that tells the compiler which platform the code will be running on. If you set this incorrectly say, you meant to deploy to BLACK but set the flag to RED), then the BLACK platform will behave as if if was the RED platform. This will cause all sorts of failures, as RED, BLACK, and BLUE all have difference CGs, LED positions, weights, etc. **DO NOT SET THIS INCORRECTLY**.
 
+If you are running a simulation, you must set the hardware board to "None":
 
+* In the Simulink diagram, navigate to the "SIMULATION" tab.
+* Under "PREPARE" open the "Model Settings". 
+* Navigate to "Hardware Implementation" and set the "Hardware Board" to "None". 
+* In the "SIMULATION" tab, click on "Run".
 
+When you want to run an experiment, you must deploy the code to each platform separately. First, define _WhoAmI_ according to the platform to which you want to deploy the code.  Next, set the hardware board to "Raspberry Pi" and correctly fill in the other options:
+
+* In the Simulink diagram, navigate to the "SIMULATION" tab.
+* Under "PREPARE" open the "Model Settings". 
+* Navigate to "Hardware Implementation" and set the "Hardware Board" to "Raspberry Pi".
+* In the same panel, under "Target hardware resources", there should a tab for "Board parameters". Click on it.
+* Set the device address according to the platform to which you are deploying code:
+
+RED: 192.168.0.100
+BLACK: 192.168.0.101
+BLUE: 192.168.0.102
+
+* Ensure the username is "pi" and the password is "raspberry".
+* Navigate to the "Build options" tab.
+* Set the build action to be "Build".
+* Set the build directory to be /home/pi/ExperimentSoftware/.
+* Then, set the _simMode_ to 0 to indicate you are running an experiment. 
+
+At this point you should be ready to deploy the code. Under the main "Hardware" tab in Simulink, click on the "Build" button. Once it is done building, this needs to be repeated for each platform. Remember to change _WhoAmI_ and the device address accordingly. To execute the model, use the following code:
+
+RED = raspberrypi('192.168.0.100','pi','raspberry');
+
+if isModelRunning(RED,'FloatPlatform') == true
+
+    stopModel(RED,'FloatPlatform');   
+
+end  
+
+runModel(RED,** MODEL NAME **); % Run Model
+
+BLACK = raspberrypi('192.168.0.101','pi','raspberry');
+
+if isModelRunning(BLACK ,'FloatPlatform') == true
+
+    stopModel(BLACK ,'FloatPlatform');   
+
+end  
+
+runModel(BLACK ,** MODEL NAME **); % Run Model
+
+To stop the models, use the following code:
+
+stopModel(RED ,** MODEL NAME **); 
+
+stopModel(BLACK ,** MODEL NAME **); 
+
+To retrieve data from the Raspberry Pi, use the following function:
+
+getFile(RED,['./ExperimentSoftware/' **MODEL NAME** '*.mat']);
+                    
 
