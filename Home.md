@@ -12,6 +12,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
 * [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
 * [Setting up the Laboratory for an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
+* [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
 
 ## Using the Software
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
