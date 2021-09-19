@@ -19,3 +19,11 @@ _x = (B+C) E W <sup>-1<sup>_
 
 _y = (C-B) D (2W) <sup>-1<sup>_
 
+Where A, B, and C are the force readings at each corner (or in this case, the scale measurement multiplied by gravity), and W is the total of all three force measurements. A visual representation of the measurements made in 2017 is shown below:
+
+![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LED_pos_for_com.png)
+
+From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A script has been prepared and it located here. The script will print the following information:
+
+![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_Script_OUT.png)
+
