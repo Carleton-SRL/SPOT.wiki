@@ -65,5 +65,9 @@ A video demonstration of the technique is also available [here](https://photos.g
 
 ![](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cfrac%7Bmgd_%7Bc%7D%5E2%7D%7B4L_c%5Comega%5E2%7D)
 
+Once this value has been obtained, the relevant parameter in _Run_Initializer.m_ must be changed:
 
+* Navigate to your working folder and open _Run_Initializer.m_.
+* Scroll to approximately line 156 (labelled *Load any required required data).
+* Change the parameter _model_param_ so that inertia is equal to what was measured.
 
