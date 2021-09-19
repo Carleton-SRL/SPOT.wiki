@@ -28,7 +28,7 @@ Where A, B, and C are the force readings at each corner (or in this case, the sc
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LED_pos_for_com.png)
 
-From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A [script]() has been prepared and it located here. The script will print the following information:
+From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A [script](https://github.com/Carleton-SRCL/SPOT/blob/main/Useful_Code/EstimateCOG/Estimate_COG.m) has been prepared and it will output all required information given the measurements from each scale:
 
 ![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_script_output.png)
 
@@ -49,4 +49,4 @@ The LED positions, mass, and thruster locations must be correctly modified in yo
 
 ![Tracker ID Code](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/tracker_id_code.png)
 
-It is important to note that the 
+**It is important to note that the script contains certain constant assumptions about the locations of the LEDs and the thrusters. If the LED or thruster positions have been significantly changed, then these constants will not longer apply and the script will print out slightly incorrect information. Ensure you have read through the script and understand it's assumptions. DO NOT USE CODE BLINDLY**.
