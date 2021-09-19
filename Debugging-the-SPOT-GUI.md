@@ -6,3 +6,14 @@ In a perfect world, the graphical user interface for SPOT would never fail, and 
 
 If you need to debug the GUI, it is exactly like any other script. Simply double click on _GUI_v3_0X.mlapp_ and it will open the App Designer:
 
+![App Designer](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/app_designer.png)
+
+By default, the designer will open on the "Design View", to see the actual code navigate to the "Code View". You can then scroll throughout to find the desired function. Note, that you can also navigate to a function directly in the "Design View" by right clicking on a button, clicking on "Callbacks", and then "Go to ___ callback". This will bring you directly to the code that is executed when that GUI function (button, menu option, etc.) is clicked:
+
+![GUI Callbacks](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/gui_callbacks.png)
+
+To actually debug the GUI, you can simply click on the left hand side (see below) to place a debug stop point, the same way you would for any other MATLAB script or function:
+
+![GUI Debug](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/gui_debug.png)
+
+When you next execute that code, you will enter debug mode. Note that the GUI is considered it's own function, so you will only see variables created by the GUI in the workspace (in other words, if you had a variable present before debugging, it will not show up when the debugger is pausing within the GUI code). 
