@@ -29,7 +29,7 @@ You'll now have to set the remaining run-time parameters manually in Simulink. D
 * RED Only: _platformSelection = 1_
 * BLACK Only: _platformSelection = 2_
 * RED + BLACK: _platformSelection = 3_
-* RED + BLACK + ARM: _platformSelection = 4 _
+* RED + BLACK + ARM: _platformSelection = 4_
 * RED + ARM: _platformSelection = 5_
 * BLUE Only: _platformSelection = 6_
 * BLUE + RED: _platformSelection = 7_
