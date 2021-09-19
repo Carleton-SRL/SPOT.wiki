@@ -9,6 +9,10 @@ The measurement of mass and the center of mass can be performed using the three 
 
 ![Configuration for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/config_for_com.png)
 
-A free-body diagram for this configuration would take the form:
+A free-body diagram (FBD) for this configuration would take the form:
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fbd_for_com.png)
+
+From this FBD, the following equations can be derived by taking the moments about A:
+
+_x = \frac{(B+C)E}{W}_
