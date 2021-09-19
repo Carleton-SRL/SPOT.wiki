@@ -17,3 +17,11 @@ To actually debug the GUI, you can simply click on the left hand side (see below
 ![GUI Debug](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/gui_debug.png)
 
 When you next execute that code, you will enter debug mode. Note that the GUI is considered it's own function, so you will only see variables created by the GUI in the workspace (in other words, if you had a variable present before debugging, it will not show up when the debugger is pausing within the GUI code). 
+
+# Manually Executing Simulations and Experiments
+
+Sometimes the GUI is just not versatile enough, and it's desirable to run a simulation or an experiment manually. This is completely possible. First, comment out the command to run the GUI in _Run_Initializer.m_:
+
+![GUI Disable](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/gui_disable.png)
+
+You'll now have to set the remaining run-time parameters manually in Simulink. Don't worry, it's not that bad! First, open the Simulink diagram (in this example, _Template_v3_07_2020a.slx_).
