@@ -76,33 +76,25 @@ BLUE: 192.168.0.102
 At this point you should be ready to deploy the code. Under the main "Hardware" tab in Simulink, click on the "Build" button. Once it is done building, this needs to be repeated for each platform. Remember to change _WhoAmI_ and the device address accordingly. To execute the model, use the following code:
 
     RED = raspberrypi('192.168.0.100','pi','raspberry');
-
     if isModelRunning(RED,'FloatPlatform') == true
-
         stopModel(RED,'FloatPlatform');   
-
     end  
-
     runModel(RED,** MODEL NAME **); % Run Model
 
     BLACK = raspberrypi('192.168.0.101','pi','raspberry');
-
     if isModelRunning(BLACK ,'FloatPlatform') == true
-
         stopModel(BLACK ,'FloatPlatform');   
-
     end  
-
     runModel(BLACK ,** MODEL NAME **); % Run Model
 
 To stop the models, use the following code:
 
     stopModel(RED ,** MODEL NAME **); 
-
     stopModel(BLACK ,** MODEL NAME **); 
 
 To retrieve data from the Raspberry Pi, use the following function:
 
     getFile(RED,['./ExperimentSoftware/' **MODEL NAME** '*.mat']);
+    getFile(BLACK,['./ExperimentSoftware/' **MODEL NAME** '*.mat']);
                     
-
+These functions will copy all data files that have the same name as your experiment and will import them to ground station PC.
