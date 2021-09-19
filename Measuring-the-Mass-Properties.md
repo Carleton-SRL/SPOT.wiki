@@ -15,4 +15,5 @@ A free-body diagram (FBD) for this configuration would take the form:
 
 From this FBD, the following equations can be derived by taking the moments about A:
 
-_x = (B+C) E W^-1^_
+_x = (B+C) E W<sup>-1<sup>_
+
