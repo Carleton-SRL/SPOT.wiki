@@ -1,0 +1,1 @@
+Any photos of interest to the lab, either to be included in a publication or simply to track progress, can be uploaded to the labs Google Photos repository. The link to the repository is https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3
