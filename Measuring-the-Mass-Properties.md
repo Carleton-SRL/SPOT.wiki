@@ -25,5 +25,15 @@ Where A, B, and C are the force readings at each corner (or in this case, the sc
 
 From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A script has been prepared and it located here. The script will print the following information:
 
-![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_Script_OUT.png)
+![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_script_output.png)
+
+It will also create the following variables in the workspace:
+
+* thruster_dist2CG_BLACK
+* thruster_dist2CG_RED
+
+The LED positions, mass, and thruster locations must be correctly modified in your working code. This can be done as follows:
+
+* Navigate to your working folder and open _Run_Initializer.m_.
+* Scroll to approximately line 156 (labelled *Load any required required data).
 
