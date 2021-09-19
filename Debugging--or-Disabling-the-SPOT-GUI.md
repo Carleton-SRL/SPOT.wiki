@@ -24,4 +24,28 @@ Sometimes the GUI is just not versatile enough, and it's desirable to run a simu
 
 ![GUI Disable](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/gui_disable.png)
 
-You'll now have to set the remaining run-time parameters manually in Simulink. Don't worry, it's not that bad! First, open the Simulink diagram (in this example, _Template_v3_07_2020a.slx_).
+You'll now have to set the remaining run-time parameters manually in Simulink. Don't worry, it's not that bad! First, open the Simulink diagram (in this example, _Template_v3_07_2020a.slx_). Inside the initialization script add the parameter _platformSelection_ and set it equal to 1-11 according the list below:
+
+* RED Only: _platformSelection = 1_
+* BLACK Only: _platformSelection = 2_
+* RED + BLACK: _platformSelection = 3_
+* RED + BLACK + ARM: _platformSelection = 4 _
+* RED + ARM: _platformSelection = 5_
+* BLUE Only: _platformSelection = 6_
+* BLUE + RED: _platformSelection = 7_
+* BLUE + RED + BLACK: _platformSelection = 8_
+* BLUE + BLACK: _platformSelection = 9_
+* BLUE + RED + ARM: _platformSelection = 10_
+* BLUE + RED + BLACK + ARM: _platformSelection = 11_
+
+Inside the initialization script add the parameter _simMode_ and set it equal to 1 if you are running a **simulation** or 0 if you are running and **experiment**. Also add the parameter _WhoAmI_ and set it equal to 0 for a simulation. If running an experiment, set this variable according to the platform you are deploying code to:
+
+* RED: _WhoAmI = 1_
+* BLACK: _WhoAmI = 2_
+* BLUE: _WhoAmI = 3_
+
+This variable is a flag that tells the compiler which platform the code will be running on. If you set this incorrectly say, you meant to deploy to BLACK but set the flag to RED), then the BLACK platform will behave as if if was the RED platform. This will cause all sorts of failures, as RED, BLACK, and BLUE all have difference CGs, LED positions, weights, etc. **DO NOT SET THIS INCORRECTLY**.
+
+
+
+
