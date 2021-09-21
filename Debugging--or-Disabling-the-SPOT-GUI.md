@@ -44,7 +44,7 @@ Inside the initialization script add the parameter _simMode_ and set it equal to
 * BLACK: _WhoAmI = 2_
 * BLUE: _WhoAmI = 3_
 
-This variable is a flag that tells the compiler which platform the code will be running on. If you set this incorrectly say, you meant to deploy to BLACK but set the flag to RED), then the BLACK platform will behave as if if was the RED platform. This will cause all sorts of failures, as RED, BLACK, and BLUE all have difference CGs, LED positions, weights, etc. **DO NOT SET THIS INCORRECTLY**.
+This variable is a flag that tells the compiler which platform the code will be running on. If you set this incorrectly (say, you meant to deploy to BLACK but set the flag to RED), then the BLACK platform will behave as if if was the RED platform. This will cause all sorts of failures, as RED, BLACK, and BLUE all have difference CGs, LED positions, weights, etc. **DO NOT SET THIS INCORRECTLY**.
 
 If you are running a simulation, you must set the hardware board to "None":
 
