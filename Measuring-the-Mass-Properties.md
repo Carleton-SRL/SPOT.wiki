@@ -20,7 +20,7 @@ A free-body diagram (FBD) for this configuration would take the form:
 
 From this FBD, the following equations can be derived by taking the moments about A:
 
-![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28B&plus;C%29E%29%7D%7BW%7D)
+![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28B&plus;C%29E%7D%7BW%7D)
 
 ![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28C-B%29D%7D%7B2W%7D)
 
