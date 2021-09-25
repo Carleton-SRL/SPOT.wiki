@@ -6,9 +6,11 @@ To create a new branch:
 
 2. Navigate to *File* -> *Clone Repository*. In the pop-up window, go to URL and use the following URL: https://github.com/Carleton-SRCL/SPOT
 
-![Repoclone](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/github_clone_repo.png)
+![Repo clone](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/github_clone_repo.png)
 
 3. Ensure the local path leads to an empty folder; this will be your working branch going forward. Typically, we recommend: C:\Users\User Name\Documents\GitHub\SPOT
+
+![Repo clone name](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/github_clone_name.png)
 
 4. At the top of the program, click on *Current Branch*, then select *main* as the branch that you want to base your new branch on:
 
