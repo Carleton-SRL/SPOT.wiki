@@ -1,13 +1,18 @@
-The SPOT3 software can be downloaded and used on any Window 10 machine running MATLAB 2020a. Setup is straightforward:
+The SPOT software can be downloaded and used on any Window 10 machine running MATLAB 2020a. Setup is straightforward:
 
-1. Download the latest SPOT software from the online GitHub repository (https://github.com/Carleton-SRCL/SPOT/).
-2. Unzip the contents to a location on the PC (typically under the Documents folder, \Documents\SPOT3\\  _**[.zip contents]**_  ).
+1. Read through and follow the GitHub branch guide:
+
+* [About Managing Branches](https://github.com/Carleton-SRCL/SPOT/wiki/About-Managing-Branches)
+* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
+* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Creating a Pull Request](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request)
+
 3. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/matlab-students/).
 4. Open MATLAB and navigate to the "Home" tab; once there, under the "Environment" sub-header, click on "Add-Ons".
 5. Once open, use the "Search for add-ons" function to locate and install the "Simulink Support Package for Raspberry Pi Hardware". After installation, it will ask if you want to setup the Raspberry Pi OS. Select the "Setup Later" option, as this is not required (unless one of the Raspberry Pi's has failed and has been replaced).
-6. Once the add-on has been installed, the SPOT3 software must be setup:
+6. Once the add-on has been installed, the SPOT software must be setup:
 
-* In MATLAB, navigate to \SPOT3\\.
+* In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
 
 ![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/AddToPath.png)
@@ -23,4 +28,4 @@ The SPOT3 software can be downloaded and used on any Window 10 machine running M
 
 ![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/SpotCustomLib.png)
 
-Congratulations! You've set up the SPOT3 software on your own PC. If you are settings up a new Raspberry Pi, move on to [setting up Raspberry Pi hardware](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
+Congratulations! You've set up the SPOT software on your own PC. If you are settings up a new Raspberry Pi, move on to [setting up Raspberry Pi hardware](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
