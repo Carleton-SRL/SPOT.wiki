@@ -1,4 +1,4 @@
-There are two ways to update a branch: (merging and rebasing)[https://www.atlassian.com/git/tutorials/merging-vs-rebasing]. For students, we recommend **not to rebase** your branch. Instead, please use the merge function:
+There are two ways to update a branch: [merging and rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing). For students, we recommend **not to rebase** your branch. Instead, please use the merge function:
 
 1. In the GitHub Desktop application, with the SPOT repository selected and your branch selected, click on *Branch* -> *Update from main*. This will update your branch with any updates from the master branch.
 
