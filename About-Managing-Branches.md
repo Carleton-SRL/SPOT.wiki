@@ -1,1 +1,3 @@
-Branches are the recommended way to have your own working version of SPOT without risking the integrity of the main branch. To understand a GitHub branch, think of it like a tree. The trunk is the main branch, and every student can create a sub-branch that breaks out from the main trunk. Deleting or otherwise "breaking" a branch does not impact the main branch in any way 
+Branches are the recommended way to have your own working version of SPOT without risking the integrity of the main branch. To understand a GitHub branch, think of it like a tree. The trunk is the main branch, and every student can create a sub-branch that breaks out from the main trunk. Deleting or otherwise "breaking" a branch does not impact the main branch in any way. Here is a visualization of the branch concept:
+
+![Branch concept](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/git_branch_example.png)
