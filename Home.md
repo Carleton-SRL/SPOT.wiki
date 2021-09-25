@@ -7,6 +7,9 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 
+## How to Use GitHub
+* [About Managing Branches](https://github.com/Carleton-SRCL/SPOT/wiki/About-Managing-Branches)
+
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
