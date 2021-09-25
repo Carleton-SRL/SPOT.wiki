@@ -16,7 +16,7 @@ To create a new branch:
 
 ![Branch make](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/git_make_branch.png)
 
-5. When the pop-up opens, give your branch a name. Usually, we recommend using your name so that it won't be confused with any other students. Then, ensure that you select "Create branch based on master":
+5. When the pop-up opens, give your branch a name. Usually, we recommend using your name so that it won't be confused with any other students:
 
 ![Branch name](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/git_name_branch.png)
 
@@ -24,6 +24,6 @@ To create a new branch:
 
 ![Branch select](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/git_switch_branch.png)
 
-7. Once you have create a branch, you will then need to publish it to make it available for collaboration and to allow you to update your branch when big fixes or enhancements are made to the master branch. With your branch selected as the current branch, you should see *Publish branch* in the top right and corner of the program.
+7. Once you have created a branch, you will then need to publish it to make it available for collaboration and to allow you to update your branch when big fixes or enhancements are made to the master branch. With your branch selected as the current branch, you should see *Publish branch* in the top right and corner of the program.
 
 And that's it! To find out how to update your brand or create a pull request, continue reading the Wiki. Note, if you ever want to delete your branch, simply right click it in the current branch selector, and then select "Delete". **This is a permanent action, so it cannot be reverted!**
