@@ -11,6 +11,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [About Managing Branches](https://github.com/Carleton-SRCL/SPOT/wiki/About-Managing-Branches)
 * [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
 * [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Creating a Pull Request](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request)
 
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
