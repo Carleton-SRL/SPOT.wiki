@@ -7,3 +7,7 @@ There are two ways to update a branch: (merging and rebasing)[https://www.atlass
 2. Once done, you should see a message indicating the update was a success, as well as a prompt to "Push" the change to your branch (remember, update simply copies any updates to your branch, but the changes have not actually been pushed - i.e. saved - to your personal branch yet).
 
 ![Repo clone](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/github_update_success.png)
+
+3. After pushing the changes to your branch, you are done! 
+
+Updating is rarely this cut and dry, however. It is possible that new code in the master branch will introduce something that will conflict with any code you have already modified on your branch. Generally, GitHub is quite good at pointing out the conflict it can't resolve, but this can take some practice. Don't panic, the beauty of GitHub is that you can always revert back to any previous commit, so nothing is ever permanently gone!
