@@ -6,6 +6,10 @@ _* This happens occasionally, I've seen many experiments where it works one day 
 
 _* The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer to save on headroom. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist._
 
+**I just compared the experiment and simulation data, and there seems to be a significant error. What could be going on?**
+
+_* There are a few possible causes. First, note that the experiment will not start until the LEDs have successfully connected. Once the LEDs are connected, this becomes t = 0 seconds in the experiment. Thus, if it take 5 seconds to connect, there will be a 5 second delay between simulated and experiment data. To fix this, you can post-process the data so that it is time aligned properly (either using the timeseries MATLAB function or by simply adding samples). Another culprit could be the mass properties of the platform are wrong, which would cause errors between the simulation and experiment. Check that the mass properties are correct. Lastly, check that the positions of the LEDs are correct relative to the center of mass, and check that the [PhaseSpace calibration has been done recently](https://github.com/TheElectricDream/SPOT/wiki/PhaseSpace-Calibration-Procedure)._
+
 **I grabbed the latest code from the GitHub but it's not working correctly. What do I do?**
 
 _* Your best bet is to raise the issue in GitHub itself, as it will notify me and I will address the problem. When opening an issue, please include details on  the steps required to replicate the problem. Note: Due to the ongoing COVID-19 pandemic, code validation is challenging so do not expect a fast turnaround. In the interim, please revert back to a previous software version._
