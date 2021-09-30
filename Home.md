@@ -8,7 +8,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 
 ## How to Use GitHub
-* [About Managing Branches](https://github.com/Carleton-SRCL/SPOT/wiki/About-Managing-Branches)
+* [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
 * [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
 * [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
 * [Creating a Pull Request](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request)
