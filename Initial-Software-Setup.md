@@ -1,6 +1,6 @@
 The SPOT software can be downloaded and used on any Window 10 machine running MATLAB 2020a. Setup is straightforward:
 
-1. Read through and follow the GitHub branch guide:
+1. Read through and follow the GitHub forking guide:
 
 * [About Managing Branches](https://github.com/Carleton-SRCL/SPOT/wiki/About-Managing-Branches)
 * [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
