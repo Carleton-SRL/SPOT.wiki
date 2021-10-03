@@ -1,3 +1,6 @@
+**I compiled my experiment and it worked just fine the first time. However, I made some changes and recompiled, and it seems that the changes are not present?**
+_* This is a MATLAB bug (see issue #2, which is now closed), but the most recent version of the main repository should have fixed this problem. As a workaround, you can try and manually copy the .elf file created in your experiment folder on the ground station PC to the following directory on the Raspberry Pi: /home/pi/ExperimentSoftware/MATLAB_ws/R2020a/. You should be able to run the file using the runModel function. _
+
 **Help! My experiment worked yesterday, but today one of the platforms is not stable and I did not change anything.**
 
 _* This happens occasionally, I've seen many experiments where it works one day and then fails the next day. The most likely culprits are 1) the motion tracking system calibration has drifted - refer to the [calibration guide](https://github.com/TheElectricDream/SPOT/wiki/PhaseSpace-Calibration-Procedure) - and 2) there has been a change in the mass or inertia. Unless you have added signficant weight to a platform, try calibrating the motion capture system. If that fails, change the gains for the PID controller in the Run_Initializer.m script._
