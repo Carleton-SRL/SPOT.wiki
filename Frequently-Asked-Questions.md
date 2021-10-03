@@ -1,6 +1,6 @@
 **How do I record high quality videos of my experiments?**
 
-_* We have four security cameras in the lab, all of which record the last 48 hours of footage You can use the application called QC Viewer on the laboratory ground station computer to export the footage per the [instructions in the wiki](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)._
+_* We have four security cameras in the lab, all of which record the last 48 hours of footage. You can use the application called QC Viewer on the laboratory ground station computer to export the footage per the [instructions in the wiki](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)._
 
 **I compiled my experiment and it worked just fine the first time. However, I made some changes and recompiled, and it seems that the changes are not present?**
 
