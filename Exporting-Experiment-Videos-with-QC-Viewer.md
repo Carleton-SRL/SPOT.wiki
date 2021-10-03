@@ -1,4 +1,4 @@
-The lab comes equipped with 4 cameras, which can be used to export fairly good quality videos of an experiment. These cameras are always recording (but do not record audio), and will store footage from the last 48 hours. Exporting videos can only be done via the laboratory ground station computer:
+The lab comes equipped with four security cameras, which can be used to export fairly good quality videos of an experiment. These cameras are always recording (but do not record audio), and will store footage from the last 48 hours. Exporting videos can only be done via the laboratory ground station computer:
 
 1) On the lab computer, open the program "QC Viewer":
 
@@ -8,11 +8,11 @@ The lab comes equipped with 4 cameras, which can be used to export fairly good q
 
 ![QC Playback](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_playback.png)
 
-3) In the Playback tab, on the right expand the "Default Group", then "HCVR". There should be 8 options; the only 5 that are important are "Overhead", "Back", "Front", and "Side":
+3) In the Playback tab, on the right expand the "Default Group", then "HCVR". There should be eight options; the only four that are important are "Overhead", "Back", "Front", and "Side":
 
 ![QC Expand](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_expand.png)
 
-4) Select the cameras that you want to extract footage from; typically, we only use the "Overhead" camera, as it is the only one that records in 1080p, 60 frames-per-second. In this case, I have selected all 4. Once you have selected the cameras of interest, click on the "Search" button at the button right:
+4) Select the cameras that you want to extract footage from; typically, we only use the "Overhead" camera, as it is the only one that records in 1080p, 60 frames-per-second. In this case, I have selected all four. Once you have selected the cameras of interest, click on the "Search" button at the button right:
 
 ![QC Select](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_select.png)
 
