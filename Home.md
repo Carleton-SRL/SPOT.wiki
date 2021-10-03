@@ -8,6 +8,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 * [End of Day Cleaning Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Cleaning-Procedures)
+* [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 
 ## How to Use GitHub (Students)
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
