@@ -8,4 +8,4 @@ The benefit of a branch is that you can update it from the main branch to get th
 
 ## About Forks
 
-The most common use case for a repository fork is to either propose changes to someone else project, or, in this case, use a project as a starting point for your own ideas. A fork creates a copy of a repository to which you can make changes without affecting the upstream repository. [WORK IN PROGRESS]
+The most common use case for a repository fork is to either propose changes to someone else project, or, in this case, use a project as a starting point for your own ideas. A fork creates a copy of a repository to which you can make changes without affecting the upstream repository. 
