@@ -13,7 +13,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
 * [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request)
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
-* [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 * [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request)
 
 ## Getting Started
