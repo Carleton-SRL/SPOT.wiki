@@ -7,7 +7,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
-* [Cleaning Procedures (EOD)](https://github.com/Carleton-SRCL/SPOT/wiki/Cleaning-Procedures-(EOD))
+* [End of Day Cleaning Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Cleaning-Procedures)
 
 ## How to Use GitHub (Students)
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
