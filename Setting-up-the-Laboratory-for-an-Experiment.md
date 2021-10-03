@@ -9,7 +9,3 @@
 ## Handling the Spacecraft
 
 [UNDER CONSTRUCTION]
-
-## Installing the Robotic Manipulator
-
-[UNDER CONSTRUCTION]
