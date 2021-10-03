@@ -6,6 +6,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
+* [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 
 ## How to Use GitHub (Students)
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
