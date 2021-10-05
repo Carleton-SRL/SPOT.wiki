@@ -1,6 +1,6 @@
-Assuming you have successfully completed the [initial software setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup) on your Windows 10 PC, let's get set up to run a simulation. Simulations for SPOT3 are performed in MATLAB-Simulink, using [fixed step solver](https://www.mathworks.com/help/simulink/ug/fixed-step-solvers-in-simulink.html) (ODE4 to be precise). Note that simulations using [variable step solvers](https://www.mathworks.com/help/simulink/ug/compare-solvers.html) are currently not supported. 
+Assuming you have successfully completed the [initial software setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup) on your Windows 10 PC, let's get set up to run a simulation. Simulations for SPOT are performed in MATLAB-Simulink, using [fixed step solver](https://www.mathworks.com/help/simulink/ug/fixed-step-solvers-in-simulink.html) (ODE4 to be precise). Note that simulations using [variable step solvers](https://www.mathworks.com/help/simulink/ug/compare-solvers.html) are currently not supported. 
 
-To get started, open up an instance of MATLAB 2020a and navigate to the SPOT3 directory. It should look something like this:
+To get started, open up an instance of MATLAB 2020a and navigate to the SPOT directory. It should look something like this:
 
 ![Current folder](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/CurrentFolder.png)
 
@@ -8,7 +8,7 @@ To create a new project, run the [Setup_Experiment.m](https://github.com/Carleto
 
 ![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/NewProject.png)
 
-Once "OK" has been clicked, all necessary files are copied from \SPOT3\Template_Files\\ and renamed according to the project name. Do NOT edit the Template_File or you will break the software for future users! While in your newly created project directory, open Run_Initializer.m. This script contains the basic variables you can manipulate for your simulation. Of course, feel free to add additional constants and variables when you create a complex simulation. For now, we will leave everything default. Run the script, and the SPOT GUI should open.
+Once "OK" has been clicked, all necessary files are copied from \SPOT\Template_Files\\ and renamed according to the project name. Do NOT edit the Template_File or you will break the software for future users! While in your newly created project directory, open Run_Initializer.m. This script contains the basic variables you can manipulate for your simulation. Of course, feel free to add additional constants and variables when you create a complex simulation. For now, we will leave everything default. Run the script, and the SPOT GUI should open.
 
 ![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/GUI.png)
 
