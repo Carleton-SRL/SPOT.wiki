@@ -1,6 +1,6 @@
 Assuming you have successfully performed a simulation and the system behaves as expected, you are now ready to try an experiment. This page will describe the procedure that must be generally followed to conduct an experiment using SPOT.
 
-1. Follow laboratory preparation procedures to fold the table cover, clean the table, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON (this allows air to flow through the air bearings). The float controls are located on the right-hand side of the GUI, under the Experiment panel, and swapping between platforms is done by changing tabs (RED Controls/BLACK Controls):
+1. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON (this allows air to flow through the air bearings). The float controls are located on the right-hand side of the GUI, under the Experiment panel, and swapping between platforms is done by changing tabs (RED Controls/BLACK Controls):
 
 ![Right side of the GUI](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PlatformControls.png)
 
