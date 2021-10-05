@@ -1,11 +1,8 @@
-## Preparing the Table
+[WORK IN PROGRESS]
 
-[UNDER CONSTRUCTION]
+## Preparing the Table
 
 ## Cleaning Procedures
 
-[UNDER CONSTRUCTION]
-
 ## Handling the Spacecraft
 
-[UNDER CONSTRUCTION]
