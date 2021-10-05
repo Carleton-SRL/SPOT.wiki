@@ -14,6 +14,6 @@ If one of the Raspberry Pi units fails and must be replaced, the following steps
 
 6. Open the folder browser and navigate to /home/pi/. In this directory, create a new folder called /ExperimentSoftware/; this folder will contain all experiments as they are compiled.
 
-You must now ensure that some of the default programs required for general operation are setup properly on the new Pi. 
+You must now ensure that some of the [default programs required for general operation are setup properly on the new Pi](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions). 
 
 
