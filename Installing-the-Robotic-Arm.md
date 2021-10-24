@@ -18,4 +18,4 @@ The arm will also required something to support it during installation. If you a
 
 4. In order to collect data from the arm, you may use the internal encoders or the LEDs installed. To use the LEDs, simply plug in the arm LED connectors. As of writing this, the LED connectors are unlabeled, so there may be some trial and error involved.
 
-For additional information about using the arm software, refer to the arm-specific software section.
+For additional information about using the arm software, refer to the [arm-specific software section](https://github.com/Carleton-SRCL/SPOT/wiki/Arm-Specific-Software).
