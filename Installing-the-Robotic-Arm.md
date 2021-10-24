@@ -1,1 +1,1 @@
-[WORK IN PROGRESS]
+To install the robotic 
