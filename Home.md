@@ -32,7 +32,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
-* [Arm-Specific Software](https://github.com/Carleton-SRCL/SPOT/wiki/Arm-Specific-Software)
+* [Arm Specific Software](https://github.com/Carleton-SRCL/SPOT/wiki/Arm-Specific-Software)
 
 ## Worked Examples
 * [Example #1: Constant Angular Rate](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
