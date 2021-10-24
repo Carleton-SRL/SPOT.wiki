@@ -1,0 +1,1 @@
+The robotic manipulator has it's own special custom blocks, which will be summarized here. These blocks were developed using MATLABs guide for [device drivers](https://www.mathworks.com/help/supportpkg/armcortexa/ug/overview-of-the-device-driver-system-object-structure.html).
