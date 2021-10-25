@@ -1,5 +1,7 @@
 **EXTREME PRESSURE CAN CAUSE SERIOUS INJURY. Do not become complacent.** 
 
+This Wiki article includes a video to supplement the instructions below. The video can be found here: https://youtu.be/Do1qJbJfeWU
+
 Disconnecting an air tank while the system is pressurized will cause injury.
 
 There are 4 places where air can escape, as seen on the diagram (A,B, C, and D):
