@@ -1,3 +1,5 @@
+This Wiki article includes a video which can be viewed to supplement the instructions below. The video can be found here: https://youtu.be/36M3rNV-pNs
+
 The lab comes equipped with four security cameras, which can be used to export fairly good quality videos of an experiment. These cameras are always recording (but do not record audio), and will store footage from the last 48 hours. Exporting videos can only be done via the laboratory ground station computer:
 
 1) On the lab computer, open the program "QC Viewer":
