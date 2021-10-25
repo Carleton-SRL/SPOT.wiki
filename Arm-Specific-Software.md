@@ -6,7 +6,7 @@ The robotic manipulator has it's own special custom blocks, which will be summar
 
 2. Open the Dynamixel Functions sub-library to find all the currently available functions for the robotic manipulator.
 
-3. There are three basic functions for the arm that will meet the needs of most researchers: position control, speed control, and torque control. Position and speed control a self-explanatory, however torque control is a bit unintuitive. "Torque" in this case is the current sent to the actuator. There is a calibration function inside the torque control block that converts the current command to a torque (they are proportional), but there is no direct torque sensor on the actuator.
+3. There are three basic functions for the arm that will meet the needs of most researchers: position control, speed control, and torque control. Position and speed control are self-explanatory, however torque control is a bit unintuitive. "Torque" in this case is the current sent to the actuator. There is a calibration function inside the torque control block that converts the current command to a torque (they are proportional), but there is no direct torque sensor on the actuator.
 
 3. Once you have decided how you want to control the actuators, you need to insert the "Initialize for XXX" block into the top layer of the diagram. You only need to do this once, and you CANNOT have more then one of these initialization blocks present.
 
