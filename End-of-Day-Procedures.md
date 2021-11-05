@@ -1,5 +1,3 @@
-[WORK IN PROGRESS]
-
 At the end of the day, there are a number of procedures to follow to keep the laboratory in a clean and organized state, and to be courteous to the next person in the laboratory.
 
 ## Packing up the Table
