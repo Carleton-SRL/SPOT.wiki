@@ -4,6 +4,12 @@ At the end of the day, there are a number of procedures to follow to keep the la
 
 ## Packing up the Table
 
+Packing up the table is simple. You do not need to wipe down the table using isopropyl alcohol, simple place the folded table cover in the center of the table as shown:
+
+(https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/end_of_day_1.png)
+
+ 
+
 ## Charging the Platforms
 
 ## Charging the LED Batteries
