@@ -32,7 +32,11 @@ At this point, it is safe to plug in the charging cable to the platform, in this
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_3.png)
 
-If the charging brick LED turns red, then the platform is charging. Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day, so there is little risk of causing damage by leaving the platform connected overnight.
+If the charging brick LED turns red, then the platform is charging: 
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_4.png)
+
+Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day, so there is little risk of causing damage by leaving the platform connected overnight.
 
 ## Charging the LED Batteries
 
