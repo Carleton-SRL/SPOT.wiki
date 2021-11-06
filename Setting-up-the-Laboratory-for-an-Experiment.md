@@ -26,4 +26,4 @@ If extra cleaning is required, spray isopropyl alcohol onto the table liberally 
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have their batteries charged, have a [filled air tank installed](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-an-Air-Tank), have their [air bearings cleaned](https://github.com/Carleton-SRCL/SPOT/wiki/Cleaning-Air-Bearings), and attach the ground truth system LED battery packs.
+To prepare the platforms for experiments, they must be fully assembled, have their batteries charged, have a [filled air tank installed](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-an-Air-Tank), have their [air bearings cleaned](https://github.com/Carleton-SRCL/SPOT/wiki/Cleaning-Air-Bearings), and [attach the ground truth system LED battery packs](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Ground-Truth-LED-Battery-Packs).
