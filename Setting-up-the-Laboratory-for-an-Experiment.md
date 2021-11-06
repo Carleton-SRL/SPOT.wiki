@@ -26,9 +26,7 @@ If extra cleaning is required, spray isopropyl alcohol onto the table liberally 
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have their batteries charged:
-
-Have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. 
+To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. 
 
 1. Simply unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
 
@@ -50,7 +48,7 @@ Have a filled air tank installed. Note that you may need to remove the face cov
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
 
-Have their air bearings cleaned:
+Ensure their air bearings have been cleaned:
 
 1. Wear the required PPE.
 2. Retrieve the isopropyl alcohol from the safety cabinet.
