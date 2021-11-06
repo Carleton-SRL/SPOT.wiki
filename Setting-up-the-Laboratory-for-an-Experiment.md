@@ -28,7 +28,27 @@ If extra cleaning is required, spray isopropyl alcohol onto the table liberally 
 
 To prepare the platforms for experiments, they must be fully assembled, have their batteries charged:
 
-Have a filled air tank installed:
+Have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. 
+
+1. Simply unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_1.png)
+
+2. Once removed, line up the tank with the attachment located on the lowest deck of the platform. Rotate the tank clockwise to attach it:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_2.png)
+
+3. Rotate the platform so that you have access to the valve and can see the pressure gauges:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_3.png)
+
+4. You will now need to rotate the valve clockwise and looking at it to allow air to flow from the tank into the system:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_4.png)
+
+5. Assuming you have done so correctly, you should now see the pressure gauges increase:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
 
 Have their air bearings cleaned:
 
