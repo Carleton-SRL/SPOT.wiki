@@ -16,4 +16,6 @@ You will now need to rotate the valve clockwise and looking at it to allow air t
 
 Assuming you have done so correctly, you should now see the pressure gauges increase:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_6.png)
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
+
+The platform is now ready to be used! Air tank now flow to the flotation pucks and the thruster nozzles.
