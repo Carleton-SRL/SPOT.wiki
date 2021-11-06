@@ -46,3 +46,7 @@ Have their air bearings cleaned:
 
 And have attached the ground truth system LED battery packs:
 
+1. Locate battery pack for the desired platform. It should either be on the top level of the platform (remove the top panel to access it), in the charging dock, or in the "GPS & Ground Truth" drawer in the lab.
+2. Plug the Microdriver into the loose cable on the top deck of the platform.
+3. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates.
+4. The ground truth equipment on the platform is now ready to be used. Note, sometimes the Microdriver will go to sleep. When this happens, press the white button briefly until the yellow LED illuminates.
