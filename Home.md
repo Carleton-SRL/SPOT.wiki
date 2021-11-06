@@ -38,3 +38,4 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 
 ## SRCL Shared Photos + Videos
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
+* [YouTube Channel](https://www.youtube.com/user/SRCLabCarleton/)
