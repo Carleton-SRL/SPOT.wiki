@@ -6,10 +6,14 @@ Once removed, line up the tank with the attachment located on the lowest deck of
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_2.png)
 
-Rotate the platform so that you have access to the valve and can see the pressure gauges. You will now need to rotate the valve clockwise and looking at it to allow air to flow from the tank into the system:
+Rotate the platform so that you have access to the valve and can see the pressure gauges:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_3.png)
 
-Assuming you have done so correctly, you should now see the pressure gauges increase:
+You will now need to rotate the valve clockwise and looking at it to allow air to flow from the tank into the system:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_4.png)
+
+Assuming you have done so correctly, you should now see the pressure gauges increase:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
