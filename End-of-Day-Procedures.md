@@ -22,7 +22,7 @@ Platforms can only be charged one at a time. Generally, charge the platform that
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_1.png)
 
-Next, ENSURE THAT YOU UNPLUG THE RASPBERRY PI FROM THE POWER SUPPLY. Skipping this step can break the onboard computer:
+Next, ENSURE THAT YOU UNPLUG THE RASPBERRY PI AND THE JETSON FROM THE POWER SUPPLY. Skipping this step can break the onboard computers:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_2.png)
 
