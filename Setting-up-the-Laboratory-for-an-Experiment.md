@@ -7,7 +7,7 @@ To remove the table cover, perform the following:
 
 2. With each person on one side of the table, fold the cover by following these figures:
 
-![]()
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold1.pdf))
 
 ## Cleaning Procedures
 
