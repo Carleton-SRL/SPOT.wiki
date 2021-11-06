@@ -26,4 +26,23 @@ If extra cleaning is required, spray isopropyl alcohol onto the table liberally 
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have [their batteries charged](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures), have a [filled air tank installed](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-an-Air-Tank), have their [air bearings cleaned](https://github.com/Carleton-SRCL/SPOT/wiki/Cleaning-Air-Bearings), and [attach the ground truth system LED battery packs](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Ground-Truth-LED-Battery-Packs).
+To prepare the platforms for experiments, they must be fully assembled, have their batteries charged:
+
+Have a filled air tank installed:
+
+Have their air bearings cleaned:
+
+1. Wear the required PPE.
+2. Retrieve the isopropyl alcohol from the safety cabinet.
+3. Get Kimwipes from the cleaning supplies drawer in the lab.
+4. Ensure the platform is on it's stand such that the air bearings are accessible.
+5. [Install an air tank](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-an-Air-Tank) on the desired platform.
+6. Power on the platform.
+7. Open the software and run the GUI. Click on the button to float the desired platform. There should be an audible click and a change in pressure on the gauges.
+8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol dissolves the platform panels.
+9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for roughly 5 seconds. Wipe the edge of the bearing once as well. Repeat for each bearing, using a different portion of the Kimwipe for each bearing.
+10. Stop the execution of the float program.
+11. Return the alcohol to the cabinet.
+
+And have attached the ground truth system LED battery packs:
+
