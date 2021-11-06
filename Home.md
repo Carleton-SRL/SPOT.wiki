@@ -37,6 +37,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Installing an Air Tank](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-an-Air-Tank)
 * [Cleaning Air Bearings](https://github.com/Carleton-SRCL/SPOT/wiki/Cleaning-Air-Bearings)
+* [Installing Ground Truth LED Battery Packs](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Ground-Truth-LED-Battery-Packs)
 
 ## SRCL Shared Photos + Videos
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
