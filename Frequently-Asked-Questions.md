@@ -12,7 +12,7 @@ _* This happens occasionally, I've seen many experiments where it works one day 
 
 **I just finished an experiment, but clicking on “Save Data” does not extract any data… Furthermore, when I manually check on the Raspbbery pi, there is no saved data! What gives?**
 
-_* The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer to save on headroom. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist._
+_* The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist._
 
 **I just compared the experiment and simulation data, and there seems to be a significant error. What could be going on?**
 
