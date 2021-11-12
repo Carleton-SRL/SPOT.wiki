@@ -40,7 +40,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
-* [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
+* [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
 
 ## SRCL Shared Photos + Videos
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
