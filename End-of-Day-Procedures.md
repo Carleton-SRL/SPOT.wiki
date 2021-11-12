@@ -18,6 +18,8 @@ Then, simply adjust the corners.
 
 ## Charging the Platforms
 
+Demonstration video available here: https://www.youtube.com/watch?v=xsYStlZ-6JM
+
 Platforms can only be charged one at a time. Generally, charge the platform that has been used the most in a given day. To charge the platforms, plug in the platform charger to the timed wall adapter:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_1.png)
@@ -37,6 +39,8 @@ If the charging brick LED turns red, then the platform is charging:
 Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day, so there is little risk of causing damage by leaving the platform connected overnight.
 
 ## Charging the LED Batteries
+
+Demonstration video available here: https://www.youtube.com/watch?v=QDOmmAOT0T8
 
 Similar to the platforms, it is courteous to also ensure that the LED battery packs are charged for the next student. The charging dock can handle multiple packs at once, and it located next to the lab computer. 
 
