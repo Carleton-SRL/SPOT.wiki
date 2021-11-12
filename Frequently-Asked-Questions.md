@@ -26,10 +26,6 @@ _* Your best bet is to raise the issue in GitHub itself, as it will notify me an
 
 _* Great! I am always looking to add new features. Please contact me through GitHub or via my Carleton email address (alexcrain@cmail.carleton.ca)._
 
-**How can I get footage of my experiment?**
-
-_* The laboratory is equipped with 4 security cameras, with one positioned above the table to get a good view of the experiment. Footage is saved up to 24 hours. To pull footage, you must be using the laboratory PC. Open QC Viewer (shortcut in the taskbar), and tab over to playback. You can select LabCameras on the right, and load the last 24 hours._
-
 **When I try to float a platform/run thruster check, nothing happens. What did I do wrong?**
 
 _* When starting from a new PC, sometimes the default programs must be reinstalled. Please follow the setup procedure for [deploying basic SPOT functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)._
