@@ -1,6 +1,6 @@
 If the float platform/thruster validation/clean shutdown programs appear to not be functional, or you are setting up a new PC or Raspberry Pi, these steps are required to ensure basic spot functionality. 
 
-1. Open MATLAB 2020a go to your SPOT fork. Navigate to \SPOT\Useful_Code\\; this folder contains, as it says, useful code for SPOT. 
+1. Open MATLAB 2020a and go to your SPOT fork. Navigate to \SPOT\Useful_Code\\; this folder contains, as it says, useful code for SPOT. 
 
 2. In order for the float commands to work from the SPOT GUI, the FloatPlatform Simulink model must be compiled. Open the \FloatPlatform\\ folder and then open the FloatPlatform.slx diagram. 
 
