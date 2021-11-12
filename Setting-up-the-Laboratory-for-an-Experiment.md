@@ -26,7 +26,7 @@ If extra cleaning is required, spray isopropyl alcohol onto the table liberally 
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. 
+To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://www.youtube.com/watch?v=2yYhd5SsGks
 
 1. Simply unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
 
