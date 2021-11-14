@@ -1,1 +1,1 @@
-UNDER CONSTRUCTION! PLEASE CHECK BACK LATER :)
+In order to perform maintenance on the spacecraft, it is necessary to mechanically disassemble it, and then reassemble it. The following instructions will guide users through the process. These instructions are directly pulled from the assembly instructions PDF developed by Justin Kernot, and the PDF version is available here.
