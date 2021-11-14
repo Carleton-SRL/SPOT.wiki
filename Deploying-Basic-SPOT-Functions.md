@@ -2,7 +2,7 @@ If the float platform/thruster validation/clean shutdown programs appear to not 
 
 1. Open MATLAB 2020a and go to your SPOT fork. Navigate to \SPOT\Useful_Code\\; this folder contains, as it says, useful code for SPOT. 
 
-![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/dpsf_1.png)
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/dbsf_1.png)
 
 2. In order for the float commands to work from the SPOT GUI, the FloatPlatform Simulink model must be compiled. Open the \FloatPlatform\\ folder and then open the FloatPlatform.slx diagram. 
 
