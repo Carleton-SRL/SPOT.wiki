@@ -2,6 +2,8 @@ If the float platform/thruster validation/clean shutdown programs appear to not 
 
 1. Open MATLAB 2020a and go to your SPOT fork. Navigate to \SPOT\Useful_Code\\; this folder contains, as it says, useful code for SPOT. 
 
+![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/dpsf_1.png)
+
 2. In order for the float commands to work from the SPOT GUI, the FloatPlatform Simulink model must be compiled. Open the \FloatPlatform\\ folder and then open the FloatPlatform.slx diagram. 
 
 3. Under the Hardware tab, open the Hardware Settings. Navigate to the Hardware Implementation section and expand the Target Hardware resources. Ensure that under Board Parameters, the Device Address matches the IP address of the platform you wish to deploy to (for RED, it is 192.168.0.100, and for BLACK it is 192.168.0.101). Set the username and password ("pi" and "raspberry" by default).
