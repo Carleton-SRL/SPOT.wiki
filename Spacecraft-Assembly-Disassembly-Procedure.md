@@ -1,1 +1,3 @@
 In order to perform maintenance on the spacecraft, it is necessary to mechanically disassemble it, and then reassemble it. The following instructions will guide users through the process. These instructions are directly pulled from the assembly instructions PDF developed by Justin Kernot, and the PDF version is available [here](https://github.com/Carleton-SRCL/SPOT/blob/main/CAD_Files/Assembly%20Instructions/Assembly-Instructions.pdf).
+
+[](https://github.com/Carleton-SRCL/SPOT/blob/main/Photos/assmintr_1.png).
