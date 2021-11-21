@@ -4,7 +4,7 @@ Developing a device driver block falls into two categories:
 * Source blocks, which can read data from the destination hardware for further use in the Simulink diagram;
 * Sink blocks, which can take data from the Simulink diagram and pass it along to the destination hardware;
 
-This guide will cover the development of a source block, which is also referred to a "digital write" block by MathWorks. To demonstrate this process, we will develop a simple block that can read a text file located on the Raspberry Pi:
+This guide will cover the development of a source block, which is also referred to a "digital read" block by MathWorks. To demonstrate this process, we will develop a simple block that can read a text file located on the Raspberry Pi:
 
 # Creating a Project Folder
 The folder structure for a device driver block contains the following:
