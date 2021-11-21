@@ -14,4 +14,4 @@ The folder structure for a device driver block contains the following:
 
 These can be manually create by the user, or the user can run this simple command in the MALTAB command prompt to automatically create the folder structure:
 
-   codertarget.createDriverProject('my_driver')
+    codertarget.createDriverProject('my_driver')
