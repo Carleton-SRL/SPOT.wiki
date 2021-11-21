@@ -248,7 +248,7 @@ Allows you to create different types of constants that you can send to your gene
            end
        end
 
-Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be a the function we created that will read the contents of the WhoAmI text file. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
+Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be the function we created that will read the contents of the WhoAmI text file. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
 
            function y = stepImpl(obj)   %#ok<MANU>
                y = double(0); 
