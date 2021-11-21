@@ -43,6 +43,12 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
+* [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
+* [Power Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem)
+* [Reaction Wheel Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem)
+* [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
+* [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
+* [Vision System](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-System)
 
 ## SRCL Shared Photos + Videos
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
