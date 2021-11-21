@@ -208,93 +208,86 @@ The next step is to edit this object file. This can appear intimidating, but the
 
 Allows you to create different types of constants that you can send to your generated code. The first block are parameters that will show up as "editable" when you open the block in Simulink. The second block is identical to the first one, but the parameters can only be viewed in Simulink, not edited. The last block contains any constants that the user should never see or change. These sections:
 
-       methods (Access=protected)
-           function setupImpl(obj) %#ok<MANU>
-               if isempty(coder.target)
-                   % Place simulation setup code here
-               else
-                   % Call C-function implementing device initialization
-                   % coder.cinclude('source.h');
-                   % coder.ceval('source_init');
-               end
-           end
-           
-           function y = stepImpl(obj)   %#ok<MANU>
-               y = double(0);
-               if isempty(coder.target)
-                   % Place simulation output code here
-               else
-                   % Call C-function implementing device output
-                   %y = coder.ceval('source_output');
-               end
-           end
-           
-           function releaseImpl(obj) %#ok<MANU>
-               if isempty(coder.target)
-                   % Place simulation termination code here
-               else
-                   % Call C-function implementing device termination
-                   %coder.ceval('source_terminate');
-               end
-           end
-       end
+        methods (Access=protected)
+            function setupImpl(obj) %#ok<MANU>
+                if isempty(coder.target)
+                    % Place simulation setup code here
+                else
+                    % Call C-function implementing device initialization
+                    % coder.cinclude('sink.h');
+                    % coder.ceval('sink_init');
+                end
+            end
 
-Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be a the function we created that will read the contents of the WhoAmI text file. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
+            function stepImpl(obj,u)  %#ok<INUSD>
+                if isempty(coder.target)
+                    % Place simulation output code here 
+                else
+                    % Call C-function implementing device output
+                    %coder.ceval('sink_output',u);
+                end
+            end
 
-           function y = stepImpl(obj)   %#ok<MANU>
-               y = double(0); 
+            function releaseImpl(obj) %#ok<MANU>
+                if isempty(coder.target)
+                    % Place simulation termination code here
+                else
+                    % Call C-function implementing device termination
+                    %coder.ceval('sink_terminate');
+                end
+            end
+        end
+
+Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be the function we created that will print a double sent from Simulink to the Pi via the terminal. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
+
+           function stepImpl(obj, u)   %#ok<INUSD>
                if isempty(coder.target)
                    % Place simulation output code here
                else
                    % Call C-function implementing device output
-		       coder.cinclude('readpi_header.h');
-		       y = coder.ceval('whoAmI');
+		   coder.cinclude('showinput_header.h');
+		   coder.ceval('display_input',u);
                end
            end
 
-# Changing Block Outputs
+# Changing Block Inputs
 
-You will also need to confirm that you have set the correct number of inputs and outputs for your function. In this case, we will only have one output from the block, but to add more outputs navigate to the following code block:
+You will also need to confirm that you have set the correct number of inputs and outputs for your function. In this case, we will only have one input for the block, but to add more inputs navigate to the following code block:
 
-       methods (Access=protected)
-           %% Define output properties
-           function num = getNumInputsImpl(~)
-               num = 0;
-           end
-           
-           function num = getNumOutputsImpl(~)
-               num = 1;
-           end
-           
-           function flag = isOutputSizeLockedImpl(~,~)
-               flag = true;
-           end
-           
-           function varargout = isOutputFixedSizeImpl(~,~)
-               varargout{1} = true;
-           end
-           
-           function flag = isOutputComplexityLockedImpl(~,~)
-               flag = true;
-           end
-           
-           function varargout = isOutputComplexImpl(~)
-               varargout{1} = false;
-           end
-           
-           function varargout = getOutputSizeImpl(~)
-               varargout{1} = [1,1];
-           end
-           
-           function varargout = getOutputDataTypeImpl(~)
-               varargout{1} = 'double';
-           end
-           
-           function icon = getIconImpl(~)
-               % Define a string as the icon for the System block in Simulink.
-               icon = 'readpi';
-           end    
-       end
+        methods (Access=protected)
+            %% Define input properties
+            function num = getNumInputsImpl(~)
+                num = 1;
+            end
+
+            function num = getNumOutputsImpl(~)
+                num = 0;
+            end
+
+            function flag = isInputSizeLockedImpl(~,~)
+                flag = true;
+            end
+
+            function varargout = isInputFixedSizeImpl(~,~)
+                varargout{1} = true;
+            end
+
+            function flag = isInputComplexityLockedImpl(~,~)
+                flag = true;
+            end
+
+            function validateInputsImpl(~, u)
+                if isempty(coder.target)
+                    % Run input validation only in Simulation
+                    validateattributes(u,{'double'},{'scalar'},'','u');
+                end
+            end
+
+            function icon = getIconImpl(~)
+                % Define a string as the icon for the System block in Simulink.
+                icon = 'showinput';
+            end
+        end
 
 Change the number of outputs in the **getOutputSizeImpl(~)** function, like so:
 
