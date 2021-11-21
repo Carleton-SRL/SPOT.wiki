@@ -360,3 +360,90 @@ This would tell the code to expect a vector of 13 outputs. You can also have the
             icon = 'ReadArm_Position_Rates';
         end    
     end
+
+The last thing you'll need to do is add the paths for the source and include directories, which is located in the lack block of code:
+
+       methods (Static)
+           function name = getDescriptiveName()
+               name = 'readpi';
+           end
+           
+           function b = isSupportedContext(context)
+               b = context.isCodeGenTarget('rtw');
+           end
+           
+           function updateBuildInfo(buildInfo, context)
+               if context.isCodeGenTarget('rtw')
+                   % Update buildInfo
+                   srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
+                   includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
+                   addIncludePaths(buildInfo,includeDir);
+                   % Use the following API's to add include files, sources and
+                   % linker flags
+                   %addIncludeFiles(buildInfo,'source.h',includeDir);
+                   %addSourceFiles(buildInfo,'source.c',srcDir);
+                   %addLinkFlags(buildInfo,{'-lSource'});
+                   %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
+                   %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
+                   %addDefines(buildInfo,'MY_DEFINE_1')
+               end
+           end
+       end
+
+The default code should have the main include and src directories already defines, don't change this unless you have changed the structure of the device driver. This is also the code section where you would add any links for custom API; for example here is the build information for the Dynamixel actuators:
+
+    methods (Static)
+        function name = getDescriptiveName()
+            name = 'ReadArm_Position_Rates';
+        end
+        
+        function b = isSupportedContext(context)
+            b = context.isCodeGenTarget('rtw');
+        end
+        
+        function updateBuildInfo(buildInfo, context)
+            if context.isCodeGenTarget('rtw')
+                
+                % Update buildInfo
+                srcDir = fullfile(fileparts(mfilename('fullpath')),'src');
+                includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
+                addIncludePaths(buildInfo,includeDir);
+                
+                % Add all SOURCE files for compiling robotis software
+                addSourceFiles(buildInfo,'protocol2_packet_handler.cpp', srcDir);
+                addSourceFiles(buildInfo,'protocol1_packet_handler.cpp', srcDir);
+                addSourceFiles(buildInfo,'port_handler_windows.cpp', srcDir);
+                addSourceFiles(buildInfo,'port_handler_mac.cpp', srcDir);
+                addSourceFiles(buildInfo,'port_handler_linux.cpp', srcDir);
+                addSourceFiles(buildInfo,'port_handler_arduino.cpp', srcDir);
+                addSourceFiles(buildInfo,'port_handler.cpp', srcDir);
+                addSourceFiles(buildInfo,'packet_handler.cpp', srcDir);
+                addSourceFiles(buildInfo,'group_sync_write.cpp', srcDir);
+                addSourceFiles(buildInfo,'group_sync_read.cpp', srcDir);
+                addSourceFiles(buildInfo,'group_bulk_write.cpp', srcDir);
+                addSourceFiles(buildInfo,'group_bulk_read.cpp', srcDir);
+                addSourceFiles(buildInfo,'dynamixel_functions.cpp', srcDir);
+                
+                % Add all INCLUDE files for compiling robotis software
+                addIncludeFiles(buildInfo,'protocol2_packet_handler.h',includeDir);
+                addIncludeFiles(buildInfo,'protocol1_packet_handler.h',includeDir);
+                addIncludeFiles(buildInfo,'port_handler_windows.h',includeDir);
+                addIncludeFiles(buildInfo,'port_handler_mac.h',includeDir);
+                addIncludeFiles(buildInfo,'port_handler_linux.h',includeDir);
+                addIncludeFiles(buildInfo,'port_handler.h',includeDir);
+                addIncludeFiles(buildInfo,'packet_handler.h',includeDir);
+                addIncludeFiles(buildInfo,'group_sync_write.h',includeDir);
+                addIncludeFiles(buildInfo,'group_sync_read.h',includeDir);
+                addIncludeFiles(buildInfo,'group_bulk_write.h',includeDir);
+                addIncludeFiles(buildInfo,'group_bulk_read.h',includeDir);
+                addIncludeFiles(buildInfo,'dynamixel_sdk.h',includeDir);
+                addIncludeFiles(buildInfo,'port_handler_arduino.h',includeDir);
+                addIncludeFiles(buildInfo,'dynamixel_functions.h',includeDir)
+                
+                %addLinkFlags(buildInfo,{'-lSource'});
+                %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
+                %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
+                %addDefines(buildInfo,'MY_DEFINE_1')
+            end
+        end
+    end
