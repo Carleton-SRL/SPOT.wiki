@@ -246,7 +246,117 @@ Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseI
                    % Place simulation output code here
                else
                    % Call C-function implementing device output
-		   coder.cinclude('readpi_header.h');
-		   y = coder.ceval('whoAmI');
+		       coder.cinclude('readpi_header.h');
+		       y = coder.ceval('whoAmI');
                end
            end
+
+You will also need to confirm that you have set the correct number of inputs and outputs for your function. In this case, we will only have one output from the block, but to add more outputs navigate to the following code block:
+
+       methods (Access=protected)
+           %% Define output properties
+           function num = getNumInputsImpl(~)
+               num = 0;
+           end
+           
+           function num = getNumOutputsImpl(~)
+               num = 1;
+           end
+           
+           function flag = isOutputSizeLockedImpl(~,~)
+               flag = true;
+           end
+           
+           function varargout = isOutputFixedSizeImpl(~,~)
+               varargout{1} = true;
+           end
+           
+           function flag = isOutputComplexityLockedImpl(~,~)
+               flag = true;
+           end
+           
+           function varargout = isOutputComplexImpl(~)
+               varargout{1} = false;
+           end
+           
+           function varargout = getOutputSizeImpl(~)
+               varargout{1} = [1,1];
+           end
+           
+           function varargout = getOutputDataTypeImpl(~)
+               varargout{1} = 'double';
+           end
+           
+           function icon = getIconImpl(~)
+               % Define a string as the icon for the System block in Simulink.
+               icon = 'readpi';
+           end    
+       end
+
+Change the number of outputs in the **getOutputSizeImpl(~)** function, like so:
+
+           function varargout = getOutputSizeImpl(~)
+               varargout{1} = [1,13];
+           end
+
+This would tell the code to expect a vector of 13 outputs. You can also have the block output the variables independently (not in a vector). Here is an example code snippet with 6 individual outputs:
+
+    methods (Access=protected)
+        %% Define output properties
+        function num = getNumInputsImpl(~)
+            num = 0;
+        end
+        
+        function num = getNumOutputsImpl(~)
+            num = 6;
+        end
+        
+        function flag = isOutputSizeLockedImpl(~,~)
+            flag = true;
+        end
+        
+        function varargout = isOutputFixedSizeImpl(~,~)
+            varargout{1} = true;
+            varargout{2} = true;
+            varargout{3} = true;
+            varargout{4} = true;
+            varargout{5} = true;
+            varargout{6} = true;
+        end
+        
+        function flag = isOutputComplexityLockedImpl(~,~)
+            flag = true;
+        end
+        
+        function varargout = isOutputComplexImpl(~)
+            varargout{1} = false;
+            varargout{2} = false;
+            varargout{3} = false;
+            varargout{4} = false;
+            varargout{5} = false;
+            varargout{6} = false;
+        end
+        
+        function varargout = getOutputSizeImpl(~)
+            varargout{1} = [1,1];
+            varargout{2} = [1,1];
+            varargout{3} = [1,1];
+            varargout{4} = [1,1];
+            varargout{5} = [1,1];
+            varargout{6} = [1,1];
+        end
+        
+        function varargout = getOutputDataTypeImpl(~)
+            varargout{1} = 'double';
+            varargout{2} = 'double';
+            varargout{3} = 'double';
+            varargout{4} = 'double';
+            varargout{5} = 'double';
+            varargout{6} = 'double';
+        end
+        
+        function icon = getIconImpl(~)
+            % Define a string as the icon for the System block in Simulink.
+            icon = 'ReadArm_Position_Rates';
+        end    
+    end
