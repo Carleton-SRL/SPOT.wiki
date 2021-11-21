@@ -6,7 +6,7 @@ Developing a device driver block falls into two categories:
 
 This guide will cover the development of a source block, which is also referred to a "digital read" block by MathWorks. To demonstrate this process, we will develop a simple block that can read a text file located on the Raspberry Pi:
 
-# Creating a Project Folder
+# Source Block Development
 The folder structure for a device driver block contains the following:
 * A System Object file;
 * A _src_ folder;
@@ -191,5 +191,51 @@ Then, save the file as _readpi_header.h_ and move it to the _include_ folder. We
        end
    end
    
+The next step is to edit this object file. This can appear intimidating, but the structure is actually quite well laid out. These sections:
 
+       properties
+           % Public, tunable properties.
+       end
+       
+       properties (Nontunable)
+           % Public, non-tunable properties.
+       end
+       
+       properties (Access = private)
+           % Pre-computed constants.
+       end
 
+Allows you to create different types of constants that you can send to your generated code. The first block are parameters that will show up as "editable" when you open the block in Simulink. The second block is identical to the first one, but the parameters can only be viewed in Simulink, not edited. The last block contains any constants that the user should never see or change. These sections:
+
+       methods (Access=protected)
+           function setupImpl(obj) %#ok<MANU>
+               if isempty(coder.target)
+                   % Place simulation setup code here
+               else
+                   % Call C-function implementing device initialization
+                   % coder.cinclude('source.h');
+                   % coder.ceval('source_init');
+               end
+           end
+           
+           function y = stepImpl(obj)   %#ok<MANU>
+               y = double(0);
+               if isempty(coder.target)
+                   % Place simulation output code here
+               else
+                   % Call C-function implementing device output
+                   %y = coder.ceval('source_output');
+               end
+           end
+           
+           function releaseImpl(obj) %#ok<MANU>
+               if isempty(coder.target)
+                   % Place simulation termination code here
+               else
+                   % Call C-function implementing device termination
+                   %coder.ceval('source_terminate');
+               end
+           end
+       end
+
+Contain the most critical functions,
