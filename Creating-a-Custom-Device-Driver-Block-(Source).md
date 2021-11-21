@@ -6,7 +6,7 @@ Developing a device driver block falls into two categories:
 
 This guide will cover the development of a source block, which is also referred to a "digital read" block by MathWorks. To demonstrate this process, we will develop a simple block that can read a text file located on the Raspberry Pi:
 
-# Source Block Development
+# Driver Folder Structure
 The folder structure for a device driver block contains the following:
 * A System Object file;
 * A _src_ folder;
@@ -16,9 +16,11 @@ These can be manually create by the user, or the user can run this simple comman
 
     codertarget.createDriverProject('readpi_file')
 
-Once this command has been run, you should see the following folders:
+For this example, you can delete the "Sink" file. 
 
-For this example, you can delete the "Sink" file. Next, create a new MATLAB file and write the following code, which reads the contents of a file called "WhoAmI.txt" and prints the content to Simulink:
+# Writing Source Code
+
+Next, create a new MATLAB file and write the following code, which reads the contents of a file called "WhoAmI.txt" and prints the content to Simulink:
 
     #include <iostream>
     #include <iomanip>
@@ -35,13 +37,21 @@ For this example, you can delete the "Sink" file. Next, create a new MATLAB file
        return platformID;
     }
 
-Save the file as _readpi_source.cpp_, and move the file to the _src_ folder. Now, create another new MATLAB file and copy the following code. This will be the header file:
+Save the file as _readpi_source.cpp_, and move the file to the _src_ folder. 
+
+# Writing Header Code
+
+Now, create another new MATLAB file and copy the following code. This will be the header file:
 
     #include "rtwtypes.h"
 
     double whoAmI();
 
-Then, save the file as _readpi_header.h_ and move it to the _include_ folder. We will now return to the top level of the folder structure and rename the _Source.m_ file. We will instead name it _readpi.m_; once it's been renamed, open the file. In this file, you'll need to rename everything that had "Source" in it with the name of your file, which is now "readpi". The code should now look like this:
+Then, save the file as _readpi_header.h_ and move it to the _include_ folder. 
+
+# Coding a System Object 
+
+We will now return to the top level of the folder structure and rename the _Source.m_ file. We will instead name it _readpi.m_; once it's been renamed, open the file. In this file, you'll need to rename everything that had "Source" in it with the name of your file, which is now "readpi". The code should now look like this:
 
     classdef readpi < realtime.internal.SourceSampleTime ...
            & coder.ExternalDependency ...
@@ -251,6 +261,8 @@ Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseI
                end
            end
 
+# Changing Block Outputs
+
 You will also need to confirm that you have set the correct number of inputs and outputs for your function. In this case, we will only have one output from the block, but to add more outputs navigate to the following code block:
 
        methods (Access=protected)
@@ -360,6 +372,8 @@ This would tell the code to expect a vector of 13 outputs. You can also have the
             icon = 'ReadArm_Position_Rates';
         end    
     end
+
+# Editing the Build Information
 
 The last thing you'll need to do is add the paths for the source and include directories, which is located in the last block of code:
 
