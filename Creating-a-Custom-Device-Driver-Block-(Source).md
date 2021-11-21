@@ -199,7 +199,7 @@ We will now return to the top level of the folder structure and rename the _Sour
                end
            end
        end
-   end
+    end
    
 The next step is to edit this object file. This can appear intimidating, but the structure is actually quite well laid out. These sections:
 
