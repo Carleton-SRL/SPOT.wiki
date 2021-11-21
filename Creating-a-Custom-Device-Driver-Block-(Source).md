@@ -18,3 +18,20 @@ These can be manually create by the user, or the user can run this simple comman
 
 Once this command has been run, you should see the following folders:
 
+For this example, you can delete the "Sink" file. Next, create a new MATLAB file and write the following code, which reads the contents of a file called "WhoAmI.txt" and prints the content to Simulink:
+
+    #include <iostream>
+    #include <iomanip>
+    #include <fstream>
+
+    #include "resource_headers.h"
+    using namespace std;
+
+    double whoAmI()
+    {
+       double platformID = 0;
+       std::idstream whoAmI_textFile("/home/pi/ExperimentSoftware/WhoAmI.txt");
+       whoAmI_textFile >> platformID;
+       return platformID;
+    }
+    
