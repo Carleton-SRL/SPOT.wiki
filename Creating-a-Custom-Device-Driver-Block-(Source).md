@@ -361,7 +361,7 @@ This would tell the code to expect a vector of 13 outputs. You can also have the
         end    
     end
 
-The last thing you'll need to do is add the paths for the source and include directories, which is located in the lack block of code:
+The last thing you'll need to do is add the paths for the source and include directories, which is located in the last block of code:
 
        methods (Static)
            function name = getDescriptiveName()
