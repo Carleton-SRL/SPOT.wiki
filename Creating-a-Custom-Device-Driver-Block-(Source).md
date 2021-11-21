@@ -12,7 +12,7 @@ The folder structure for a device driver block contains the following:
 * A _src_ folder;
 * An _include_ folder;
 
-These can be manually create by the user, or the user can run this simple command in the MALTAB command prompt to automatically create the folder structure, where the string 'my_driver' can be replaced with the name of your custom function. For our example, let's use:
+These can be manually created by the user, or the user can run this simple command in the MALTAB command prompt to automatically create the folder structure, where the string 'my_driver' can be replaced with the name of your custom function. For our example, let's use:
 
     codertarget.createDriverProject('readpi_file')
 
