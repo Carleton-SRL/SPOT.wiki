@@ -373,6 +373,23 @@ This would tell the code to expect a vector of 13 outputs. You can also have the
         end    
     end
 
+Note that when the outputs are no longer a vector, the step function will also need to be changed, like so:
+
+        function [y1, y2, y3, y4, y5, y6] = stepImpl(obj)
+            
+            y1  = double(0);
+            y2  = double(0);
+            y3  = double(0);
+            y4  = double(0);
+            y5  = double(0);
+            y6  = double(0);
+
+            if isempty(coder.target)
+                % Place simulation output code here
+            else
+
+            end
+
 # Editing the Build Information
 
 The last thing you'll need to do is add the paths for the source and include directories, which is located in the last block of code:
