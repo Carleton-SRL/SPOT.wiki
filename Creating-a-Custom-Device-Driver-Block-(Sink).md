@@ -289,104 +289,90 @@ You will also need to confirm that you have set the correct number of inputs and
             end
         end
 
-Change the number of outputs in the **getOutputSizeImpl(~)** function, like so:
-
-           function varargout = getOutputSizeImpl(~)
-               varargout{1} = [1,13];
-           end
-
-This would tell the code to expect a vector of 13 outputs. You can also have the block output the variables independently (not in a vector). Here is an example code snippet with 6 individual outputs:
+To accept more then one input, the following changes would need to be made to the code:
 
     methods (Access=protected)
-        %% Define output properties
+        %% Define input properties
         function num = getNumInputsImpl(~)
-            num = 0;
+            num = 3;
         end
         
         function num = getNumOutputsImpl(~)
-            num = 6;
+            num = 0;
         end
         
-        function flag = isOutputSizeLockedImpl(~,~)
+        function flag = isInputSizeLockedImpl(~,~)
             flag = true;
         end
         
-        function varargout = isOutputFixedSizeImpl(~,~)
+        function varargout = isInputFixedSizeImpl(~,~)
             varargout{1} = true;
-            varargout{2} = true;
-            varargout{3} = true;
-            varargout{4} = true;
-            varargout{5} = true;
-            varargout{6} = true;
         end
         
-        function flag = isOutputComplexityLockedImpl(~,~)
+        function flag = isInputComplexityLockedImpl(~,~)
             flag = true;
         end
         
-        function varargout = isOutputComplexImpl(~)
-            varargout{1} = false;
-            varargout{2} = false;
-            varargout{3} = false;
-            varargout{4} = false;
-            varargout{5} = false;
-            varargout{6} = false;
-        end
-        
-        function varargout = getOutputSizeImpl(~)
-            varargout{1} = [1,1];
-            varargout{2} = [1,1];
-            varargout{3} = [1,1];
-            varargout{4} = [1,1];
-            varargout{5} = [1,1];
-            varargout{6} = [1,1];
-        end
-        
-        function varargout = getOutputDataTypeImpl(~)
-            varargout{1} = 'double';
-            varargout{2} = 'double';
-            varargout{3} = 'double';
-            varargout{4} = 'double';
-            varargout{5} = 'double';
-            varargout{6} = 'double';
+        function validateInputsImpl(~, u1, u2, u3)
+            if isempty(coder.target)
+                % Run input validation only in Simulation
+                validateattributes(u1,{'double'},{'scalar'},'','u1');
+                validateattributes(u2,{'double'},{'scalar'},'','u2');
+                validateattributes(u3,{'double'},{'scalar'},'','u3');
+            end
         end
         
         function icon = getIconImpl(~)
             % Define a string as the icon for the System block in Simulink.
-            icon = 'ReadArm_Position_Rates';
-        end    
+            icon = 'MoveArm_Speed';
+        end  
+        
     end
+
+It's important to note here that you will also need to change the inputs to the step function, like so:
+
+        function stepImpl(~, u1, u2, u3)  
+            if isempty(coder.target)
+                % Place simulation output code here 
+            else
+                % Call C-function implementing device output
+                %coder.ceval('sink_output',u);
+                 coder.cinclude('dynamixel_sdk.h');
+                 coder.cinclude('dynamixel_functions.h');
+                 coder.ceval('command_dynamixel_speed',u1, u2, u3);
+            end
+        end
 
 # Editing the Build Information
 
 The last thing you'll need to do is add the paths for the source and include directories, which is located in the last block of code:
 
-       methods (Static)
-           function name = getDescriptiveName()
-               name = 'readpi';
-           end
-           
-           function b = isSupportedContext(context)
-               b = context.isCodeGenTarget('rtw');
-           end
-           
-           function updateBuildInfo(buildInfo, context)
-               if context.isCodeGenTarget('rtw')
-                   % Update buildInfo
-                   srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
-                   includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
-                   addIncludePaths(buildInfo,includeDir);
-                   % Use the following API's to add include files, sources and
-                   % linker flags
-                   %addIncludeFiles(buildInfo,'source.h',includeDir);
-                   %addSourceFiles(buildInfo,'source.c',srcDir);
-                   %addLinkFlags(buildInfo,{'-lSource'});
-                   %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
-                   %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
-                   %addDefines(buildInfo,'MY_DEFINE_1')
-               end
-           end
-       end
+        methods (Static)
+            function name = getDescriptiveName()
+                name = 'showinput';
+            end
+
+            function b = isSupportedContext(context)
+                b = context.isCodeGenTarget('rtw');
+            end
+
+            function updateBuildInfo(buildInfo, context)
+                if context.isCodeGenTarget('rtw')
+                    % Update buildInfo
+                    srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
+                    includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
+                    addIncludePaths(buildInfo,includeDir);
+                    % Use the following API's to add include files, sources and
+                    % linker flags
+                    %addIncludeFiles(buildInfo,'source.h',includeDir);
+                    %addSourceFiles(buildInfo,'source.c',srcDir);
+                    %addLinkFlags(buildInfo,{'-lSource'});
+                    %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
+                    %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
+                    %addDefines(buildInfo,'MY_DEFINE_1')
+                end
+            end
+        end
 
 The default code should have the main include and src directories already defines, don't change this unless you have changed the structure of the device driver. This is also the code section where you would add any links for custom API; for example here is the build information for the Dynamixel actuators:
 
