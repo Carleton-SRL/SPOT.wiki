@@ -447,3 +447,5 @@ The default code should have the main include and src directories already define
             end
         end
     end
+
+At this point, you have created all the code required! The final step is to bring this code into MATLAB. Simply open a Simulink diagram, and drag in a System Object block.
