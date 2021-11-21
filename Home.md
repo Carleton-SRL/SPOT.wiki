@@ -36,6 +36,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Arm Specific Software](https://github.com/Carleton-SRCL/SPOT/wiki/Arm-Specific-Software)
 
 ## Custom Device Drivers
+* [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Phasespace Tracking Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Phasespace-Tracking-Code-Overview)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
