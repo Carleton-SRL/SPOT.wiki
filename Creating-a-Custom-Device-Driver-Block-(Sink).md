@@ -14,30 +14,27 @@ The folder structure for a device driver block contains the following:
 
 These can be manually created by the user, or the user can run this simple command in the MALTAB command prompt to automatically create the folder structure, where the string 'my_driver' can be replaced with the name of your custom function. For our example, let's use:
 
-    codertarget.createDriverProject('readpi_file')
+    codertarget.createDriverProject('showinput_file')
 
-For this example, you can delete the "Sink" file. 
+For this example, you can delete the "Source" file. 
 
 # Writing Source Code
 
-Next, create a new MATLAB file and write the following code, which reads the contents of a file called "WhoAmI.txt" and prints the content to Simulink:
+Next, create a new MATLAB file and write the following code, which will take one Simulink input (of data type double) and will print it to the terminal on the Raspberry Pi:
 
     #include <iostream>
     #include <iomanip>
     #include <fstream>
 
-    #include "readpi_header.h"
+    #include "showinput_header.h"
     using namespace std;
 
-    double whoAmI()
+    double display_input(double input_data)
     {
-       double platformID = 0;
-       std::idstream whoAmI_textFile("/home/pi/ExperimentSoftware/WhoAmI.txt");
-       whoAmI_textFile >> platformID;
-       return platformID;
+       printf("Input data: %f\n",input_data);
     }
 
-Save the file as _readpi_source.cpp_, and move the file to the _src_ folder. 
+Save the file as _showinput_source.cpp_, and move the file to the _src_ folder. 
 
 # Writing Header Code
 
@@ -45,160 +42,154 @@ Now, create another new MATLAB file and copy the following code. This will be th
 
     #include "rtwtypes.h"
 
-    double whoAmI();
+    double display_input();
 
-Then, save the file as _readpi_header.h_ and move it to the _include_ folder. 
+Then, save the file as _showinput_header.h_ and move it to the _include_ folder. 
 
 # Coding a System Object 
 
-We will now return to the top level of the folder structure and rename the _Source.m_ file. We will instead name it _readpi.m_; once it's been renamed, open the file. In this file, you'll need to rename everything that had "Source" in it with the name of your file, which is now "readpi". The code should now look like this:
+We will now return to the top level of the folder structure and rename the _Sink.m_ file. We will instead name it _showinput.m_; once it's been renamed, open the file. In this file, you'll need to rename everything that had "Sink" in it with the name of your file, which is now "showinput". The code should now look like this:
 
-    classdef readpi < realtime.internal.SourceSampleTime ...
-           & coder.ExternalDependency ...
-           & matlab.system.mixin.Propagates ...
-           & matlab.system.mixin.CustomIcon
-       %
-       % System object template for a source block.
-       % 
-       % This template includes most, but not all, possible properties,
-       % attributes, and methods that you can implement for a System object in
-       % Simulink.
-       %
-       % NOTE: When renaming the class name readpi, the file name and
-       % constructor name must be updated to use the class name.
-       %
-       
-       % Copyright 2016-2018 The MathWorks, Inc.
-       %#codegen
-       %#ok<*EMCA>
-       
-       properties
-           % Public, tunable properties.
-       end
-       
-       properties (Nontunable)
-           % Public, non-tunable properties.
-       end
-       
-       properties (Access = private)
-           % Pre-computed constants.
-       end
-       
-       methods
-           % Constructor
-           function obj = readpi(varargin)
-               % Support name-value pair arguments when constructing the object.
-               setProperties(obj,nargin,varargin{:});
-           end
-       end
-       
-       methods (Access=protected)
-           function setupImpl(obj) %#ok<MANU>
-               if isempty(coder.target)
-                   % Place simulation setup code here
-               else
-                   % Call C-function implementing device initialization
-                   % coder.cinclude('source.h');
-                   % coder.ceval('source_init');
-               end
-           end
-           
-           function y = stepImpl(obj)   %#ok<MANU>
-               y = double(0);
-               if isempty(coder.target)
-                   % Place simulation output code here
-               else
-                   % Call C-function implementing device output
-                   %y = coder.ceval('source_output');
-               end
-           end
-           
-           function releaseImpl(obj) %#ok<MANU>
-               if isempty(coder.target)
-                   % Place simulation termination code here
-               else
-                   % Call C-function implementing device termination
-                   %coder.ceval('source_terminate');
-               end
-           end
-       end
-       
-       methods (Access=protected)
-           %% Define output properties
-           function num = getNumInputsImpl(~)
-               num = 0;
-           end
-           
-           function num = getNumOutputsImpl(~)
-               num = 1;
-           end
-           
-           function flag = isOutputSizeLockedImpl(~,~)
-               flag = true;
-           end
-           
-           function varargout = isOutputFixedSizeImpl(~,~)
-               varargout{1} = true;
-           end
-           
-           function flag = isOutputComplexityLockedImpl(~,~)
-               flag = true;
-           end
-           
-           function varargout = isOutputComplexImpl(~)
-               varargout{1} = false;
-           end
-           
-           function varargout = getOutputSizeImpl(~)
-               varargout{1} = [1,1];
-           end
-           
-           function varargout = getOutputDataTypeImpl(~)
-               varargout{1} = 'double';
-           end
-           
-           function icon = getIconImpl(~)
-               % Define a string as the icon for the System block in Simulink.
-               icon = 'readpi';
-           end    
-       end
-       
-       methods (Static, Access=protected)
-           function simMode = getSimulateUsingImpl(~)
-               simMode = 'Interpreted execution';
-           end
-           
-           function isVisible = showSimulateUsingImpl
-               isVisible = false;
-           end
-       end
-       
-       methods (Static)
-           function name = getDescriptiveName()
-               name = 'readpi';
-           end
-           
-           function b = isSupportedContext(context)
-               b = context.isCodeGenTarget('rtw');
-           end
-           
-           function updateBuildInfo(buildInfo, context)
-               if context.isCodeGenTarget('rtw')
-                   % Update buildInfo
-                   srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
-                   includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
-                   addIncludePaths(buildInfo,includeDir);
-                   % Use the following API's to add include files, sources and
-                   % linker flags
-                   %addIncludeFiles(buildInfo,'source.h',includeDir);
-                   %addSourceFiles(buildInfo,'source.c',srcDir);
-                   %addLinkFlags(buildInfo,{'-lSource'});
-                   %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
-                   %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
-                   %addDefines(buildInfo,'MY_DEFINE_1')
-               end
-           end
-       end
+    classdef showinput < matlab.System ...
+            & coder.ExternalDependency ...
+            & matlab.system.mixin.Propagates ...
+            & matlab.system.mixin.CustomIcon
+        %
+        % System object template for a sink block.
+        % 
+        % This template includes most, but not all, possible properties,
+        % attributes, and methods that you can implement for a System object in
+        % Simulink.
+        %
+        % NOTE: When renaming the class name Sink, the file name and
+        % constructor name must be updated to use the class name.
+        %
+
+        % Copyright 2016-2018 The MathWorks, Inc.
+        %#codegen
+        %#ok<*EMCA>
+
+        properties
+            % Public, tunable properties.
+        end
+
+        properties (Nontunable)
+            % Public, non-tunable properties.
+        end
+
+        properties (Access = private)
+            % Pre-computed constants.
+        end
+
+        methods
+            % Constructor
+            function obj = showinput(varargin)
+                % Support name-value pair arguments when constructing the object.
+                setProperties(obj,nargin,varargin{:});
+            end
+        end
+
+        methods (Access=protected)
+            function setupImpl(obj) %#ok<MANU>
+                if isempty(coder.target)
+                    % Place simulation setup code here
+                else
+                    % Call C-function implementing device initialization
+                    % coder.cinclude('sink.h');
+                    % coder.ceval('sink_init');
+                end
+            end
+
+            function stepImpl(obj,u)  %#ok<INUSD>
+                if isempty(coder.target)
+                    % Place simulation output code here 
+                else
+                    % Call C-function implementing device output
+                    %coder.ceval('sink_output',u);
+                end
+            end
+
+            function releaseImpl(obj) %#ok<MANU>
+                if isempty(coder.target)
+                    % Place simulation termination code here
+                else
+                    % Call C-function implementing device termination
+                    %coder.ceval('sink_terminate');
+                end
+            end
+        end
+
+        methods (Access=protected)
+            %% Define input properties
+            function num = getNumInputsImpl(~)
+                num = 1;
+            end
+
+            function num = getNumOutputsImpl(~)
+                num = 0;
+            end
+
+            function flag = isInputSizeLockedImpl(~,~)
+                flag = true;
+            end
+
+            function varargout = isInputFixedSizeImpl(~,~)
+                varargout{1} = true;
+            end
+
+            function flag = isInputComplexityLockedImpl(~,~)
+                flag = true;
+            end
+
+            function validateInputsImpl(~, u)
+                if isempty(coder.target)
+                    % Run input validation only in Simulation
+                    validateattributes(u,{'double'},{'scalar'},'','u');
+                end
+            end
+
+            function icon = getIconImpl(~)
+                % Define a string as the icon for the System block in Simulink.
+                icon = 'showinput';
+            end
+        end
+
+        methods (Static, Access=protected)
+            function simMode = getSimulateUsingImpl(~)
+                simMode = 'Interpreted execution';
+            end
+
+            function isVisible = showSimulateUsingImpl
+                isVisible = false;
+            end
+        end
+
+        methods (Static)
+            function name = getDescriptiveName()
+                name = 'showinput';
+            end
+
+            function b = isSupportedContext(context)
+                b = context.isCodeGenTarget('rtw');
+            end
+
+            function updateBuildInfo(buildInfo, context)
+                if context.isCodeGenTarget('rtw')
+                    % Update buildInfo
+                    srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
+                    includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
+                    addIncludePaths(buildInfo,includeDir);
+                    % Use the following API's to add include files, sources and
+                    % linker flags
+                    %addIncludeFiles(buildInfo,'source.h',includeDir);
+                    %addSourceFiles(buildInfo,'source.c',srcDir);
+                    %addLinkFlags(buildInfo,{'-lSource'});
+                    %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
+                    %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
+                    %addDefines(buildInfo,'MY_DEFINE_1')
+                end
+            end
+        end
     end
    
 The next step is to edit this object file. This can appear intimidating, but the structure is actually quite well laid out. These sections:
