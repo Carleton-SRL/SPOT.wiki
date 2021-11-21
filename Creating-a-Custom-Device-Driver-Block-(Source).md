@@ -24,7 +24,7 @@ For this example, you can delete the "Sink" file. Next, create a new MATLAB file
     #include <iomanip>
     #include <fstream>
 
-    #include "resource_headers.h"
+    #include "readpi_header.h"
     using namespace std;
 
     double whoAmI()
@@ -34,4 +34,162 @@ For this example, you can delete the "Sink" file. Next, create a new MATLAB file
        whoAmI_textFile >> platformID;
        return platformID;
     }
-    
+
+Save the file as _readpi_source.cpp_, and move the file to the _src_ folder. Now, create another new MATLAB file and copy the following code. This will be the header file:
+
+    #include "rtwtypes.h"
+
+    double whoAmI();
+
+Then, save the file as _readpi_header.h_ and move it to the _include_ folder. We will now return to the top level of the folder structure and rename the _Source.m_ file. We will instead name it _readpi.m_; once it's been renamed, open the file. In this file, you'll need to rename everything that had "Source" in it with the name of your file, which is now "readpi". The code should now look like this:
+
+   classdef readpi < realtime.internal.SourceSampleTime ...
+           & coder.ExternalDependency ...
+           & matlab.system.mixin.Propagates ...
+           & matlab.system.mixin.CustomIcon
+       %
+       % System object template for a source block.
+       % 
+       % This template includes most, but not all, possible properties,
+       % attributes, and methods that you can implement for a System object in
+       % Simulink.
+       %
+       % NOTE: When renaming the class name readpi, the file name and
+       % constructor name must be updated to use the class name.
+       %
+       
+       % Copyright 2016-2018 The MathWorks, Inc.
+       %#codegen
+       %#ok<*EMCA>
+       
+       properties
+           % Public, tunable properties.
+       end
+       
+       properties (Nontunable)
+           % Public, non-tunable properties.
+       end
+       
+       properties (Access = private)
+           % Pre-computed constants.
+       end
+       
+       methods
+           % Constructor
+           function obj = readpi(varargin)
+               % Support name-value pair arguments when constructing the object.
+               setProperties(obj,nargin,varargin{:});
+           end
+       end
+       
+       methods (Access=protected)
+           function setupImpl(obj) %#ok<MANU>
+               if isempty(coder.target)
+                   % Place simulation setup code here
+               else
+                   % Call C-function implementing device initialization
+                   % coder.cinclude('source.h');
+                   % coder.ceval('source_init');
+               end
+           end
+           
+           function y = stepImpl(obj)   %#ok<MANU>
+               y = double(0);
+               if isempty(coder.target)
+                   % Place simulation output code here
+               else
+                   % Call C-function implementing device output
+                   %y = coder.ceval('source_output');
+               end
+           end
+           
+           function releaseImpl(obj) %#ok<MANU>
+               if isempty(coder.target)
+                   % Place simulation termination code here
+               else
+                   % Call C-function implementing device termination
+                   %coder.ceval('source_terminate');
+               end
+           end
+       end
+       
+       methods (Access=protected)
+           %% Define output properties
+           function num = getNumInputsImpl(~)
+               num = 0;
+           end
+           
+           function num = getNumOutputsImpl(~)
+               num = 1;
+           end
+           
+           function flag = isOutputSizeLockedImpl(~,~)
+               flag = true;
+           end
+           
+           function varargout = isOutputFixedSizeImpl(~,~)
+               varargout{1} = true;
+           end
+           
+           function flag = isOutputComplexityLockedImpl(~,~)
+               flag = true;
+           end
+           
+           function varargout = isOutputComplexImpl(~)
+               varargout{1} = false;
+           end
+           
+           function varargout = getOutputSizeImpl(~)
+               varargout{1} = [1,1];
+           end
+           
+           function varargout = getOutputDataTypeImpl(~)
+               varargout{1} = 'double';
+           end
+           
+           function icon = getIconImpl(~)
+               % Define a string as the icon for the System block in Simulink.
+               icon = 'readpi';
+           end    
+       end
+       
+       methods (Static, Access=protected)
+           function simMode = getSimulateUsingImpl(~)
+               simMode = 'Interpreted execution';
+           end
+           
+           function isVisible = showSimulateUsingImpl
+               isVisible = false;
+           end
+       end
+       
+       methods (Static)
+           function name = getDescriptiveName()
+               name = 'readpi';
+           end
+           
+           function b = isSupportedContext(context)
+               b = context.isCodeGenTarget('rtw');
+           end
+           
+           function updateBuildInfo(buildInfo, context)
+               if context.isCodeGenTarget('rtw')
+                   % Update buildInfo
+                   srcDir = fullfile(fileparts(mfilename('fullpath')),'src'); %#ok<NASGU>
+                   includeDir = fullfile(fileparts(mfilename('fullpath')),'include');
+                   addIncludePaths(buildInfo,includeDir);
+                   % Use the following API's to add include files, sources and
+                   % linker flags
+                   %addIncludeFiles(buildInfo,'source.h',includeDir);
+                   %addSourceFiles(buildInfo,'source.c',srcDir);
+                   %addLinkFlags(buildInfo,{'-lSource'});
+                   %addLinkObjects(buildInfo,'sourcelib.a',srcDir);
+                   %addCompileFlags(buildInfo,{'-D_DEBUG=1'});
+                   %addDefines(buildInfo,'MY_DEFINE_1')
+               end
+           end
+       end
+   end
+   
+
+
