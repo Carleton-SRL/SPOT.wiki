@@ -2,7 +2,7 @@ At the end of the day, there are a number of procedures to follow to keep the la
 
 ## Packing up the Table
 
-Packing up the table is simple. You do not need to wipe down the table using isopropyl alcohol, simple place the folded table cover in the center of the table as shown:
+Packing up the table is simple. You do not need to wipe down the table using isopropyl alcohol, simple place the folded table cover in the center of the table as shown in the images below (or as shown in the video guide - https://youtu.be/2zrYVIPCe_E):
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/end_of_day_2.png)
 
