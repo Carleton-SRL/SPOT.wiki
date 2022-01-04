@@ -34,6 +34,6 @@ Assuming you have successfully performed a simulation and the system behaves as 
 
 10. Once the platforms have stopped floating, you can terminate the experiment by clicking on the "Stop Experiment" button. If the experiment has been successfully ended, the LEDs will turn off. 
 
-11. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you will corrupt and lose the data. When you click on "Save Experiment" it will grab the .mat files from both the RED and BLACK platforms, and will save them in separate folders under Saved Data.
+11. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you will corrupt and lose the data. When you click on "Save Experiment" it will grab the .mat files from both the RED and BLACK platforms, and will save them in separate folders under Saved Data. A short video demonstrating this process is located here: https://youtu.be/ntCqurUpT-k
 
 Congratulations! You've completed your first experiment! You can load in the .mat files to see your data, which is stored in the variable _rt_dataPacket_. 
