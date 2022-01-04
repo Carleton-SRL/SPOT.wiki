@@ -46,7 +46,7 @@ To prepare the platforms for experiments, they must be fully assembled, have the
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
 
-Ensure their air bearings have been cleaned:
+Ensure their air bearings have been cleaned (as shown in this video demonstration - https://youtu.be/eQQ0q6dXufQ):
 
 1. Wear the required PPE.
 2. Retrieve the isopropyl alcohol from the safety cabinet.
