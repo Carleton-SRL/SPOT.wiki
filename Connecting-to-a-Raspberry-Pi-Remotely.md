@@ -12,8 +12,9 @@ To connect remotely, ensure that the platform and ground station PC are turned o
 
 * This will bring you to the login screen for the raspberry pi unit. The login information for both platforms is:
 
-Username: pi
-Password: raspberry
+**Username**: pi
+
+**Password**: raspberry
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rdc_3.png)
 
