@@ -4,3 +4,5 @@ To connect remotely, ensure that the platform and ground station PC are turned o
 
 * From the ground station PC, open the Remote Desktop Connection application:
 
+[](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rdc_1.png)
+
