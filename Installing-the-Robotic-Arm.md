@@ -1,4 +1,4 @@
-A video guide for this wiki is available here: https://www.youtube.com/watch?v=Kbcabod72Ag
+A video guide for this wiki is available here: https://youtu.be/ZjW5lB-b85M
 
 To install the robotic manipulator, you need to collect the required tools. The robotic manipulator is located in the same cabinet as the compressed air tanks, and the socket screws are located in the tools drawer. There should be four socket screws which are used to install the arm:
 
