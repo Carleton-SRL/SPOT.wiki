@@ -18,15 +18,13 @@ Place the folded cover on a chair or a clean surface. It is CRITICAL to NOT cont
 
 ## Table Cleaning Procedures
 
-Once the cover is removed, the granite surface needs to be cleaned. It is extremely important not to scratch or chip the surface, as it could render that portion of the table unusable.
+Once the cover is removed, the granite surface needs to be cleaned. To clean the granite surface, gently wipe it with the blue shop-towels that are present in the lab. Wipe the surface in such a way that any debris on the table gets wiped on the edge of the table. Be careful not to push any particles into the table that could scratch the table. This process is also outlined in this video: https://youtu.be/vPrkG5OoGfo
 
-To clean the granite surface, gently wipe it with the blue shop-towels that are present in the lab. Wipe the surface in such a way that any debris on the table gets wiped on the edge of the table. Be careful not to push any particles into the table that could scratch the table.
-
-If extra cleaning is required, spray isopropyl alcohol onto the table liberally and wipe with a blue shop-towel (located in one of the drawers in the lab).  The isopropyl alcohol is located in the yellow "Flammable Items" cabinet located outside the SRCL lab, near the red Gas Gun lab. It is usually unlocked, but if not the key for the cabinet is hanging on the wall in the SRCL.
+If extra cleaning is required, spray isopropyl alcohol (location described here: https://youtu.be/FV0SlslyTb4) onto the table liberally and wipe with a blue shop-towel (located in one of the drawers in the lab).  The isopropyl alcohol is located in the yellow "Flammable Items" cabinet located outside the SRCL lab, near the red Gas Gun lab. It is usually unlocked, but if not the key for the cabinet is hanging on the wall in the SRCL.
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://www.youtube.com/watch?v=2yYhd5SsGks
+To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries). They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://www.youtube.com/watch?v=2yYhd5SsGks
 
 1. Simply unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
 
