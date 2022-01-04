@@ -18,11 +18,11 @@ To connect remotely, ensure that the platform and ground station PC are turned o
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rdc_3.png)
 
-* After about a minute, the raspberry pi's desktop should load, at which point you can navigate the pi as if you were directly connected. 
+* After about a minute, the raspberry pi's desktop should load, at which point you can navigate the pi as if you were directly connected through an HDMI cable. 
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rdc_4.png)
 
 * From the file browser, you can navigate to ExperimentSoftware to see data files or experiment executables which have been compiled to the platform. This folder can be a good starting point when troubleshooting.
 
-To disconnect the platform, simply close the Remote Desktop Connection application.
+To disconnect the platform, simply close the Remote Desktop Connection application. You can also run compiled programs directly from the terminal in linux using sudo ./[program_name].elf, where [program_name] would be the name of the compiled program (removing the square brackets, of course).
 
