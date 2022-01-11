@@ -181,3 +181,12 @@ Note that while the function input on the user side is the joint angle in radian
 	}
 
 **Note here**, the encoder read function is very slow and can cause the platform to malfunction when reading more then one encoder. It is preferable to log the PhaseSpace provided joint positions, from which the joint angles can be extracted.
+
+# Simulink Code
+The use of the arm blocks is already covered in another section of the wiki, but recall that there can only be ONE initialization block per diagram:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/DYN_1.png)
+
+There can be multiple copies of the "move" functions, as long as they are not running concurrently:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/DYN_2.png)
