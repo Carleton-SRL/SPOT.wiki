@@ -1,1 +1,39 @@
-UNDER CONSTRUCTION! COME BACK SOON :)
+# Overview
+This section of the Wiki will cover the low-level code for some of the Dynamixel custom device drivers. The code for the Dynamixel blocks is located under /SPOT/Custom_Library/Dynamixel_Actuators/. There are many functions in this library; we will only cover the position control functionality. However, the other code is generally similar, but reads and writes to different addresses.
+
+# Device Driver
+There are many device drivers in this library, but we will focus on the position control. There are two main drivers that accomplish this: the InitializeForPosition driver and the MoveArm_Position driver. The InitializeForPosition sets up the parameters for the actuators; this includes the PID gains, the minimum and maximum position, and the move time. The main code block is as follows:
+
+    methods (Access=protected)
+        function setupImpl(obj)
+            if isempty(coder.target)
+                % Place simulation setup code here
+            else
+                % Call C-function implementing device initialization
+                 coder.cinclude('dynamixel_sdk.h');
+                 coder.cinclude('dynamixel_functions.h');
+                 coder.ceval('initialize_dynamixel_position_control',obj.P_GAIN, obj.I_GAIN, ...
+                     obj.D_GAIN, obj.MAX_POSITION, obj.MIN_POSITION, obj.MOVE_TIME);
+            end
+        end
+        
+        function stepImpl(~,~)  
+            if isempty(coder.target)
+                % Place simulation output code here 
+            else
+                % Call C-function implementing device output
+            end
+        end
+        
+        function releaseImpl(obj) %#ok<MANU>
+            if isempty(coder.target)
+                % Place simulation termination code here
+            else
+                % Call C-function implementing device termination
+                % Call C-function implementing device initialization
+                 coder.cinclude('dynamixel_sdk.h');
+                 coder.cinclude('dynamixel_functions.h');
+                 coder.ceval('terminate_dynamixel');
+            end
+        end
+    end
