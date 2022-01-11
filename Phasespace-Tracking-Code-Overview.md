@@ -1,1 +1,61 @@
 # Overview
+This section of the Wiki will cover the current implementation of the code for the PhaseSpace motion tracking system. The code is located under /SPOT/Custom_Library/PhaseSpace_Cameras/PHASESPACE/.
+
+# Device Driver
+For details on how a device driver class functions, refer to the relevant Wiki. For this section, we will focus on the specific for the PhaseSpace code. The current implementation of the cameras operates on a HOST/CLIENT structure. What does this mean? This means that one platform is designated to be the HOST; the HOST initializes the cameras and receives ALL of the position data for both the HOST spacecraft and the CLIENT spacecraft(s). The HOST then transmits the camera data to the client(s) via UDP. Any platform can be the HOST when there is only one platform active. However, only the RED platform can be the HOST if there is more then one platform (for now). So, when RED and BLACK are both active, RED must be the HOST. This will likely change in a future update with the introduction of the third BLUE platform.
+
+The most salient code pieces from the driver are as follows:
+
+    methods (Access=protected)
+        function setupImpl(obj) 
+            if isempty(coder.target)
+                % Place simulation setup code here
+            else
+                % Call C-function implementing device initialization
+                 coder.cinclude('owl.hpp');
+                 coder.cinclude('phasespace_headers.h');
+                 coder.ceval('initialize_phasespace',obj.platformSelection,obj.PS_SampleRate);
+            end
+        end
+        
+        function y = stepImpl(obj)
+            
+            y1 = double(0);
+            y2 = double(0);
+            y3 = double(0);
+            y4 = double(0);
+            y5 = double(0);
+            y6 = double(0);
+            y7 = double(0);
+            y8 = double(0);
+            y9 = double(0);
+            y10 = double(0);
+            y11 = double(0);
+            y12 = double(0);
+            y13 = double(0);
+            y   = zeros(1,13,'double');
+
+            if isempty(coder.target)
+                % Place simulation output code here
+            else
+                
+                coder.ceval('stream_phasespace',coder.ref(y1),...
+                             coder.ref(y2),coder.ref(y3),coder.ref(y4),...
+                             coder.ref(y5),coder.ref(y6),coder.ref(y7),...
+                             coder.ref(y8),coder.ref(y9),coder.ref(y10),...
+                             coder.ref(y11),coder.ref(y12),coder.ref(y13),...
+                             obj.platformSelection);
+                y  =[y7/obj.PS_SampleRate, y1/1000, y2/1000, y3, y4/1000, y5/1000, y6, y8/1000, y9/1000, y10/1000, y11/1000, y12/1000, y13/1000];
+
+            end
+        end
+        
+        function releaseImpl(obj) %#ok<MANU>
+            if isempty(coder.target)
+                % Place simulation termination code here
+            else
+                % Call C-function implementing device termination
+                coder.ceval('terminate_phasespace');
+            end
+        end
+    end
