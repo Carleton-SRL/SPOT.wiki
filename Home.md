@@ -34,7 +34,7 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
-* [High-Level Robotic Manipulator Control](https://github.com/Carleton-SRCL/SPOT/wiki/High--Level-Robotic-Manipulator-Control)
+* [High Level Robotic Manipulator Control](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control)
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
