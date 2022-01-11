@@ -73,5 +73,14 @@ Note that this code does not include any functions in the stepImpl() method. Thi
 
 This driver block has three scalar inputs: u1, u2, and u3. These correspond to the shoulder, elbow, and wrist actuator respectively. These inputs are the desired joint angles in radians.
 
+# Source Code
+The source code for the Dynamixel actuators is located in dynamixel_functions.cpp, located in the _src_ folder. All functions for all currently available capabilities are located in this file. These functions allow for the following control and data collection:
+
+* initialize_dynamixel_position_control() - Initialize for position control (desired angle as an input).
+* initialize_dynamixel_speed_control() - Initialize for speed control (desired angular velocity as an input).
+* initialize_dynamixel_PWM_control() - Initialize for pulse-width-modulation control (using a PWM signal as an input).
+* initialize_dynamixel_special_control() - Initialize for mixed control (desired current as an input to shoulder and elbow, desired position as an input to the wrist).
+* initialize_dynamixel_current_control() - Initialize for current control (desired torque - which is proportional to current - as an input).
+* initialize_dynamixel_arm_gripper_control() - Initialize tendon driven gripper for position control (desired angle as an input).
 
 
