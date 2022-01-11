@@ -71,7 +71,7 @@ Note that this code does not include any functions in the stepImpl() method. Thi
         end
     end
 
-This driver block has three scalar inputs: u1, u2, and u3. These correspond to the shoulder, elbow, and wrist actuator respectively. These inputs are the desired joint angles in radians. **Zero** radians results in the arm being fully extended, -\pi is 180 degrees counterclockwise about the z-axis of the body-fixed frame of the platform, +\pi is 180 degrees clockwise about the z-axis of the body-fixed frame of the platform.
+This driver block has three scalar inputs: u1, u2, and u3. These correspond to the shoulder, elbow, and wrist actuator respectively. These inputs are the desired joint angles in radians. **Zero** radians results in the arm being fully extended, -pi is 180 degrees counterclockwise about the z-axis of the body-fixed frame of the platform, +pi is 180 degrees clockwise about the z-axis of the body-fixed frame of the platform.
 
 # Source Code
 The source code for the Dynamixel actuators is located in dynamixel_functions.cpp, located in the _src_ folder. All functions for all currently available capabilities are located in this file. These functions allow for the following control and data collection:
