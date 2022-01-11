@@ -71,3 +71,7 @@ Note that this code does not include any functions in the stepImpl() method. Thi
         end
     end
 
+This driver block has three scalar inputs: u1, u2, and u3. These correspond to the shoulder, elbow, and wrist actuator respectively. These inputs are the desired joint angles in radians.
+
+
+
