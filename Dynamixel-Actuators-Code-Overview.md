@@ -128,3 +128,54 @@ In the same source file, there are additional functions which command the previo
 		groupBulkWrite.clearParam();
 		
 	}
+
+Note that while the function input on the user side is the joint angle in radians, the actual input to the API call is in bits from 0 to 4096. The encoder output can also be read using the following function:
+
+void read_dynamixel_position(double* JOINT1_POS_RAD, double* JOINT2_POS_RAD, double* JOINT3_POS_RAD, double* JOINT1_SPEED_RAD, double* JOINT2_SPEED_RAD, double* JOINT3_SPEED_RAD)
+{
+    
+    // Define the transmission failure code
+    int dxl_comm_result   = COMM_TX_FAIL;
+    bool dxl_addparam_result = false;
+
+	// Syncread present position and velocity
+	dxl_comm_result = groupSyncRead.txRxPacket();
+	
+    int32_t dxl1_present_position = 0;
+    int32_t dxl2_present_position = 0;
+    int32_t dxl3_present_position = 0;
+    int32_t dxl1_present_speed = 0;
+    int32_t dxl2_present_speed = 0;
+    int32_t dxl3_present_speed = 0;
+
+    // Add motors to the groupSyncRead (for read_dynamixel_position())
+    dxl_addparam_result = groupSyncRead.addParam(1);
+    dxl_addparam_result = groupSyncRead.addParam(2);
+    dxl_addparam_result = groupSyncRead.addParam(3);
+
+	// Get present position values
+    dxl1_present_position = groupSyncRead.getData(1, ADDR_MX_PRESENT_POSITION, 4);
+    dxl2_present_position = groupSyncRead.getData(2, ADDR_MX_PRESENT_POSITION, 4);
+    dxl3_present_position = groupSyncRead.getData(3, ADDR_MX_PRESENT_POSITION, 4);
+    double joint1_wrapped = std::fmod(0.001534363 * dxl1_present_position, 6.283185307179586); // Converting bits to rads, making 0 rad be when the arm joint is extended, and wrapping to [-pi,pi)
+    if (joint1_wrapped < 0)
+        joint1_wrapped += 6.283185307179586;
+    *JOINT1_POS_RAD = joint1_wrapped - 3.14159;
+    double joint2_wrapped = std::fmod(0.001534363 * dxl2_present_position, 6.283185307179586); // Converting bits to rads, making 0 rad be when the arm joint is extended, and wrapping to [-pi,pi)
+    if (joint2_wrapped < 0)
+        joint2_wrapped += 6.283185307179586;
+    *JOINT2_POS_RAD = joint2_wrapped - 3.14159;
+    double joint3_wrapped = std::fmod(0.001534363 * dxl3_present_position, 6.283185307179586); // Converting bits to rads, making 0 rad be when the arm joint is extended, and wrapping to [-pi,pi)
+    if (joint3_wrapped < 0)
+        joint3_wrapped += 6.283185307179586;
+    *JOINT3_POS_RAD = joint3_wrapped - 3.14159;
+
+    // Get present velocity values
+    dxl1_present_speed = groupSyncRead.getData(1, ADDR_MX_PRESENT_SPEED, 4);
+    dxl2_present_speed = groupSyncRead.getData(2, ADDR_MX_PRESENT_SPEED, 4);
+    dxl3_present_speed = groupSyncRead.getData(3, ADDR_MX_PRESENT_SPEED, 4);
+    *JOINT1_SPEED_RAD = 0.023981131017500 * dxl1_present_speed; // Converting bits to rad/s
+    *JOINT2_SPEED_RAD = 0.023981131017500 * dxl2_present_speed; // Converting bits to rad/s
+    *JOINT3_SPEED_RAD = 0.023981131017500 * dxl3_present_speed; // Converting bits to rad/s
+
+}
