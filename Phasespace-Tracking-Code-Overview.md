@@ -268,4 +268,6 @@ This code looks for any connected "rigid bodies", then checks if there is data. 
 This code simply tells the PhaseSpace system to close the communication port.
 
 # Simulink Code
-Now, let's look at the Simulink code. The template files contain all code required for communication with the current setup,
+Now, let's look at the Simulink code. The template files contain all code required for communication with the current setup:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PSC_1.png)
