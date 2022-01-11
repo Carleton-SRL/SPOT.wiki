@@ -161,3 +161,99 @@ The inilialization function is as follows:
 	   
 	}
 
+Most of the critical sections of this code are sufficiently described with a comment. Of note, however, is the following segment:
+
+		/* The ID's indicate the location of each LED relative to the center of
+		   mass for the platform. */
+		tracker_id_RED_5_pos_string = "pos=146.960175,124.9189470,0";
+		tracker_id_RED_3_pos_string = "pos=144.960175,-154.081053,0";
+		tracker_id_RED_1_pos_string = "pos=-133.039825,-153.581053,0";
+		tracker_id_RED_7_pos_string = "pos=-131.539825,124.418947,0";
+		tracker_id_BLACK_13_pos_string = "pos=125.944730,153.415965,0";
+		tracker_id_BLACK_11_pos_string = "pos=124.944730,-125.084035,0";
+		tracker_id_BLACK_9_pos_string = "pos=-153.555270,-124.584035,0";
+		tracker_id_BLACK_15_pos_string = "pos=-151.805270,154.415965,0";
+
+It is in this segment of code that the results from the center of mass calibration would be placed. The next function is the streaming function:
+
+	void stream_phasespace(double* XPOS_red, double* YPOS_red, 
+			double* ATTI_red, double* XPOS_black, double* YPOS_black, double* ATTI_black,
+			double* current_time, double* ElbowX, double* ElbowY, double* WristX, double* WristY,
+			double* EndEffX, double* EndEffY, double platformSelection)
+	{
+
+			/* Initialize the "event" parameter. This parameter indicates if there is
+			   any data available. If there is no data, a zero is returned. */
+			const OWL::Event *event = owl.nextEvent(1000);
+
+			/* If the connection is available and the properties are initialized,
+			   check if there is data available. If there is data, then check which
+			   rigid body has been located. Then, loop through the different IDs 
+			   found and store the data. */
+			if (owl.isOpen() && owl.property<int>("initialized"))
+			{
+				if (!event)
+				{
+					// Do not do anything! There is no good data.
+				}
+				else if (event->type_id() == OWL::Type::FRAME)
+				{
+					if (event->find("rigids", rigids) > 0)
+					{
+						for (OWL::Rigids::iterator r = rigids.begin(); r != rigids.end(); r++)
+						{
+							if (r->cond > 0) 
+							{
+								if (r->id == 0)
+								{
+									*XPOS_red = r->pose[0];
+									*YPOS_red = r->pose[1];
+									*ATTI_red = atan2(2 * r->pose[4] * r->pose[5] 
+											+ 2 * r->pose[3] * r->pose[6], 
+											2 * r->pose[3] * r->pose[3] - 1
+											+ 2 * r->pose[4] * r->pose[4]);
+									*current_time = event->time();
+								}
+								else if (r->id == 2)
+								{
+									*XPOS_black = r->pose[0];
+									*YPOS_black = r->pose[1];
+									*ATTI_black = atan2(2 * r->pose[4] * r->pose[5] 
+											+ 2 * r->pose[3] * r->pose[6], 
+											2 * r->pose[3] * r->pose[3] - 1
+											+ 2 * r->pose[4] * r->pose[4]);
+									*current_time = event->time();
+								}   
+							}
+						}
+					}
+					if (event->find("markers", markers) > 0)
+					{
+						for (OWL::Markers::iterator m = markers.begin(); m != markers.end(); m++)
+						{
+							if (m->cond > 0)
+							{
+								if (m->id == 2)
+								{
+									*ElbowX = m->x;
+									*ElbowY = m->y;
+								}
+								if (m->id == 6)
+								{
+									*WristX = m->x;
+									*WristY = m->y;
+								}
+								if (m->id == 0)
+								{
+									*EndEffX = m->x;
+									*EndEffY = m->y;
+								}
+							}
+						}
+					}
+				}
+			}
+
+	}
+
+This code looks for any connected "rigid bodies", then checks if there is data. If data is present, then it returns the data via pointer. When the BLUE platform is activated, this section will need to be expanded.
