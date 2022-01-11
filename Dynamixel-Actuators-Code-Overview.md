@@ -76,11 +76,55 @@ This driver block has three scalar inputs: u1, u2, and u3. These correspond to t
 # Source Code
 The source code for the Dynamixel actuators is located in dynamixel_functions.cpp, located in the _src_ folder. All functions for all currently available capabilities are located in this file. These functions allow for the following control and data collection:
 
-* initialize_dynamixel_position_control() - Initialize for position control (desired angle as an input).
-* initialize_dynamixel_speed_control() - Initialize for speed control (desired angular velocity as an input).
-* initialize_dynamixel_PWM_control() - Initialize for pulse-width-modulation control (using a PWM signal as an input).
-* initialize_dynamixel_special_control() - Initialize for mixed control (desired current as an input to shoulder and elbow, desired position as an input to the wrist).
-* initialize_dynamixel_current_control() - Initialize for current control (desired torque - which is proportional to current - as an input).
-* initialize_dynamixel_arm_gripper_control() - Initialize tendon driven gripper for position control (desired angle as an input).
+* **initialize_dynamixel_position_control()** - Initialize for position control (desired angle as an input).
+* **initialize_dynamixel_speed_control()** - Initialize for speed control (desired angular velocity as an input).
+* **initialize_dynamixel_PWM_control()** - Initialize for pulse-width-modulation control (using a PWM signal as an input).
+* **initialize_dynamixel_special_control()** - Initialize for mixed control (desired current as an input to shoulder and elbow, desired position as an input to the wrist).
+* **initialize_dynamixel_current_control()** - Initialize for current control (desired torque - which is proportional to current - as an input).
+* **initialize_dynamixel_arm_gripper_control()** - Initialize tendon driven gripper for position control (desired angle as an input).
 
+In the same source file, there are additional functions which command the previous initialization functions. The following code is used to command the angle of the actuator:
 
+	void command_dynamixel_position(double JOINT1_POS_RAD, double JOINT2_POS_RAD, double JOINT3_POS_RAD )
+	{
+		
+		// Define the transmission failure code
+		int dxl_comm_result   = COMM_TX_FAIL;
+		bool dxl_addparam_result = false;
+		uint8_t param_goal_position_1[4];
+		uint8_t param_goal_position_2[4];
+		uint8_t param_goal_position_3[4];
+		
+		// Convert the commanded position from radians to raw bits
+		double JOINT1_POS_BITS  = nearbyint(651.74*JOINT1_POS_RAD + 2048);
+		double JOINT2_POS_BITS  = nearbyint(651.74*JOINT2_POS_RAD + 2048);
+		double JOINT3_POS_BITS  = nearbyint(651.74*JOINT3_POS_RAD + 2048);
+		
+		// Allocate goal position value into byte array
+		param_goal_position_1[0] = DXL_LOBYTE(DXL_LOWORD(JOINT1_POS_BITS));
+		param_goal_position_1[1] = DXL_HIBYTE(DXL_LOWORD(JOINT1_POS_BITS));
+		param_goal_position_1[2] = DXL_LOBYTE(DXL_HIWORD(JOINT1_POS_BITS));
+		param_goal_position_1[3] = DXL_HIBYTE(DXL_HIWORD(JOINT1_POS_BITS));
+		
+		param_goal_position_2[0] = DXL_LOBYTE(DXL_LOWORD(JOINT2_POS_BITS));
+		param_goal_position_2[1] = DXL_HIBYTE(DXL_LOWORD(JOINT2_POS_BITS));
+		param_goal_position_2[2] = DXL_LOBYTE(DXL_HIWORD(JOINT2_POS_BITS));
+		param_goal_position_2[3] = DXL_HIBYTE(DXL_HIWORD(JOINT2_POS_BITS));
+		
+		param_goal_position_3[0] = DXL_LOBYTE(DXL_LOWORD(JOINT3_POS_BITS));
+		param_goal_position_3[1] = DXL_HIBYTE(DXL_LOWORD(JOINT3_POS_BITS));
+		param_goal_position_3[2] = DXL_LOBYTE(DXL_HIWORD(JOINT3_POS_BITS));
+		param_goal_position_3[3] = DXL_HIBYTE(DXL_HIWORD(JOINT3_POS_BITS));
+		
+		// Initialize the dxl_error variable
+		uint8_t dxl_error = 0;
+		
+		// Send the raw (0->4096) initial position value.
+		dxl_addparam_result = groupBulkWrite.addParam(1, ADDR_MX_GOAL_POSITION, 4, param_goal_position_1);
+		dxl_addparam_result = groupBulkWrite.addParam(2, ADDR_MX_GOAL_POSITION, 4, param_goal_position_2);
+		dxl_addparam_result = groupBulkWrite.addParam(3, ADDR_MX_GOAL_POSITION, 4, param_goal_position_3);
+		
+		dxl_comm_result = groupBulkWrite.txPacket();
+		groupBulkWrite.clearParam();
+		
+	}
