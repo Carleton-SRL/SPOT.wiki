@@ -4,7 +4,7 @@ This section of the Wiki will cover the current implementation of the code for t
 # Device Driver
 For details on how a device driver class functions, refer to the relevant Wiki. For this section, we will focus on the specific for the PhaseSpace code. The current implementation of the cameras operates on a host/client structure. What does this mean? This means that one platform is designated to be the host; the hostinitializes the cameras and receives ALL of the position data for both the HOST spacecraft and the client spacecraft(s). The host then transmits the camera data to the client(s) via UDP. Any platform can be the host when there is only one platform active. However, only the RED platform can be the HOST if there is more then one platform (for now). So, when RED and BLACK are both active, RED must be the host. This will likely change in a future update with the introduction of the third BLUE platform.
 
-The most salient code pieces from the driver are as follows. In this code block, the PhaseSpace system is initialized at a given samplerate (as set by the user), and then the function 'stream_phasespace' is executed as each step - more on this function later. The only changes that typically need to be made by the user are the samplerate, which is done in the Run_Initializer script. In the future, when the BLUE platform is activated, this structure is likely to change.
+The most salient code pieces from the driver are as follows. In this code block, the PhaseSpace system is initialized at a given samplerate (as set by the user), and then the function 'stream_phasespace' is executed as each step - more on this function later. The only changes that typically need to be made by the user are the samplerate, which is done in the Run_Initializer script. In the future, when the BLUE platform is activated, this structure is likely to change. Note that all outputs from the C++ function are divided by 1000 - this is done to convert the units from mm to m before the user see them in Simulink.
 
     methods (Access=protected)
         function setupImpl(obj) 
@@ -255,4 +255,17 @@ It is in this segment of code that the results from the center of mass calibrati
 		}
 	}
 
-This code looks for any connected "rigid bodies", then checks if there is data. If data is present, then it returns the data via pointer. When the BLUE platform is activated, this section will need to be expanded.
+This code looks for any connected "rigid bodies", then checks if there is data. If data is present, then it returns the data via pointer. When the BLUE platform is activated, this section will need to be expanded. The final piece of code is very simple due to it's reliance on the PhaseSpace API:
+
+	/* terminate_phasespace() stops all cameras from running and closes all
+	   communication ports/clears all buffers */
+	void terminate_phasespace()
+	{ 
+		owl.done();
+		owl.close();   
+	}
+
+This code simply tells the PhaseSpace system to close the communication port.
+
+# Simulink Code
+Now, let's look at the Simulink code. The template files contain all code required for communication with the current setup,
