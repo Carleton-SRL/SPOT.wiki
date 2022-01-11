@@ -37,3 +37,37 @@ There are many device drivers in this library, but we will focus on the position
             end
         end
     end
+
+Note that this code does not include any functions in the stepImpl() method. This is because the code in this driver must be executed only once. Once might think that the position control code could be added to this method, but this would not work in this case. It is highly likely that a user might want to control the arm in two different subsystems (for example, move the arm to an initial location in Phase #1, then move it again in the experiment phase). Because of the nature of device driver blocks, this would result in the arm initialization happening twice in one diagram. This results in a plethora of errors. Thus, the initialization block must be used only once at the top of the diagram, and the move arm functionality must be split off into a standalone driver. The relevant code block from the MoveArm_Position driver is as follows:
+
+    methods (Access=protected)
+        function setupImpl(~)
+            if isempty(coder.target)
+                % Place simulation setup code here
+            else
+                % Call C-function implementing device initialization
+            end
+        end
+        
+        function stepImpl(~,u1,u2,u3)  
+            if isempty(coder.target)
+                % Place simulation output code here 
+            else
+                % Call C-function implementing device output
+                %coder.ceval('sink_output',u);
+                 coder.cinclude('dynamixel_sdk.h');
+                 coder.cinclude('dynamixel_functions.h');
+                 coder.ceval('command_dynamixel_position', u1, u2, u3);
+            end
+        end
+        
+        function releaseImpl(obj) %#ok<MANU>
+            if isempty(coder.target)
+                % Place simulation termination code here
+            else
+                % Call C-function implementing device termination
+                %coder.ceval('sink_terminate');
+            end
+        end
+    end
+
