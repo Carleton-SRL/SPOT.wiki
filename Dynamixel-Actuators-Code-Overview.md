@@ -179,3 +179,5 @@ Note that while the function input on the user side is the joint angle in radian
 		*JOINT3_SPEED_RAD = 0.023981131017500 * dxl3_present_speed; // Converting bits to rad/s
 
 	}
+
+**Note here**, the encoder read function is very slow and can cause the platform to malfunction when reading more then one encoder. It is preferable to log the PhaseSpace provided joint positions, from which the joint angles can be extracted.
