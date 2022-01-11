@@ -182,78 +182,77 @@ It is in this segment of code that the results from the center of mass calibrati
 			double* EndEffX, double* EndEffY, double platformSelection)
 	{
 
-			/* Initialize the "event" parameter. This parameter indicates if there is
-			   any data available. If there is no data, a zero is returned. */
-			const OWL::Event *event = owl.nextEvent(1000);
+		/* Initialize the "event" parameter. This parameter indicates if there is
+		   any data available. If there is no data, a zero is returned. */
+		const OWL::Event *event = owl.nextEvent(1000);
 
-			/* If the connection is available and the properties are initialized,
-			   check if there is data available. If there is data, then check which
-			   rigid body has been located. Then, loop through the different IDs 
-			   found and store the data. */
-			if (owl.isOpen() && owl.property<int>("initialized"))
+		/* If the connection is available and the properties are initialized,
+		   check if there is data available. If there is data, then check which
+		   rigid body has been located. Then, loop through the different IDs 
+		   found and store the data. */
+		if (owl.isOpen() && owl.property<int>("initialized"))
+		{
+			if (!event)
 			{
-				if (!event)
+				// Do not do anything! There is no good data.
+			}
+			else if (event->type_id() == OWL::Type::FRAME)
+			{
+				if (event->find("rigids", rigids) > 0)
 				{
-					// Do not do anything! There is no good data.
-				}
-				else if (event->type_id() == OWL::Type::FRAME)
-				{
-					if (event->find("rigids", rigids) > 0)
+					for (OWL::Rigids::iterator r = rigids.begin(); r != rigids.end(); r++)
 					{
-						for (OWL::Rigids::iterator r = rigids.begin(); r != rigids.end(); r++)
+						if (r->cond > 0) 
 						{
-							if (r->cond > 0) 
+							if (r->id == 0)
 							{
-								if (r->id == 0)
-								{
-									*XPOS_red = r->pose[0];
-									*YPOS_red = r->pose[1];
-									*ATTI_red = atan2(2 * r->pose[4] * r->pose[5] 
-											+ 2 * r->pose[3] * r->pose[6], 
-											2 * r->pose[3] * r->pose[3] - 1
-											+ 2 * r->pose[4] * r->pose[4]);
-									*current_time = event->time();
-								}
-								else if (r->id == 2)
-								{
-									*XPOS_black = r->pose[0];
-									*YPOS_black = r->pose[1];
-									*ATTI_black = atan2(2 * r->pose[4] * r->pose[5] 
-											+ 2 * r->pose[3] * r->pose[6], 
-											2 * r->pose[3] * r->pose[3] - 1
-											+ 2 * r->pose[4] * r->pose[4]);
-									*current_time = event->time();
-								}   
+								*XPOS_red = r->pose[0];
+								*YPOS_red = r->pose[1];
+								*ATTI_red = atan2(2 * r->pose[4] * r->pose[5] 
+										+ 2 * r->pose[3] * r->pose[6], 
+										2 * r->pose[3] * r->pose[3] - 1
+										+ 2 * r->pose[4] * r->pose[4]);
+								*current_time = event->time();
 							}
+							else if (r->id == 2)
+							{
+								*XPOS_black = r->pose[0];
+								*YPOS_black = r->pose[1];
+								*ATTI_black = atan2(2 * r->pose[4] * r->pose[5] 
+										+ 2 * r->pose[3] * r->pose[6], 
+										2 * r->pose[3] * r->pose[3] - 1
+										+ 2 * r->pose[4] * r->pose[4]);
+								*current_time = event->time();
+							}   
 						}
 					}
-					if (event->find("markers", markers) > 0)
+				}
+				if (event->find("markers", markers) > 0)
+				{
+					for (OWL::Markers::iterator m = markers.begin(); m != markers.end(); m++)
 					{
-						for (OWL::Markers::iterator m = markers.begin(); m != markers.end(); m++)
+						if (m->cond > 0)
 						{
-							if (m->cond > 0)
+							if (m->id == 2)
 							{
-								if (m->id == 2)
-								{
-									*ElbowX = m->x;
-									*ElbowY = m->y;
-								}
-								if (m->id == 6)
-								{
-									*WristX = m->x;
-									*WristY = m->y;
-								}
-								if (m->id == 0)
-								{
-									*EndEffX = m->x;
-									*EndEffY = m->y;
-								}
+								*ElbowX = m->x;
+								*ElbowY = m->y;
+							}
+							if (m->id == 6)
+							{
+								*WristX = m->x;
+								*WristY = m->y;
+							}
+							if (m->id == 0)
+							{
+								*EndEffX = m->x;
+								*EndEffY = m->y;
 							}
 						}
 					}
 				}
 			}
-
+		}
 	}
 
 This code looks for any connected "rigid bodies", then checks if there is data. If data is present, then it returns the data via pointer. When the BLUE platform is activated, this section will need to be expanded.
