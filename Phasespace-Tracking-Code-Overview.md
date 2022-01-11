@@ -271,3 +271,13 @@ This code simply tells the PhaseSpace system to close the communication port.
 Now, let's look at the Simulink code. The template files contain all code required for communication with the current setup:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PSC_1.png)
+
+Inside this subsystem, there are two options. Either the code is being executed on a single platform (RED, BLACK, BLUE, or RED+ARM), or the code is being executed on either RED+BLACK or RED+BLACK+ARM:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PSC_2.png)
+
+When operating with a single platform, the device driver can be used as is; the data packet for any inactive platform will be zero-padded:
+
+![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PSC_3.png)
+
+When more then one platform is active, the RED platform collects all of the data, then transmits it via UDP to the other platforms. Currently, the code only supports the RED and BLACK platforms, and RED is always the host that collects the data packets and transmits them. Nothing is preventing BLACK from being the host with some minor tweaks to the code. 
