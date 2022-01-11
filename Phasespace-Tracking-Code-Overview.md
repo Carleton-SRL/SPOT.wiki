@@ -76,6 +76,88 @@ Regardless of which platforms are active, this driver will always output 13 para
 * ARM End-Effector X-Position
 * ARM End-Effector Y-Position
 
+# Source Code
+The only custom piece of source code is the file phasespace_functions.cpp, located under _src_. This file contains the 3 primary functions for the cameras: 
 
+* initialize_phasespace() - This function initializes the options for the camera system.
+* stream_phasespace() - This function is executed during each loop of the Simulink diagram. It checks if data is available from the cameras; if there is data, it is returned to Simulink.
+* terminate_phasespace() - This function stops all cameras from running and closes all open communication ports/clears all buffers.
 
+The inilialization function is as follows:
+
+	/* initialize_phasespace() initializes the options for the phasespace cameras
+	   and starts streaming data. */
+	double initialize_phasespace(double platformSelection, double PS_SampleRate)
+	{
+		/* The address is the IP address for the phasespace computer. */
+		string address = "192.168.0.109";
+		std::string phaseSpaceOptions;
+		std::string tracker_id_RED_7_pos_string, tracker_id_RED_1_pos_string;
+		std::string tracker_id_RED_3_pos_string, tracker_id_RED_5_pos_string;
+		std::string tracker_id_BLACK_15_pos_string, tracker_id_BLACK_9_pos_string;
+		std::string tracker_id_BLACK_11_pos_string, tracker_id_BLACK_13_pos_string;
+
+		
+		/* The options are sent to the phasespace computer. The most important 
+		   setting here is the frequency, which indicates how fast the phasespace
+		   sends data up to the groundstation. This frequency must be smaller then
+		   the samplerate of the function reading the data. If the frequency is 
+		   too high, the buffer will fill up and there will be a growing time delay
+		   in the data. */
+		phaseSpaceOptions = "profile=all120 frequency=" + std::to_string(PS_SampleRate);
+		
+		/* The ID's indicate the location of each LED relative to the center of
+		   mass for the platform. */
+		tracker_id_RED_5_pos_string = "pos=146.960175,124.9189470,0";
+		tracker_id_RED_3_pos_string = "pos=144.960175,-154.081053,0";
+		tracker_id_RED_1_pos_string = "pos=-133.039825,-153.581053,0";
+		tracker_id_RED_7_pos_string = "pos=-131.539825,124.418947,0";
+		tracker_id_BLACK_13_pos_string = "pos=125.944730,153.415965,0";
+		tracker_id_BLACK_11_pos_string = "pos=124.944730,-125.084035,0";
+		tracker_id_BLACK_9_pos_string = "pos=-153.555270,-124.584035,0";
+		tracker_id_BLACK_15_pos_string = "pos=-151.805270,154.415965,0";
+
+		const std::string myoptions = phaseSpaceOptions; 
+		
+		/* Open the TCP/IP port and send the options string. */
+		if (owl.open(address) <= 0 || owl.initialize(myoptions) <= 0)
+		{
+			return 0; 
+		}
+		/* Create the rigid tracker for the RED satellite. The "rigid tracker"
+		   refers to the syntax used by phasespace, and it used when you want to 
+		   track a rigid body. */
+		uint32_t tracker_id_RED = 0;
+		owl.createTracker(tracker_id_RED, "rigid", "RED_rigid");
+
+		/* Assign markers to the rigid body and indicate their positions
+		   w.r.t the centre of mass (obtained from calibration text file) */
+		owl.assignMarker(tracker_id_RED, 5, "5", tracker_id_RED_5_pos_string); // top left
+		owl.assignMarker(tracker_id_RED, 3, "3", tracker_id_RED_3_pos_string); // top right
+		owl.assignMarker(tracker_id_RED, 1, "1", tracker_id_RED_1_pos_string); // bottom right
+		owl.assignMarker(tracker_id_RED, 7, "7", tracker_id_RED_7_pos_string); // bottom left 
+
+		uint32_t tracker_id_RED_arm = 1;
+		owl.createTracker(tracker_id_RED_arm, "rigid", "RED_arm_flexible");
+
+		owl.assignMarker(tracker_id_RED_arm, 2, "2", "pos=0,0,0"); // elbow 
+		owl.assignMarker(tracker_id_RED_arm, 6, "6", "pos=0,0,0"); // wrist
+		owl.assignMarker(tracker_id_RED_arm, 0, "0", "pos=0,0,0"); // end-effector
+
+		uint32_t tracker_id_BLACK = 2;
+		owl.createTracker(tracker_id_BLACK, "rigid", "BLACK_rigid");
+
+		/* Assign markers to the rigid body and indicate their positions
+		   w.r.t the centre of mass (obtained from calibration text file) */
+		owl.assignMarker(tracker_id_BLACK, 13, "13", tracker_id_BLACK_13_pos_string); // top left
+		owl.assignMarker(tracker_id_BLACK, 11, "11", tracker_id_BLACK_11_pos_string); // top right
+		owl.assignMarker(tracker_id_BLACK, 9,  "9", tracker_id_BLACK_9_pos_string); // bottom right
+		owl.assignMarker(tracker_id_BLACK, 15, "15", tracker_id_BLACK_15_pos_string); // bottom left
+
+		/* Start streaming phasespace data. Sending (1) streams data using TCP/IP,
+		   sending (2) streams data using UDP, and sending (3) streams data using
+		   UDP but broadcasts to all IP addresses. */
+		owl.streaming(2);
+	   
+	}
 
