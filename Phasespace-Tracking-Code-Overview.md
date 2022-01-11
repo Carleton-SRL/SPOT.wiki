@@ -280,4 +280,4 @@ When operating with a single platform, the device driver can be used as is; the 
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PSC_3.png)
 
-When more then one platform is active, the RED platform collects all of the data, then transmits it via UDP to the other platforms. Currently, the code only supports the RED and BLACK platforms, and RED is always the host that collects the data packets and transmits them. Nothing is preventing BLACK from being the host with some minor tweaks to the code. 
+When more then one platform is active, the RED platform collects all of the data, then transmits it via UDP to the other platforms. Currently, the code only supports the RED and BLACK platforms, and RED is always the host that collects the data packets and transmits them. 
