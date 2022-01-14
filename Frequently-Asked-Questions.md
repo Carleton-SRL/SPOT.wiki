@@ -24,7 +24,7 @@ _* Your best bet is to raise the issue in GitHub itself, as it will notify me an
 
 **I have a suggestion for the software!**
 
-_* Great! I am always looking to add new features. Please contact me through GitHub or via my Carleton email address (alexcrain@cmail.carleton.ca)._
+_* Great! I am always looking to add new features. Please contact me through GitHub by adding your idea to the "Issues" tab and tagging it with either "Software Enhancement" or "Hardware Enhancement"._
 
 **When I try to float a platform/run thruster check, nothing happens. What did I do wrong?**
 
