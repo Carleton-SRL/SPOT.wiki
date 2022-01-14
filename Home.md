@@ -73,3 +73,5 @@ Welcome to the SPOT wiki! Here you will find all the documentation you need to g
 * Table Cleaning Procedures: https://youtu.be/vPrkG5OoGfo
 * Retrieving the Isopropanol: https://youtu.be/FV0SlslyTb4
 * Removing the Table Cover: https://youtu.be/SlMJ5HH1QAo
+* Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
+* Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
