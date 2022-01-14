@@ -1,3 +1,7 @@
+**I'm having problems with the Raspberry Pi, what can I do?**
+
+_* Your best bet is to try connecting to the Pi remotely. If you can achieve a connection, then the Pi is still working and the problem lies elsewhere. Check that all the pre-compiled functions are still on the Pi (such as "Float.elf"). If that all checks out, there may be a hardware problem. _
+
 **How do I record high quality videos of my experiments?**
 
 _* We have four security cameras in the lab, all of which record the last 48 hours of footage. You can use the application called QC Viewer on the laboratory ground station computer to export the footage per the [instructions in the wiki](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)._
