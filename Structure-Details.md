@@ -6,4 +6,4 @@ An assembly is shown below:
 ![Chaser subsystems](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Subsystems-1.png)
 
 # CAD Files
-The CAD files for all of the components can be found here
+The CAD files for all of the components can be found [here](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Drawings)
