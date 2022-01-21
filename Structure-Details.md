@@ -3,3 +3,5 @@ The SPOT platforms consist of three aluminium _decks_:
 * The middle deck contains the avionics (power subsystem, main computer, reaction wheel, robot manipulator)
 * The top deck contains sensors
 An assembly is shown below:
+![Chaser subsystems](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Subsystems-1.png)
+
