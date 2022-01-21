@@ -5,3 +5,5 @@ The SPOT platforms consist of three aluminium _decks_:
 An assembly is shown below:
 ![Chaser subsystems](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Subsystems-1.png)
 
+# CAD Files
+The CAD files for all of the components can be found here
