@@ -50,46 +50,26 @@ Note: Use teflon tape for all threaded fittings.
 
 # Solenoid Valve Actuation
 
-\label{APPA_transistors}
-To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have an extremely fast response time, and are very inexpensive. One MOSFET is used for each solenoid valve. Table~\ref{tab:app_transistors} lists the components used in the design of the solenoid control board. Figure~\ref{fig:transistor} shows the solenoid control board.
+To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have an extremely fast response time, and are very inexpensive. One MOSFET is used for each solenoid valve. The following table lists the components used in the design of the solenoid control board, and the following figure shows the solenoid control board.
 
-\begin{table}
-\centering
-\caption{Part list for the transistor board.}
-\begin{tabular}{cccc}
-\hline
-Name & Manufacturer (Supplier if different) & Part Number & Quantity \\
-\hline 
-Transistors & NXP Semiconductors (Digikey) & 568-7512-5-ND & 9 \\
-Push Terminals & TE Connectivity (Digikey) & A104596-ND & 21 \\
-Signal Cable F & Tensility (Digikey) & 839-1103-ND & 1 \\
-Signal Cable M & Tensility (Digikey) & 839-1054-ND & 1 \\
-10 k$\Omega$ resistors & & & 9 \\
-22 k$\Omega$ resistors & & & 9 \\
-Breadboard & & & 1\\
-\hline
-\end{tabular}
-\label{tab:app_transistors}
-\end{table}
+![Transistor board parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A4.png)
 
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=0.5\linewidth]{figs/APP/transistor}
-	\caption{The board of MOSFETs used to control the solenoid valves.}
-	\label{fig:transistor}
-\end{figure}
+![The board of MOSFETs used to control the solenoid valves](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg)
 
 The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor. When the on-board computer applies a +3.3 V signal to the gate (the ground of the computer is connected to the source of the MOSFET), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
 
-In case of a MOSFET failure, it is desirable to protect the on-board computer from the 12 V line. Therefore, a 10 k$\Omega$ resistor is placed in series with the signal cable. Pulldown resistors of 22 k$\Omega$ are placed between the gate and the source pins, in order to allow the electrons to flow to ground when the on-board computer sends a Low signal.
+In case of a MOSFET failure, it is desirable to protect the on-board computer from the 12 V line. Therefore, a 10 k&Omega;  resistor is placed in series with the signal cable. Pulldown resistors of 22 k&Omega; are placed between the gate and the source pins, in order to allow the electrons to flow to ground when the on-board computer sends a Low signal.
 
 Power flows through the solenoid and transistor circuitry as follows:
-\begin{enumerate}
-\item{+5 V and GND leave the 5 V regulator and power the on-board computer.}
-\item{+12 V leaves the 12 V regulator and immediately goes to all solenoids.}
-\item{The MOSFETs are downstream of the solenoids. Therefore, when current is not allowed to flow, there is a 12 V drop across the MOSFET. However, when current is allowed to flow, the 12 V drop is across the solenoid valve which causes it to open.}
-\item{The source pin of the MOSFETs is connect to GND.}
-\item{The on-board computer supplies the Gate with 0 or +3.3 V with respect to GND. When the High signal is supplied, the MOSFET acts as a short, and when the Low signal is applied, the MOSFET acts as a break in the circuit.}
-\end{enumerate}
+1. +5 V and GND leave the 5 V regulator and power the on-board computer.
 
-It should be noted that the source pins of all the MOSFETs used for switching the solenoids pass through another MOSFET before reaching the GND terminal on the 12 V regulator. This additional MOSFET is used for emergency stop purposes, discussed in Sec.~\ref{APPA_estop}. The air bearing MOSFET is exempt from the emergency stop circuit.
+2. +12 V leaves the 12 V regulator and immediately goes to all solenoids.
+
+3. The MOSFETs are downstream of the solenoids. Therefore, when current is not allowed to flow, there is a 12 V drop across the MOSFET. However, when current is allowed to flow, the 12 V drop is across the solenoid valve which causes it to open.
+
+4.The source pin of the MOSFETs is connect to GND.
+
+5.The on-board computer supplies the Gate with 0 or +3.3 V with respect to GND. When the High signal is supplied, the MOSFET acts as a short, and when the Low signal is applied, the MOSFET acts as a break in the circuit.
+
+
+It should be noted that the source pins of all the MOSFETs used for switching the solenoids pass through another MOSFET before reaching the GND terminal on the 12 V regulator. This additional MOSFET is used for emergency stop purposes, discussed in [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System). The air bearing MOSFET is exempt from the emergency stop circuit.
