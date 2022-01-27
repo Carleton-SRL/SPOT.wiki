@@ -1,4 +1,4 @@
-The propulsion system passes compressed air through nozzles to generate thrust to allow the spacecraft platform to translate and rotate on the table. Air at 80 psi, delivered from the plumbing system discussed in Sec.~\ref{APPA_plumbing}, is expelled through air nozzles. At this pressure, the air nozzles are rated to produce 1.0 N of thrust. However, in practice it appears that this value is near 0.25 N. An experimental setup to accurately determine the thrust produced by each thruster is being developed by another student. The components specific to the propulsion system are listed in the table below
+The propulsion system passes compressed air through nozzles to generate thrust to allow the spacecraft platform to translate and rotate on the table. Air at 80 psi, delivered from the plumbing system discussed [here](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing), is expelled through air nozzles. At this pressure, the air nozzles are rated to produce 1.0 N of thrust. However, in practice it appears that this value is near 0.25 N. An experimental setup to accurately determine the thrust produced by each thruster is being developed by another student. The components specific to the propulsion system are listed in the table below
 
 ![Propulsion Parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A2.png)
 
@@ -22,7 +22,7 @@ It is desirable to have the solenoid valve very close to the nozzle, such that w
 
 The plumbing used to deliver the 80 psi air to the nozzles is discussed in Section~\ref{APPA_plumbing}. The electronics used to actuate the solenoid valves is discussed in Section~\ref{APPA_transistors}.
 
-\section{Plumbing} \label{APPA_plumbing}
+# Plumbing
 
 Compressed air at 4500 psi is stored in small air tanks that are typically used for paintball/air gun applications. The method for filling the tanks is discussed in Sec.~\ref{APPA_refill}. This section discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
 The components used are listed in Table~\ref{tab:plumbing_parts}.
