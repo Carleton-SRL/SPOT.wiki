@@ -2,25 +2,15 @@ The propulsion system passes compressed air through nozzles to generate thrust t
 
 ![Propulsion Parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A2.png)
 
-The nozzle is attached to the output of the solenoid valve, using some spare tubing. Figure~\ref{fig:app_nozzle} shows the solenoid valve and nozzle assembly.
+The nozzle is attached to the output of the solenoid valve, using some spare tubing. The figure below shows the solenoid valve and nozzle assembly.
 
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=0.5\linewidth]{figs/APP/nozzle}
-	\caption[Solenoid valve attached to air nozzle.]{Solenoid valve attached to air nozzle. Note: This is not the typical solenoid valve, but the connection is identical.}
-	\label{fig:app_nozzle}
-\end{figure}
+![Solenoid valve and nozzle](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle.jpg)
 
-It is desirable to have the solenoid valve very close to the nozzle, such that when the valve is closed, only a small amount of air remains in the lines that is expelled as residual thrust. The thrusters are mounted with hot glue to the underside of the bus deck. Small cutouts have been machined into the bus deck where the nozzles expel their exhaust, as shown in Figure~\ref{fig:app_nozzle_hole}.
+It is desirable to have the solenoid valve very close to the nozzle, such that when the valve is closed, only a small amount of air remains in the lines that is expelled as residual thrust. The thrusters are mounted with hot glue to the underside of the bus deck. Small cutouts have been machined into the bus deck where the nozzles expel their exhaust, as shown below.
 
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=0.5\linewidth]{figs/APP/nozzle_hole}
-	\caption{Air nozzle holes in the spacecraft structure.}
-	\label{fig:app_nozzle_hole}
-\end{figure}
+![Air nozzle holes in the spacecraft structure.](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle_hole.JPG)
 
-The plumbing used to deliver the 80 psi air to the nozzles is discussed in Section~\ref{APPA_plumbing}. The electronics used to actuate the solenoid valves is discussed in Section~\ref{APPA_transistors}.
+The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the Plumbing section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing). The electronics used to actuate the solenoid valves is discussed in the [Solenoid Valve Actuation section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#solenoid).
 
 # Plumbing
 
@@ -80,7 +70,7 @@ Many fittings are used. Figure~\ref{fig:app_top_flow} shows the air flow from th
 	\label{fig:app_bottom_flow}
 \end{figure}
 
-\subsection{Using PVC Fittings}
+# Using PVC Fittings
 The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown in figure~\ref{fig:barbed}.
 
 \begin{figure}[h!]
@@ -129,7 +119,7 @@ Note: Use teflon tape for all threaded fittings.
 \label{fig:app_air_flow}
 \end{figure}
 
-\section{Solenoid Valve Actuation} \label{APPA_transistors}
+# Solenoid Valve Actuation} \label{APPA_transistors}
 To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have an extremely fast response time, and are very inexpensive. One MOSFET is used for each solenoid valve. Table~\ref{tab:app_transistors} lists the components used in the design of the solenoid control board. Figure~\ref{fig:transistor} shows the solenoid control board.
 
 \begin{table}
