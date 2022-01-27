@@ -1,18 +1,6 @@
-The propulsion system passes compressed air through nozzles to generate thrust to allow the spacecraft platform to translate and rotate on the table. Air at 80 psi, delivered from the plumbing system discussed in Sec.~\ref{APPA_plumbing}, is expelled through air nozzles. At this pressure, the air nozzles are rated to produce 1.0 N of thrust. However, in practice it appears that this value is near 0.25 N. An experimental setup to accurately determine the thrust produced by each thruster is being developed by another student. The components specific to the propulsion system are listed in Table~\ref{tab:prop_parts}
+The propulsion system passes compressed air through nozzles to generate thrust to allow the spacecraft platform to translate and rotate on the table. Air at 80 psi, delivered from the plumbing system discussed in Sec.~\ref{APPA_plumbing}, is expelled through air nozzles. At this pressure, the air nozzles are rated to produce 1.0 N of thrust. However, in practice it appears that this value is near 0.25 N. An experimental setup to accurately determine the thrust produced by each thruster is being developed by another student. The components specific to the propulsion system are listed in the table below
 
-\begin{table}
-\centering
-\caption{Part list for the propulsion system.}
-\begin{tabular}{cccc}
-\hline
-Name & Manufacturer (Supplier if different) & Part Number & Quantity \\
-\hline 
-Air Nozzle & Silvent & MJ4 & 8 \\
-Solenoid Valve & Peter Paul (Sempress Pneumatics) & 582W19DGM 12VDC & 8 \\ 
-\hline
-\end{tabular}
-\label{tab:prop_parts}
-\end{table}
+![Propulsion Parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A2.png)
 
 The nozzle is attached to the output of the solenoid valve, using some spare tubing. Figure~\ref{fig:app_nozzle} shows the solenoid valve and nozzle assembly.
 
