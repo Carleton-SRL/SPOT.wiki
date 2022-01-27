@@ -10,116 +10,47 @@ It is desirable to have the solenoid valve very close to the nozzle, such that w
 
 ![Air nozzle holes in the spacecraft structure.](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle_hole.JPG)
 
-The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the Plumbing section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing). The electronics used to actuate the solenoid valves is discussed in the [Solenoid Valve Actuation section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#solenoid).
+The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the Plumbing section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing). The electronics used to actuate the solenoid valves is discussed in the [Solenoid Valve Actuation section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#solenoid-valve-actuation).
 
 # Plumbing
 
-Compressed air at 4500 psi is stored in small air tanks that are typically used for paintball/air gun applications. The method for filling the tanks is discussed in Sec.~\ref{APPA_refill}. This section discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
-The components used are listed in Table~\ref{tab:plumbing_parts}.
+Compressed air at 4,500 psi is stored in small air tanks that are typically used for paintball/air gun applications. The method for filling the tanks [is discussed here](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions). This section, however, discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
+The components used are listed in the Table below.
 
+![Propulsion system parts list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A3.png)
 
-\begin{table}
-\centering
-\caption{Part list for the plumbing system.}
-\begin{tabular}{C{0.25\linewidth}C{0.25\linewidth}C{0.25\linewidth}C{0.25\linewidth}}
-\hline
-Name & Manufacturer (Supplier if different) & Part Number & Quantity \\
-\hline 
-Air Tank & Guerrilla & B00B1LOS3C & 1 \\
-Air Tank Adapter & Ansgear.com & EMPIREUFABLACK & 1 \\
-Steel Tubing to M 1/8'' NPT & MMC & 52215K439 & 1 \\ 
-1/4'' Steel Tubing & MMC & 89895K411 & 2'' \\
-Steel Tubing Cutter & MMC & 2751A12 & 1 \\
-Steel Tubing to M 1/8" NPT Elbow & MMC & 52245K545 & 1 \\
-Teflon Tape & MMC & 6802K11 & 1 \\
-High Pressure Regulator & Swagelok & KCP1FLC2A2P10000 & 1 \\
-Pressure Relief Valve (100 psi) & MMC & 5784T11 & 1 \\
-Pressure Relief Valve Adapter & MMC & 4464K351 & 1 \\
-Low Pressure Regulator & MMC & 3834T51 & 1 \\
-Secondary Air Filter & MMC & 41575K61 & 1 \\
-Pressure Gauge 0-160 psi (Nozzle line) & MMC & 4000K718 & 1 \\
-Pressure Gauge 0-100 psi (Air Bearing line) & MMC & 4000K718 & 1 \\
-Clear PVC Tubing & MMC & 1487T1 & 50 ft \\
-1/8" PVC Tubing Tee with 1/8" M NPT & MMC & 5121K941 & 1 \\
-1/8" PVC Tubing to 1/8" M NPT & MMC & 2808K22 & 2 \\
-1/8" PVC Tubing Elbow & MMC & 2808K115 & 13 \\
-1/8" PVC Tubing Tee & MMC & 5117K13 & 9 \\
-1/8" PVC Tubing to 1/8" F NPT & MMC & 5121K511 & 2 \\
-1/8" PVC Tubing to M 10-32 & MMC & 5117K83 & 20 \\
-1/8" PVC Tubing Cross & MMC & 5463K93 & 1 \\
-\hline
-\end{tabular}
-\label{tab:plumbing_parts}
-\end{table}
+Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any 'last minute' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. A schematic of the air flow and corresponding pressures is shown below ![Air flow diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_flow_diagram.JPG)
 
-Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any ``last minute'' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. 
+Many fittings are used. The following figure shows the air flow from the top of the bus deck, and the subsequent figure shows the air flow from the underside of the bus deck.
 
-Many fittings are used. Figure~\ref{fig:app_top_flow} shows the air flow from the top of the bus deck, and Fig.~\ref{fig:app_bottom_flow} shows the air flow from the underside of the bus deck.
+![Air flow from the top of the bus deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_top_flow_annotated.jpg)
 
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=\linewidth]{figs/APP/top_flow_annotated}
-	\caption{Air flow on the top side of the bus deck.}
-	\label{fig:app_top_flow}
-\end{figure}
-
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=\linewidth]{figs/APP/bottom_flow_annotated}
-	\caption{Air flow on the underside of the bus deck.}
-	\label{fig:app_bottom_flow}
-\end{figure}
+![Air flow from the bottom of the bus deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg)
 
 # Using PVC Fittings
-The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown in figure~\ref{fig:barbed}.
+The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown below.
 
-\begin{figure}[h!]
-	\centering
-	\includegraphics[width=0.3\linewidth]{figs/APP/barbed}
-	\caption{A barbed fitting for use with the PVC tubing.}
-	\label{fig:barbed}
-\end{figure}
+![Barbed PVC fitting](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_barbed.jpg)
 
 The procedure for attaching the PVC tubing to a fitting is as follows:
-\begin{enumerate}
-\item{Select the fitting you wish to use.}
-\item{Cut a segment of tubing to the length required, using the wire cutters.}
-\item{Apply some ``Amazing Goop'' to the fitting, making sure to apply this to only the exterior of the fitting, as shown in Figure~\ref{fig:fitting1}.}
-\item{Manually push the segment of tubing onto the fitting. Use pliers if necessary, as shown in Figs.~\ref{fig:fitting2} and \ref{fig:fitting3}.}
-\item{Allow the ``Goop'' to cure for 24 hours before supplying air.}
-\item{To remove a tube from a fitting, the hose will be destroyed. Use the wire cutters to cut away at the hose, without damaging the fitting.}
-\end{enumerate}
 
-\begin{figure}[h!]
-	\centering
-	\subfigure[``Amazing Goop'' applied to the exterior of the fitting]{
-	\includegraphics[height=4cm]{figs/APP/fitting_1}
-	\label{fig:fitting1}
-	}
-	\subfigure[PVC tubing pushed on the fitting.]{
-	\includegraphics[height=4cm]{figs/APP/fitting_2}
-	\label{fig:fitting2}
-	} \\
-	\subfigure[PVC tubing fully secured on the fitting.]{
-	\includegraphics[height=4cm]{figs/APP/fitting_3}
-	\label{fig:fitting3}
-	}
-	\caption{The process of attaching PVC tubing to a fitting.}
-	\label{fig:fitting}
-\end{figure}
+1. Select the fitting you wish to use.
+
+2. Cut a segment of tubing to the length required, using the wire cutters.
+
+3. Apply some PVC Sealent to the fitting, making sure to apply this to only the exterior of the fitting, as shown below. ![Glue on fitting](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_1.jpg)
+
+4. Manually push the segment of tubing onto the fitting. Use pliers if necessary, as shown in the following two figures. ![Hose partially installed](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_2.jpg) ![Hose fully installed](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_3.jpg)
+
+5. Allow the glue to cure for 24 hours before supplying air.
+
+6. To remove a tube from a fitting, the hose will be destroyed. Use the wire cutters to cut away at the hose, without damaging the fitting.
 
 Note: Use teflon tape for all threaded fittings.
 
-\noindent A schematic of the air flow is shown in Figure~\ref{fig:app_air_flow}.
+# Solenoid Valve Actuation
 
-\begin{figure}[]
-\centering
-\includegraphics[width=\textheight, angle = 90]{figs/chap3/flow_diagram}
-\caption{Air flow diagram responsible for the on board propulsion and floatation systems.}
-\label{fig:app_air_flow}
-\end{figure}
-
-# Solenoid Valve Actuation} \label{APPA_transistors}
+\label{APPA_transistors}
 To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have an extremely fast response time, and are very inexpensive. One MOSFET is used for each solenoid valve. Table~\ref{tab:app_transistors} lists the components used in the design of the solenoid control board. Figure~\ref{fig:transistor} shows the solenoid control board.
 
 \begin{table}
