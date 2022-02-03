@@ -4,7 +4,7 @@ _* Your best bet is to try connecting to the Pi remotely. If you can achieve a c
 
 **How do I record high quality videos of my experiments?**
 
-_* We have four security cameras in the lab, all of which record the last 48 hours of footage. You can use the application called QC Viewer on the laboratory ground station computer to export the footage per the [instructions in the wiki](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)._
+_* We have four security cameras in the lab, all of which record the last 48 hours of audio-free footage. You can use the application called QC Viewer on the laboratory ground station computer to export the footage per the [instructions in the wiki](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)._
 
 **I compiled my experiment and it worked just fine the first time. However, I made some changes and recompiled, and it seems that the changes are not present?**
 
@@ -12,9 +12,9 @@ _* This is a MATLAB bug (see [issue #3](https://github.com/Carleton-SRCL/SPOT/is
 
 **Help! My experiment worked yesterday, but today one of the platforms is not stable and I did not change anything.**
 
-_* This happens occasionally, I've seen many experiments where it works one day and then fails the next day. The most likely culprits are 1) the motion tracking system calibration has drifted - refer to the [calibration guide](https://github.com/TheElectricDream/SPOT/wiki/PhaseSpace-Calibration-Procedure) - and 2) there has been a change in the mass or inertia. Unless you have added signficant weight to a platform, try calibrating the motion capture system. If that fails, change the gains for the PID controller in the Run_Initializer.m script._
+_* This happens occasionally, I've seen many experiments where it works one day and then fails the next day. The most likely culprits are: 1) the motion tracking system calibration has drifted - refer to the [calibration guide](https://github.com/TheElectricDream/SPOT/wiki/PhaseSpace-Calibration-Procedure); or 2) there has been a change in the mass or inertia. Unless you have added significant weight to a platform, try calibrating the motion capture system. If that fails, change the gains for the PID controller in the Run_Initializer.m script._
 
-**I just finished an experiment, but clicking on “Save Data” does not extract any data… Furthermore, when I manually check on the Raspbbery pi, there is no saved data! What gives?**
+**I just finished an experiment, but clicking on “Save Data” does not extract any data… Furthermore, when I manually check on the Raspberry Pi, there is no saved data! What gives?**
 
 _* The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist._
 
