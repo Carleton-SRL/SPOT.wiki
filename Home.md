@@ -1,4 +1,4 @@
-Welcome to the SPOT wiki! Here you will find all the documentation you need to get started at the Spacecraft Robotics and Control Laboratory. As an alumni of the facility, I sincerely hope you find this repository and Wiki to be helpful as you conduct research for your Master's or PhD. Here are the sections of the Wiki in it's current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
+Welcome to the SPOT Wiki! Here you will find all the documentation you need to get started at the Spacecraft Robotics and Control Laboratory. As an alumni of the facility, I sincerely hope you find this repository and Wiki to be helpful as you conduct research for your Masters or PhD. Here are the sections of the Wiki in its current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
 
 ## General Information
 * [Frequently Asked Questions](https://github.com/Carleton-SRCL/SPOT/wiki/Frequently-Asked-Questions)
