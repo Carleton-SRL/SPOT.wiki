@@ -1,6 +1,6 @@
 **I'm having problems with the Raspberry Pi, what can I do?**
 
-_* Your best bet is to try connecting to the Pi remotely. If you can achieve a connection, then the Pi is still working and the problem lies elsewhere. Check that all the pre-compiled functions are still on the Pi (such as "Float.elf"). If that all checks out, there may be a hardware problem. _
+_* Your best bet is to try connecting to the Pi remotely. If you can achieve a connection, then the Pi is still working and the problem lies elsewhere. Check that all the pre-compiled functions are still on the Pi (such as "Float.elf"). If that all checks out, there may be a hardware problem._
 
 **How do I record high quality videos of my experiments?**
 
@@ -8,7 +8,7 @@ _* We have four security cameras in the lab, all of which record the last 48 hou
 
 **I compiled my experiment and it worked just fine the first time. However, I made some changes and recompiled, and it seems that the changes are not present?**
 
-_* This is a MATLAB bug (see issue #2, which is now closed), but the most recent version of the main repository should have fixed this problem. As a workaround, you can try and manually copy the .elf file created in your experiment folder on the ground station PC to the following directory on the Raspberry Pi: /home/pi/ExperimentSoftware/MATLAB_ws/R2020a/. You should be able to run the file using the runModel function._
+_* This is a MATLAB bug (see [issue #3](https://github.com/Carleton-SRCL/SPOT/issues/3), which is now closed), but the most recent version of the main repository should have fixed this problem. As a workaround, you can try and manually copy the .elf file created in your experiment folder on the ground station PC to the following directory on the Raspberry Pi: /home/pi/ExperimentSoftware/MATLAB_ws/R2020a/. You should be able to run the file using the runModel function._
 
 **Help! My experiment worked yesterday, but today one of the platforms is not stable and I did not change anything.**
 
