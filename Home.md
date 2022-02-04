@@ -52,6 +52,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [Reaction Wheel Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem)
 * [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
+* [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
 
 ## SRCL Shared Photos + YouTube Channel
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
