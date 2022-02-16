@@ -54,6 +54,8 @@ To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have
 
 ![Transistor board parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A4.png)
 
+The transistors listed in the above table are also referenced under the part number (P/N) 1727-5893-ND. An alternative to the push terminals listed in the above table is the P/N A104572-ND, which is a very similar connector. As of February 2022, both the transistors and push terminals are active on Digikey. The cables listed in the above table are no longer available from Digikey. The alternative cables that will be used in the construction of BLUE (P/N 839-1075-ND and P/N 839-1082-ND) are also no longer available from Digikey.
+
 ![The board of MOSFETs used to control the solenoid valves](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg)
 
 The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor. When the on-board computer applies a +3.3 V signal to the gate (the ground of the computer is connected to the source of the MOSFET), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
