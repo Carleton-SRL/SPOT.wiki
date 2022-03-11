@@ -1,3 +1,7 @@
+**The software GUI seems to be scaling things wrong!**
+
+_* Can happen randomly. Try restarting MATLAB, that usually fixes the issue._
+
 **I'm having problems with the Raspberry Pi, what can I do?**
 
 _* Your best bet is to try connecting to the Pi remotely. If you can achieve a connection, then the Pi is still working and the problem lies elsewhere. Check that all the pre-compiled functions are still on the Pi (such as "Float.elf"). If that all checks out, there may be a hardware problem._
