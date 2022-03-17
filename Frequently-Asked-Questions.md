@@ -1,3 +1,9 @@
+**Help! I pressed "Run Simulation" and got the following error message!**
+
+![image](https://user-images.githubusercontent.com/68435427/158810523-8af493de-66b5-4bc9-95cf-1584e1151605.png)
+
+_* Save the Simulink diagram and try running it again. That should fix the problem._
+
 **The software GUI seems to be scaling things wrong!**
 
 _* Can happen randomly. Try restarting MATLAB, that usually fixes the issue._
