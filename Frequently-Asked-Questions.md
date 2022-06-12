@@ -1,10 +1,10 @@
 **I need to set up a new Raspberry Pi, but after following your instructions, some experiments result in the PhaseSpace system not locking on. Further investigation has shown the .elf is error-ing out with the warning "free(): invalid size".**
 
-_* Upon initial setup, Raspberry Pi OS creates two partitions. These partitions are small and do not have enough space to run large diagrams. The solution is as to open the command line and type:
+_* Upon initial setup, Raspberry Pi OS creates two partitions. These partitions are small and do not have enough space to run large diagrams. The solution is as to open the command line and type:_
 
    sudo raspi-config
 
-Select "Advanced Options", then "Expand Root-FS". Reboot the Pi, and the problem should be resolved._
+_Select "Advanced Options", then "Expand Root-FS". Reboot the Pi, and the problem should be resolved._
 
 
 **Help! I pressed "Run Simulation" and got the following error message!**
