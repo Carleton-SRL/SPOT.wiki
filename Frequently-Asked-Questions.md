@@ -1,3 +1,7 @@
+**When I click "Start Experiment", nothing happens...**
+
+_Check the power cable for the PhaseSpace system. The cable is very loose. You may have to restart the PhaseSpace computer several times to get the system to work again._
+
 **I need to set up a new Raspberry Pi, but after following your instructions, some experiments result in the PhaseSpace system not locking on. Further investigation has shown the .elf is error-ing out with the warning "free(): invalid size".**
 
 _* Upon initial setup, Raspberry Pi OS creates two partitions. These partitions are small and do not have enough space to run large diagrams. The solution is to open the command line and type:_
