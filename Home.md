@@ -14,6 +14,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
 * [Connecting to a Raspberry Pi Remotely](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
+* [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 
 ## How to Use GitHub (Students)
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
