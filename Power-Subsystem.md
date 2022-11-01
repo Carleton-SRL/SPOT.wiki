@@ -22,6 +22,13 @@ An updated version of the power system is given below, which includes specifics 
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
+## Images of Implementation
 
+Below are images of the front and back of BLUE's control panel, for reference, of how the electrical schematic was implemented. The circular hole leaves room for the battery charging jack, and the rectangular hole leaves room for the rocker switch. A model of the breadboard used on the bottom deck for power the solenoids using MOSFETs is also provided below.
+
+<img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/control-panel-BLUE-1.jpg" width = "600" />
+<img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/control-panel-BLUE-2.jpg" width = "600" />
+
+<img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel.png" width = "900" />
 
 
