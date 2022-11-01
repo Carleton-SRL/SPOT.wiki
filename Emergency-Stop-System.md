@@ -19,18 +19,26 @@ The electrical diagram of the emergency stop system is shown in the electrical d
 
 ## Programming the Arduino Pro Mini
 
-The Arduino Pro Mini can be connected to a computer using the TTL-232R-5V FTDI cable, as specified in the [power](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem) system and shown in the image below. 
+The Arduino Pro Mini can be connected to a computer using the TTL-232R-5V FTDI cable, as specified in the [power](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem) system and shown in the image below. In order to program the Arduino Pro Mini, there MUST NOT be a signal applied to the RX/TX lines of the Arduino. In other words, the Arduino cannot be connected to the (powered) RF receiver whilst programming.
 
 <img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-ftdi-cable.jpg" width = "400" />
 
-To connect the FTDI cable to the Arduino Pro Mini, line up the green cable with the GRN label and the black cable with the BLK label on the Arduino. It should only fit one way, as shown in the image below. If the wires somehow come loose, then connect them like so:
+To connect the FTDI cable to the Arduino Pro Mini, line up the green cable with the GRN label and the black cable with the BLK label on the Arduino FTDI pins. It should only fit one way, as shown in the image below. If the wires somehow come loose, then connect them according to the following:
 
 ![FTDI to Arduino colour chart](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-cable-connections.jpg.png)
 
 <img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-connected.jpg" width = "600" />
 
-<img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-signal-setup.jpg" width = "400" />
+To program the Arduino, the Arduino IDE is used. The settings for programming BLUE's Arduino Pro Mini are given in the below image. The files to program each of the platform's Arduinos are provided in the [software](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Control%20Panel/Software) folder. In the programming process, the user first specifies the options for the Arduino at hand. For the current configuration of the Arduino Pro Mini and FTDI cable, there are some key steps to the uploading process: (1) In the IDE, press on the checkmark icon to "Verify" the code; (2) On the Arduino Pro Mini, press and hold the RESET button; (3) While still holding the RESET button, press the "Upload" button in the IDE; (4) Immediately as the IDE message box says "Uploading", release the RESET button; (5) Wait for message saying the upload was successful.
 
 ![Upload options](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-UploadOptions.png)
+
+## Calibrating the Arduino Pro Mini
+
+The difference in the code for each platform is in specifying the "low_batt_value" and the "critical_battery" constants, corresponding to the signal read across the 200 kOhm-22 kOhm voltage divider. The low_batt_value is set when the battery is at 23.8 V, and the critical_battery value is set when the battery is at 23.3 V. The constants should not need to be changed unless the voltage divider is modified. 
+
+If so, the constants in the Arduino Pro Mini code must be updated. To do so, the Arduino must be connected to the voltage divider circuit, which is powered by the bench power supply (see below image). A multimeter may be used to ensure that the voltage reading on the power supply is accurate to the voltage received at the voltage divider. The get_critical_battery code in the [software](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Control%20Panel/Software) folder is used to read the analog input signal received by the Arduino at the specified "low" and "critical" voltages, 23.8 V and 23.3 V, respectively. In the case of BLUE from the two images below, the critical_battery value at 23.3 V is around 470.
+
+<img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-signal-setup.jpg" width = "400" />
 
 ![Signal](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-233Powersupply.PNG)
