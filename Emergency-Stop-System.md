@@ -14,3 +14,23 @@ The same _good_ and _bad_ signals are transmitted blindly to all receivers. Ther
 
 The electrical diagram of the emergency stop system is shown in the electrical diagram below
 ![Electrical diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg)
+
+![Electrical diagram 2](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram.png)
+
+## Programming the Arduino Pro Mini
+
+The Arduino Pro Mini can be connected to a computer using the TTL-232R-5V FTDI cable, as specified in the [power](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem) system and shown in the image below. 
+
+<img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-ftdi-cable.jpg" width = "400" />
+
+To connect the FTDI cable to the Arduino Pro Mini, line up the green cable with the GRN label and the black cable with the BLK label on the Arduino. It should only fit one way, as shown in the image below. If the wires somehow come loose, then connect them like so:
+
+![FTDI to Arduino colour chart](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-cable-connections.jpg.png)
+
+<img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-connected.jpg" width = "600" />
+
+<img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-signal-setup.jpg" width = "400" />
+
+![Upload options](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-UploadOptions.png)
+
+![Signal](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-233Powersupply.PNG)
