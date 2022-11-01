@@ -58,6 +58,8 @@ The transistors listed in the above table are also referenced under the part num
 
 ![The board of MOSFETs used to control the solenoid valves](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg)
 
+![The board of MOSFETs used to control the solenoid valves model](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel.png)
+
 The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor. When the on-board computer applies a +3.3 V signal to the gate (the ground of the computer is connected to the source of the MOSFET), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
 
 In case of a MOSFET failure, it is desirable to protect the on-board computer from the 12 V line. Therefore, a 10 k&Omega;  resistor is placed in series with the signal cable. Pulldown resistors of 22 k&Omega; are placed between the gate and the source pins, in order to allow the electrons to flow to ground when the on-board computer sends a Low signal.
