@@ -1,6 +1,12 @@
-The power system is responsible for delivering 5 V and 12 V to the various on-board components. A 24 V, 10 Ah battery supplies power, in parallel, to a 5 V and a 12 V voltage regulator. The 5 V regulator has a throughput of 30 W, which is used to power the [on-board computers](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup), [cameras](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem), and other sensors. The 12 V regulator can output 350 W of power, which is used to drive the [solenoid valves](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem#solenoid-valve-actuation), [reaction wheel](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem), [robotic arm](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control), and any future 12 V components. Push terminals are installed for each voltage level, such that adding a new component requiring power is a trivial task. Cables are run to the upper and lower decks that provide 12 V and 5 V of power, so that any component on any deck can access power. The components used in the power subsystem are listed in the Table below. 
+The power system is responsible for delivering 5 V and 12 V to the various on-board components. A 24 V, 10 Ah battery supplies power, in parallel, to a 5 V and a 12 V voltage regulator. The 5 V regulator has a throughput of 30 W, which is used to power the [on-board computers](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup), [cameras](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem), and other sensors. The 12 V regulator can output 350 W of power, which is used to drive the [solenoid valves](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem#solenoid-valve-actuation), [reaction wheel](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem), [robotic arm](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control), and any future 12 V components. Push terminals are installed for each voltage level, such that adding a new component requiring power is a trivial task. Cables are run to the upper and lower decks that provide 12 V and 5 V of power, so that any component on any deck can access power. The components used in the power subsystem are listed in the Tables below. 
+
+Table B1 gives some updated parts from the build of BLUE in 2022. For example, the Battery Charging Plug may use either the SC1381-ND or the SC1382-ND parts (updated due to a lower shipping time at the time).
 
 ![Power subsystem components](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_Table_A8.png)
+
+
+![Power subsystem components 2](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_table_b1.png)
+
 
 The following Figure shows the main components how they are installed on the avionics deck of the spacecraft platforms. 
 
@@ -10,4 +16,12 @@ A control panel was designed that has a main power switch, as well as status LED
 
 ![Power diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg)
 
-The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added.
+An updated version of the power system is given below, which includes specifics on the circuitry for the Control Panel. Also note that the previous version has a minor error in the direction of one of the MOSFETs, which is corrected in the new version.
+
+![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram.png)
+
+The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
+
+
+
+
