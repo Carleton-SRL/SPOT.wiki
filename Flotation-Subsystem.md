@@ -10,3 +10,5 @@ Clean and dry air is delivered to the air bearings through the Elbow Air Fitting
 
 The following figure shows the top and bottom of the air bearings on their own. The bottom of air bearing is shown on the left. The top and mounting clip holes are shown on the right. The spherical groove is where the mounting screw sits.
 ![Bottom of air bearing is shown on the left. The top and mounting clip holes are shown on the right. The spherical groove is where the mounting screw sits.](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bearing.JPG)
+
+![BLUE bearings](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/air-bearings-BLUE.jpg)
