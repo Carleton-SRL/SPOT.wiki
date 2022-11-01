@@ -27,6 +27,8 @@ Many fittings are used. The following figure shows the air flow from the top of 
 
 ![Air flow from the bottom of the bus deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg)
 
+![Thruster numbering](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png)
+
 # Using PVC Fittings
 The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown below.
 
