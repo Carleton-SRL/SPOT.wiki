@@ -80,5 +80,5 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 
 ## Software Archive:
 
-* [Click here to access all past version of the SPOT sofware](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
+* [Click here to access all past versions of the SPOT software and any CAD files](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
 
