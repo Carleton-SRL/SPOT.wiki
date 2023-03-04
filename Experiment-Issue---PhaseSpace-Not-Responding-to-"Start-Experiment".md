@@ -1,0 +1,1 @@
+The PhaseSpace computer and cables can be finicky. Check that all cables are connected that that the computer is on. If the computer is on, try power cycling it. Note that sometimes it takes >15 minutes before the system is properly rebooted after a power cycle.
