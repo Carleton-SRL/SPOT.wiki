@@ -1,0 +1,1 @@
+Sometimes the default programs must be reinstalled. Please follow the setup procedure for [deploying basic SPOT functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions).
