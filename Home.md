@@ -6,6 +6,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [Simulation Issue - Large Error between Simulation and Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Issue---Large-Error-between-Simulation-and-Experiment)
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - No Saved Data](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-No-Saved-Data)
+* [Question: How do I Submit an Issue](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## General Information
 * [Frequently Asked Questions](https://github.com/Carleton-SRCL/SPOT/wiki/Frequently-Asked-Questions)
