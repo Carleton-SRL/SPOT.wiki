@@ -1,0 +1,5 @@
+** NOTE, this issue only applies to SPOT-3.08.beta2 and earlier**
+
+The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist.
+
+There is also a known problem when saving to .mat files in newer version of MATLAB (2020a and newer). It seems to be a compatibility problem with the Pi 3. However, this is no longer and issue in newer versions of the software as a device driver block was created to save data to a comma-delimited text file. 
