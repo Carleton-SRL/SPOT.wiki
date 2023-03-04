@@ -14,7 +14,6 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 
 
 ## General Information
-* [Frequently Asked Questions](https://github.com/Carleton-SRCL/SPOT/wiki/Frequently-Asked-Questions)
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
