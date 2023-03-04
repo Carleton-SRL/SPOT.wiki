@@ -1,4 +1,4 @@
-** NOTE, this issue only applies to SPOT-3.08.beta2 and earlier**
+*NOTE, this issue only applies to SPOT-3.08.beta2 and earlier*
 
 The most likely culprit is that you did not properly terminate the experiment before you tried to save the data. While the experiment is running, data is temporarily saved in a buffer. Once the experiment has been stopped (by clicking “Stop Experiment” in the GUI, or by running the stopModel function), the data is saved to a .mat file. If you try to save the data before terminating the experiment, the data will be corrupted and you won’t be able to open it, or it will simply cease to exist.
 
