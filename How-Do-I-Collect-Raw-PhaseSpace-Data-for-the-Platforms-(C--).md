@@ -8,18 +8,17 @@ The main function is divided into the system initialization and the data retriev
 		return 1; // exit program with error code
 	}
 
-
-	  WSADATA w;							/* Used to open windows connection */
-	  unsigned short port_number = 31535;	/* Port number to use */
-	  int a1, a2, a3, a4;					/* Components of address in xxx.xxx.xxx.xxx form */
-	  int client_length;					/* Length of client struct */
-	  int bytes_received = -1;				/* Bytes received from client */
-	  SOCKET sd;							/* Socket descriptor of server */
-	  struct sockaddr_in server;			/* Information about the server */
-	  struct sockaddr_in client;			/* Information about the client */
-	  char platformID[BUFFER_SIZE];			/* Where to store received data */
-	  struct hostent *hp;					/* Information about this computer */
-	  char host_name[256];				    /* Name of the server */
-	  double dataPacket[16] = { 0 };		/* Create array for data storage */
-	  clock_t start;
-	  double duration;
+	WSADATA w;				/* Used to open windows connection */
+	unsigned short port_number = 31535;	/* Port number to use */
+	int a1, a2, a3, a4;			/* Components of address in xxx.xxx.xxx.xxx form */
+	int client_length;			/* Length of client struct */
+	int bytes_received = -1;		/* Bytes received from client */
+	SOCKET sd;				/* Socket descriptor of server */
+	struct sockaddr_in server;		/* Information about the server */
+	struct sockaddr_in client;		/* Information about the client */
+	char platformID[BUFFER_SIZE];		/* Where to store received data */
+	struct hostent *hp;			/* Information about this computer */
+	char host_name[256];			/* Name of the server */
+	double dataPacket[16] = { 0 };		/* Create array for data storage */
+	clock_t start;
+	double duration;
