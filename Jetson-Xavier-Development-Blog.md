@@ -17,7 +17,9 @@ One of the first things I tried was to remote connect to the computer, but I was
 * Type the following command to install the OpenSSH server:
 
 `sudo apt-get install openssh-server`
-`Once the installation is complete, start the SSH service with the following command:`
+
+* Once the installation is complete, start the SSH service with the following command:
+
 `sudo service ssh start`
 
 * In an attempt to get SSH to start on boot, I tried the following code:
