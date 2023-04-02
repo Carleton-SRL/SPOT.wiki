@@ -4,6 +4,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
 * [Simulation Error - "No Saved deviceAddress Value"](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---%22No-Saved-deviceAddress-Value%22)
 * [Simulation Issue - Large Error between Simulation and Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Issue---Large-Error-between-Simulation-and-Experiment)
+* [Simulation Error - Updating Raspberry Pi IO Server](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---'Updating-Raspberry-Pi-I-O-Server')
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - No Saved Data](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-No-Saved-Data)
 * [Experiment Issue - FloatPlatform is not Working](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---FloatPlatform-is-Not-Working)
