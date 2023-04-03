@@ -14,7 +14,7 @@ The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the 
 
 # Plumbing
 
-Compressed air at 4,500 psi is stored in small air tank that are typically used for paintball/air gun applications (First Strike Hero 2- carbon fiber air tank - 88/4500). The method for filling the tanks [is discussed here](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions). This section, however, discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
+Compressed air at 4,500 psi is stored in small air tank that are typically used for paintball/air gun applications (First Strike Hero 2's carbon fiber air tank - 88/4500). The method for filling the tanks [is discussed here](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions). This section, however, discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
 The components used are listed in the Table below.
 
 ![Propulsion system parts list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A3.png)
