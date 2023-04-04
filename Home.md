@@ -77,22 +77,27 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 
 ## Wiki Video Links
 
-* Cleaning the Pucks and Moving a Platform: https://youtu.be/eQQ0q6dXufQ
-* Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
-* Filling an Air Tank: https://youtu.be/2G6YD_iBmaA
-* Placing the Table Cover: https://youtu.be/UVv9MAwmUHA
+* Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 * Forking the SPOT Repository: https://youtu.be/Vu77edOiv6o
-* Installing the Robotic Arm: https://youtu.be/ZjW5lB-b85M
-* Installing an Air Tank: https://youtu.be/4xL3vRoF7FE
+
 * Charging a Platform: https://youtu.be/wDpUcpgEBgA
 * Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
-* Removing the Robotic Arm: https://youtu.be/DBf80lnoqBc
-* Saving Experiment Data: https://youtu.be/ntCqurUpT-k
-* Table Cleaning Procedures: https://youtu.be/vPrkG5OoGfo
-* Retrieving the Isopropanol: https://youtu.be/FV0SlslyTb4
+* Filling an Air Tank: https://youtu.be/2G6YD_iBmaA
+* Installing an Air Tank: https://youtu.be/4xL3vRoF7FE
+
 * Removing the Table Cover: https://youtu.be/SlMJ5HH1QAo
+* Retrieving the Isopropanol: https://youtu.be/FV0SlslyTb4
+* Table Cleaning Procedures: https://youtu.be/vPrkG5OoGf
+* Cleaning the Pucks and Moving a Platform: https://youtu.be/eQQ0q6dXufQ
+* Placing the Table Cover: https://youtu.be/UVv9MAwmUHA
+
+* Installing the Robotic Arm: https://youtu.be/ZjW5lB-b85M
+* Removing the Robotic Arm: https://youtu.be/DBf80lnoqBc
+* Cautious when Using the Robotic Arm: https://youtu.be/HPy-Iqhq7rs
+
+* Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
+* Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
 * Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
-* Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 
 ## Software Archive:
 
