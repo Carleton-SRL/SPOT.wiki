@@ -6,13 +6,17 @@ blackpi: The pi on the BLACK platform
 
 bluepi: The pi on the BLUE platform
 
+spot-black: The new Xavier board for the BLACK platform
+
+spot-red: The new Xavier board for the RED platform
+
 GS Pi (LAN): The ground station Pi platform 
 
 impulse: The PhaseSpace computer
 
 SPOT-Ground-Station: The main computer for the laboratory (the desktop used for code development and deployment)
 
-![NewIPAddress](https://user-images.githubusercontent.com/68435427/232140631-eb0635f6-8450-4c33-b783-0634d7e02fcd.png)
+![image](https://user-images.githubusercontent.com/68435427/235366353-ce51f8a1-d2fa-45e1-847c-d984e102d4b2.png)
 
 To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
 
