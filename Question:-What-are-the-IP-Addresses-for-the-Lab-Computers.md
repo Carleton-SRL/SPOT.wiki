@@ -13,3 +13,8 @@ impulse: The PhaseSpace computer
 SPOT-Ground-Station: The main computer for the laboratory (the desktop used for code development and deployment)
 
 ![NewIPAddress](https://user-images.githubusercontent.com/68435427/232140631-eb0635f6-8450-4c33-b783-0634d7e02fcd.png)
+
+To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
+
+USERNAME: admin
+PASSWORD: jee5VJz*^eHx6K
