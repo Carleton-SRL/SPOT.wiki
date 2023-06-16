@@ -10,7 +10,7 @@ The lab comes equipped with four security cameras, which can be used to export f
 
 ![QC Playback](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_playback.png)
 
-3) In the Playback tab, on the right expand the "Default Group", then "HCVR". There should be eight options; the only four that are important are "Overhead", "Back", "Front", and "Side":
+3) In the Playback tab, on the right expand the "Default Group", then "192.168.1.6". There should be eight options; the only four that are important are "Overhead", "Back", "Front", and "Side":
 
 ![QC Expand](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_expand.png)
 
