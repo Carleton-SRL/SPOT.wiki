@@ -1,4 +1,4 @@
-For the purposes of troubleshooting, it may be desirable to connect to one of the raspberry pi units remotely. This can be done to debug problems on the platforms without needing to connect the pi to an external display, mouse, and keyboard.
+For the purposes of troubleshooting, it may be desirable to connect to one of the platform computers remotely. This can be done to debug problems on the platforms without needing to connect the boards to an external display, mouse, and keyboard.
 
 To connect remotely, ensure that the platform and ground station PC are turned on, then:
 
