@@ -33,3 +33,5 @@ Consider the following picture of a puck following an incident in 2017, which re
 Hearing and eye protection must be worn while operating the compressor. In the event of a failure, such as a rupture of the compressor line, air will escape and create significant noise, which can result in permanent hearing damage. Assess the situation. If safe to do so, power off the compressor. Otherwise, leave the area and contact Carleton Campus Safety Services at (613) 520-3612.
 
 ## Platform Leaks
+
+Platform leaks happen OFTEN. If you hear a leak, start by evaluating the severity of the leak. If the leak is small and is having a negligible impact on the experiment, it may be safe to continue. However, if the leak is significant enough to cause the spacecraft to move unprompted, then it is best to stop all experiments until the leak can be resolved.
