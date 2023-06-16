@@ -25,7 +25,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
-* [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
+* [Measuring the Mass Properties ** NEED TO UPDATE **](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
