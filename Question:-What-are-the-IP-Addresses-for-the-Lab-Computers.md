@@ -10,13 +10,15 @@ spot-black: The new Xavier board for the BLACK platform
 
 spot-red: The new Xavier board for the RED platform
 
+spot-blue: The new Xavier board for the BLUE platform
+
 GS Pi (LAN): The ground station Pi platform 
 
 impulse: The PhaseSpace computer
 
 SPOT-Ground-Station: The main computer for the laboratory (the desktop used for code development and deployment)
 
-![image](https://user-images.githubusercontent.com/68435427/235366353-ce51f8a1-d2fa-45e1-847c-d984e102d4b2.png)
+<img width="1088" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ad5b7aa6-8320-4f58-91db-52c7e154a779">
 
 To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
 
