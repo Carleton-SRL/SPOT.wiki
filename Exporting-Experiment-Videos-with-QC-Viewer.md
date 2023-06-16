@@ -30,4 +30,7 @@ The lab comes equipped with four security cameras, which can be used to export f
 
 ![QC Progress](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/qc_export.png)
 
-Once the progress bar reaches 100%, your selected footage should have been successfully exported.
+Once the progress bar reaches 100%, your selected footage should have been successfully exported to:
+
+<img width="363" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c9f849da-3a87-44e8-a9f8-4ecbc4a762a1">
+
