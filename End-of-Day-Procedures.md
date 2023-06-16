@@ -20,7 +20,7 @@ Then, simply adjust the corners.
 
 Demonstration video available here: https://youtu.be/wDpUcpgEBgA
 
-Platforms can only be charged one at a time. Generally, charge the platform that has been used the most in a given day. To charge the platforms, plug in the platform charger to the timed wall adapter:
+Only two platforms can be charged at a time. Generally, charge the platforms that have been used the most in a given day. To charge a platform, plug in the platform charger to the timed wall adapter:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_1.png)
 
