@@ -1,4 +1,4 @@
-Welcome to the SPOT Wiki! Here you will find all the documentation you need to get started at the Spacecraft Robotics and Control Laboratory. As an alumni of the facility, I sincerely hope you find this repository and Wiki to be helpful as you conduct research for your Masters or PhD. Here are the sections of the Wiki in its current state (also as an alumni, I update the Wiki when I have time, so it is a constant work in progress).
+Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the root for all other pages on the wiki. If you are a student of the lab, please feel free to update the wiki if you find anything out of date.
 
 ## Frequently Asked Questions
 * [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
