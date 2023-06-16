@@ -29,7 +29,7 @@ Welcome to the SPOT Wiki! Here you will find all the documentation you need to g
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
-* [Connecting to a Raspberry Pi Remotely](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
+* [Connecting to a Xavier Remotely](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Xavier-Remotely)
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 
 ## How to Use GitHub (Students)
