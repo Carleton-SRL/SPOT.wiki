@@ -6,7 +6,7 @@ Disconnecting an air tank while the system is pressurized will cause injury.
 
 There are 4 places where air can escape, as seen on the diagram (A,B, C, and D):
 
-![Compressor Diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Compressor_diagram.jpg?raw=true)
+<img width="891" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/600ae0c9-43e8-47d0-b1d2-9fbd90169ab0">
 
 To fill up an empty air tank, follow these steps:
 
