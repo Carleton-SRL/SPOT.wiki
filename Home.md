@@ -4,7 +4,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
 * [Simulation Error - "No Saved deviceAddress Value"](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---%22No-Saved-deviceAddress-Value%22)
 * [Simulation Issue - Large Error between Simulation and Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Issue---Large-Error-between-Simulation-and-Experiment)
-* [Simulation Error - Updating Raspberry Pi IO Server](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---'Updating-Raspberry-Pi-I-O-Server')
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - No Saved Data](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-No-Saved-Data)
 * [Experiment Issue - Code Changes are not Reflected in Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Code-Changes-Aren't-Being-Reflected-in-Experiment)
