@@ -37,11 +37,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 * [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Fork))
 
-## How to Use GitHub (Collaborators)
-* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
-* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
-* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
-
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
@@ -110,4 +105,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 These Wiki entries are being kept for now, but contain information about hardware or software that is no longer being used.
 
 * [Remote Access to Raspberry Pi 3](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
+
+## How to Use GitHub (Collaborators)
+* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
+* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
