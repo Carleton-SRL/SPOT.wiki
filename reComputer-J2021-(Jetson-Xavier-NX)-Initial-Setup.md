@@ -21,6 +21,17 @@ The reComputer J2021 is a Jetson Xavier NX-based development board designed by S
 # Initial Boot
 * Turn on the reComputer J2021 by pressing the power button.
 * Follow the on-screen prompts to complete the initial setup, including selecting language, time zone, keyboard layout, and connecting to a Wi-Fi network if necessary.
+* If done correctly, you should see this screen:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a4e0dd24-ec91-4111-b881-c22d545b8fb5)
+
+# Basic Packages
+
+* After first boot, you'll want to set the power mode (top right) to 20 W.
+* Next, you'll want to install some basic useful packages.
+ 
+`sudo apt install nano`
+
 
 # Update System
 
@@ -31,4 +42,4 @@ The reComputer J2021 is a Jetson Xavier NX-based development board designed by S
 
 # Install Additional Software (Optional)
 
-At this point, your reComputer J2021 is ready for use. You may want to install additional software or development tools depending on your project needs.
+At this point, the Jetson is ready for use. You may want to install additional software or development tools depending on your project needs. To do so, use the `sudo apt install <SOFTWARENAME>` command.
