@@ -26,7 +26,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Installing the Robotic Arm](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-the-Robotic-Arm)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
-* [Connecting to a Xavier Remotely](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Xavier-Remotely)
+* [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 * [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
 * [Lab IP Address & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-What-are-the-IP-Addresses-for-the-Lab-Computers)
