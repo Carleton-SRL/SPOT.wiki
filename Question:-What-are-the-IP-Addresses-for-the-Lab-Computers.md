@@ -18,7 +18,7 @@ Most of the IP addresses are well labelled in the image below, but for full clar
 
 `SPOT-Ground-Station`: The main computer for the laboratory (the desktop used for code development and deployment)
 
-<img width="1088" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ad5b7aa6-8320-4f58-91db-52c7e154a779">
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b163d6b3-c064-4688-8341-9c9f60d2fbf9)
 
 To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
 
