@@ -11,6 +11,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Experiment Issue - Could Not Bind Name to Socket](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Error---Could-Not-Bind-Name-to-Socket)
 * [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
+* [ Experiment Issue - GPIO Stuck ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---GPIO-Pins-Stuck-HIGH)
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 * [Question: What are the IP Addresses for the Lab Computers, and how do I log in?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-What-are-the-IP-Addresses-for-the-Lab-Computers)
