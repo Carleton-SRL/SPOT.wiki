@@ -8,21 +8,21 @@ Sometimes, it can be convenient to circumvent the GUI and directly control the G
 
 To write to a pin:
 
-'echo out > /sys/class/gpio/gpio428/direction'
+`echo out > /sys/class/gpio/gpio428/direction`
 
 To Read the state of a pin:
 
-'echo in > /sys/class/gpio/gpio428/direction'
+`echo in > /sys/class/gpio/gpio428/direction`
 
 ## Set Pin State
 
 To set a pin HIGH:
 
-'echo 1 > /sys/class/gpio/gpio428/value'
+`echo 1 > /sys/class/gpio/gpio428/value`
 
 To set a pin LOW:
 
-'echo 0 > /sys/class/gpio/gpio428/value'
+`echo 0 > /sys/class/gpio/gpio428/value`
 
 ## Checking with Pins are Active
 
