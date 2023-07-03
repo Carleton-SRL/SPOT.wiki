@@ -11,12 +11,14 @@ In the lab we use the reComputer J2021, which is a Jetson Xavier NX-based develo
 * USB Keyboard
 * USB Mouse
 * Internet connection (Ethernet or Wi-Fi)
+* TP-LINK TL-WN722N (Wi-Fi Dongle)
 
 # Hardware Setup
 * Connect the power supply to the reComputer J2021 and plug it into a power outlet.
 * Connect the HDMI cable to the reComputer J2021 and monitor.
 * Connect the USB keyboard and mouse.
 * If using Ethernet, connect the Ethernet cable to the reComputer J2021.
+* If using Wi-Fi (recommended), connect the TP-LINK dongle. No additional setup is required if you use the exact model listed above.
 
 # Initial Boot
 * Once plugged in, the J2021 should boot up.
