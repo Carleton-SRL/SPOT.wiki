@@ -25,6 +25,7 @@ In the lab we use the reComputer J2021, which is a Jetson Xavier NX-based develo
 
 * Once plugged in, the J2021 should boot up.
 * Follow the on-screen prompts to complete the initial setup, including selecting language, time zone, keyboard layout, and connecting to a Wi-Fi network if necessary.
+* You will need to provide a username and password for the device. If you do not want to modify any existing code (SPOT 4.0), you must always use either `spot-red`, `spot-black`, or `spot-blue`, and the password must be `srcl2023`. 
 * If done correctly, you should see this screen:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a4e0dd24-ec91-4111-b881-c22d545b8fb5)
