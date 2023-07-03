@@ -1,3 +1,5 @@
+## Via Terminal
+
 Remoting into the Xavier computers is best done via SSH. This can be done in two ways. The first method uses Ubuntu for Windows (UFW). To start UFW, click on the icon in the ground station computers taskbar:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/12a164a2-453c-439e-b7ff-acb2f4a4d890)
@@ -22,3 +24,10 @@ For non-Linux users, some common commands to navigate include:
 * `sudo`: This command is equivalent to running something as an administrator in Windows. Certain programs will not work without this command.
 * `ls`: This command lists all files and folders in the current directory.
 * `touch FILENAME`: This command creates a new text file in the current directory called `FILENANE`.
+
+## Via GUI
+
+You can also access the platform computers remotely using the SPOT GUI. Under the `Direct Hardware Control` tab, you can click on any of the `Open Remote SSH Command Shell` buttons to remotely access the selected platform. Note that the buttons are disable in the image below; you need to have selected your active platforms and established a connection with them.
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/9f5a7fbf-0139-4090-a3df-5ac657ce48bc)
+
