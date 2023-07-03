@@ -24,7 +24,7 @@ The pucks are extremely expensive and extremely sensitive.
 * Ensure the pucks have been [cleaned properly](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) before putting them on the table.
 * Do not allow the pucks to slide off the table in an experiment.
 
-Consider the following picture of a puck following an incident in 2017, which resulted in all 8 pucks being replaced. Don't be that guys/gal!
+Consider the following picture of a puck following an incident in 2017, which resulted in all 8 pucks being replaced. Don't be that person!
 
 ![Puck damage](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/PuckDamage.jpg)
 
