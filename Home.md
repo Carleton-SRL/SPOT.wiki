@@ -61,6 +61,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
 
 ## Hardware Guides
+* [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
 * [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
