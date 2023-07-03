@@ -18,38 +18,17 @@ A free-body diagram (FBD) for this configuration would take the form:
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fbd_for_com.png)
 
-From this FBD, the following equations can be derived by taking the moments about A:
-
-![](https://latex.codecogs.com/gif.latex?x%20%3D%20%5Cfrac%7B%28B&plus;C%29E%7D%7BW%7D)
-
-![](https://latex.codecogs.com/gif.latex?y%20%3D%20%5Cfrac%7B%28C-B%29D%7D%7B2W%7D)
-
-Where A, B, and C are the force readings at each corner (or in this case, the scale measurement multiplied by gravity), W is the total of all three force measurements, and D/E are distance measurements between the various scales, as shown in the free-body diagram. A visual representation of the measurements made in 2017 is shown below:
+Where A, B, and C are the mass readings at each corner, W is the total of all three mass measurements, and D/E are distance measurements between the various scales, as shown in the free-body diagram. A visual representation of the measurements made in 2017 is shown below:
 
 ![FBD for COM Measurement](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LED_pos_for_com.png)
 
-From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. A [script](https://github.com/Carleton-SRCL/SPOT/blob/main/Useful_Code/EstimateCOG/Estimate_COG.m) has been prepared and it will output all required information given the measurements from each scale:
+From the center of mass, it is also necessary to calculate the relative distance of the thrusters to the center of mass, as well as the positions of the LEDs relative to the center of mass. This can all be done in the latest GUI. From the main page of the GUI (in the Initialize Parameters tab), click on the "Open Mass Properties App" button:
 
-![COG Script](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/COG_script_output.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb72d924-4d06-494b-b65b-9c81a9316909)
 
-It will also create the following variables in the workspace:
+This will open the Mass Properties Application. In this application, you simply need to enter the measurements you took using the three scales. The units for the measurements should be in [kg]. Once you have entered the mass of as measured by the scales, click on "Calculate Center of Gravity" to update all of the mass properties for the platforms. This button will also create a text file called "tracker_positions_phasespace" which contains the locations in X, Y, and Z of the LEDs for each platform, relative to their own COG. To get a visual representation of the COG and the LEDs, simply check the "Show Plots" button before clicking on the "Calculate Center of Gravity".
 
-* thruster_dist2CG_BLACK
-* thruster_dist2CG_RED
-
-The LED positions, mass, and thruster locations must be correctly modified in your working code. This can be done as follows:
-
-* Navigate to your working folder and open _Run_Initializer.m_.
-* Scroll to approximately line 156 (labelled *Load any required required data).
-* Change the parameter _model_param_ so that mass is equal to what was measured.
-* Change the parameter _thruster_dist2CG_XXX_ to match the output of the script.
-* Navigate to \SPOT\Custom_Library\PhaseSpase_Cameras\PHASESPACE\src\ and open _phasespace_functions.cpp_.
-* Native to line 40, which contains the strings defining the positions of each LED relative to the COM. 
-* Change the values to match the output of the script (unless significant weight was added, these should not change much, and the signs should not flip).
-
-![Tracker ID Code](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/tracker_id_code.png)
-
-**It is important to note that the script contains certain constant assumptions about the locations of the LEDs and the thrusters. If the LED or thruster positions have been significantly changed, then these constants will not longer apply and the script will print out slightly incorrect information. Ensure you have read through the script and understand it's assumptions. DO NOT USE CODE BLINDLY**.
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/00f962b6-5552-4a3f-8545-d26d43310c1a)
 
 ## Inertia Measurement
 
@@ -65,9 +44,12 @@ A video demonstration of the technique is also available [here](https://photos.g
 
 ![](https://latex.codecogs.com/gif.latex?I%20%3D%20%5Cfrac%7Bmgd_%7Bc%7D%5E2%7D%7B4L_c%5Comega%5E2%7D)
 
-Once this value has been obtained, the relevant parameter in _Run_Initializer.m_ must be changed:
+This can all be done automatically in the Mass Properties application. Simply enter the measurements you took for the D, L, and the frequency of oscillation and then click on the "Calculate Inertia using Bifilar Pendulum Technique" to update the parameters. 
 
-* Navigate to your working folder and open _Run_Initializer.m_.
-* Scroll to approximately line 156 (labelled *Load any required required data).
-* Change the parameter _model_param_ so that inertia is equal to what was measured.
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a7e9d3bb-9a60-47e3-92a6-871767fce324)
+
+Note: If you want to override the calculations and simply enter a value for the mass and inertia, check the "Override Properties" box in the top right of the application "Summary of Salient Data" section:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/996b7f4a-a7f4-47f9-8062-0fc46fba30e6)
+
 
