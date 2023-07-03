@@ -13,7 +13,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [ Experiment Issue - GPIO Stuck ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---GPIO-Pins-Stuck-HIGH)
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
-* [Question: What are the IP Addresses for the Lab Computers, and how do I log in?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-What-are-the-IP-Addresses-for-the-Lab-Computers)
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
@@ -30,6 +29,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Connecting to a Xavier Remotely ** NEED TO UPDATE **](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Xavier-Remotely)
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 * [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
+* [Lab IP Address & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-What-are-the-IP-Addresses-for-the-Lab-Computers)
 
 ## How to Use GitHub (Students)
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
