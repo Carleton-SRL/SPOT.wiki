@@ -1,10 +1,10 @@
 Most of the IP addresses are well labelled in the image below, but for full clarity:
 
-`redpi`: The pi on the RED platform
+`redpi`: The pi on the RED platform (**obsolete**)
 
-`blackpi`: The pi on the BLACK platform
+`blackpi`: The pi on the BLACK platform (**obsolete**)
 
-`bluepi`: The pi on the BLUE platform
+`bluepi`: The pi on the BLUE platform (**obsolete**)
 
 `spot-black`: The new Xavier board for the BLACK platform
 
@@ -12,7 +12,7 @@ Most of the IP addresses are well labelled in the image below, but for full clar
 
 `spot-blue`: The new Xavier board for the BLUE platform
 
-`GS Pi (LAN)`: The ground station Pi platform 
+`GS Pi (LAN)`: The ground station Pi platform (**obsolete**)
 
 `impulse`: The PhaseSpace computer
 
