@@ -9,7 +9,10 @@ The SPOT software can be downloaded and used on any Window 10 machine running MA
 
 3. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/matlab-students/).
 4. Open MATLAB and navigate to the "Home" tab; once there, under the "Environment" sub-header, click on "Add-Ons".
-5. Once open, use the "Search for add-ons" function to locate and install the "Simulink Support Package for Raspberry Pi Hardware". After installation, it will ask if you want to setup the Raspberry Pi OS. Select the "Setup Later" option, as this is not required (unless one of the Raspberry Pi's has failed and has been replaced).
+5. Once open, use the "Search for add-ons" function to locate and install the "MATLAB Coder Support Package for NVIDIA Jetson and NVIDIA DRIVE Platforms". 
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b4e68dd3-0dff-48ac-bc92-a8f8c010840d)
+
 6. Once the add-on has been installed, the SPOT software must be setup:
 
 * In MATLAB, navigate to your personal branch of the SPOT repository.
