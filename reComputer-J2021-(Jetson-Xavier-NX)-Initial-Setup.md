@@ -19,7 +19,7 @@ In the lab we use the reComputer J2021, which is a Jetson Xavier NX-based develo
 * If using Ethernet, connect the Ethernet cable to the reComputer J2021.
 
 # Initial Boot
-* Turn on the reComputer J2021 by pressing the power button.
+* Once plugged in, the J2021 should boot up.
 * Follow the on-screen prompts to complete the initial setup, including selecting language, time zone, keyboard layout, and connecting to a Wi-Fi network if necessary.
 * If done correctly, you should see this screen:
 
