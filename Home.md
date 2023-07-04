@@ -39,7 +39,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
-* [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
+* [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
 
 ## Using the Software
@@ -56,7 +56,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
 
 ## Hardware Guides
-* [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
 * [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
@@ -96,6 +95,13 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
 * Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
 
+
+## How to Use GitHub (Collaborators)
+
+* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
+* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
+
 ## Software Archive:
 
 * [Click here to access all past versions of the SPOT software and any CAD files](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
@@ -104,10 +110,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 These Wiki entries are being kept for now, but contain information about hardware or software that is no longer being used.
 
+* [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
 * [Remote Access to Raspberry Pi 3](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
 
-## How to Use GitHub (Collaborators)
-* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
-* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
-* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
