@@ -40,7 +40,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
-* [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
 
 ## Using the Software
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
@@ -112,5 +111,6 @@ These Wiki entries are being kept for now, but contain information about hardwar
 
 * [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
 * [Remote Access to Raspberry Pi 3](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
+* [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
 
 
