@@ -54,7 +54,11 @@ Having selected the desired hardware, the user can then click on the `Open Initi
 
 In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected. Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app.
 
-Step #5 is to set the durations for the various experiment phases. By default, the phases are as follows:
+Step #5 is to set the durations for the various experiment phases. 
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/599ca90e-f5fd-476a-9e6f-c4391216ea54)
+
+By default, the phases are as follows:
 
 * Phase #0: This phase is used to wait for data from the ground truth system.
 * Phase #1: This short phase is used to turn on the flotation.
@@ -65,7 +69,11 @@ Step #5 is to set the durations for the various experiment phases. By default, t
 
 There is also a phase #6, but this phase is used to stop flotation and there is no duration associated. It simply runs from the end of phase #5 until the end of the experiment. In simulation, the diagram is stopped after phase #5.
 
-Finally, the users can tune the default control gains and thruster parameters in the `Step #6: Auxiliary Parameters` tab; the current gains are somewhat tuned for 100 Hz experiments, remember that if you change the sampling rate you MUST also update the derivative gains. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
+Finally, the users can tune the default control gains and thruster parameters in the `Step #6: Auxiliary Parameters` tab:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/8e02d2e5-2763-48d1-a544-6bf17ab8a44e)
+
+The current gains are somewhat tuned for 100 Hz experiments, remember that if you change the sampling rate you MUST also update the derivative gains. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
 
 ### Setup \& Run Simulations
 
