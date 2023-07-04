@@ -91,13 +91,19 @@ This data can now be quickly analyzed using using the Data Inspector.
 
 ### Data Inspector
 
-The `Data Inspector`
+The `Data Inspector` tab is intended to be used for quick data checking, and is (for now) not all that flexible. The inspector only accepted data stored in classes; loading data in other classes will not work. Here is the overview of the tab:
 
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/576fe90a-72c7-4246-b75d-49deb5eb068e)
 
+In this tab, you can load up to two files at the same time (usually one for simulation data and one for experimental data). More features may be added in the future. Once a data file has been loaded, the dropdown boxes for the x-axis and y-axis will be populated with the contents of the class. Usually the x-axis is time, but you can select whichever parameter you want:
 
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/e863ed47-c099-4f8d-87cd-6916e34e5044)
 
+You can also export the contents of the viewer to a vector graphic PDF; just enter a name for the file and then click on `Export to PDF`. The PDF is saved to your working directory.
 
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/544c57c3-68f2-41db-87e5-41c2d2a65840)
 
+## Next Step
 
 You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)! First, familiarize yourself with the [facility itself](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed), the [cleaning procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment), and any [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures). Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
 
