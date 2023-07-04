@@ -1,44 +1,103 @@
-Assuming you have successfully completed the [initial software setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup) on your Windows 10 PC, let's get set up to run a simulation. Simulations for SPOT are performed in MATLAB-Simulink, using [fixed step solver](https://www.mathworks.com/help/simulink/ug/fixed-step-solvers-in-simulink.html) (ODE4 to be precise). Note that simulations using [variable step solvers](https://www.mathworks.com/help/simulink/ug/compare-solvers.html) are currently not supported. 
+## Introduction
 
-To get started, open up an instance of MATLAB 2020a and navigate to the SPOT directory. It should look something like this:
+Assuming you have successfully completed the [initial software setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup) on your Windows 10 or 11 PC, let's get set up to run a simulation. Simulations for SPOT are performed in MATLAB-Simulink, using [fixed step solver](https://www.mathworks.com/help/simulink/ug/fixed-step-solvers-in-simulink.html) (`ODE4` by default to be precise). Note that simulations using [variable step solvers](https://www.mathworks.com/help/simulink/ug/compare-solvers.html) are **supported**; you can switch between solvers via the `GUI` or using the `Simulink Simulation Options`.
 
-![Current folder](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/CurrentFolder.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/8afa0035-0385-4fee-9d0b-29e42b46c344)
+
+## Getting Started
+
+To get started, open up an instance of MATLAB 2023a and navigate to your fork of the SPOT software. It should look something like this:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/c6f6a0cc-44af-46f0-9d8b-61f082990feb)
 
 To create a new project, run the [Setup_Experiment.m](https://github.com/Carleton-SRCL/SPOT/blob/main/Setup_Experiment.m) script. This will open a prompt in which you can enter the name of your project (**SPACES ARE NOT ALLOWED IN THE NAME**). For this case, we will call the project "GitHubDemonstration".
 
 ![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/NewProject.png)
 
-Once "OK" has been clicked, all necessary files are copied from \SPOT\Template_Files\\ and renamed according to the project name. Do NOT edit the Template_File or you will break the software for future users! While in your newly created project directory, open Run_Initializer.m. This script contains the basic variables you can manipulate for your simulation. Of course, feel free to add additional constants and variables when you create a complex simulation. For now, we will leave everything default. Run the script, and the SPOT GUI should open.
+Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is empty to start, and simply runs the main GUI. You can add any additional variables for your unique simulations in this script:
 
-![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/GUI.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/5c9ccace-6795-4357-8290-0fe4112dfeab)
 
-From the GUI, you can also manipulate some constants, such as the platform masses and inertias. Generally, these values should be left alone, unless significant weight changes have occurred. These values are pulled from the initializer script, so for permanent changes they must be changed in the script itself, not the GUI.
+Run the script, and the SPOT GUI should open.
 
-The next step is to select the "Active Platforms". As of writing this entry, the only platforms supported are RED and BLACK. A third platform, BLUE, is technically supported by the software but has not been constructed. Note that the ARM option is greyed out; the arm can still be used in any experiments, but simulations are not supported at this time. Also of note are the "Aux Parameters", which contain the time and sample rate for the simulation (and experiment!). The time is the sum of the sub-times as defined in lines 105-120 of the initializer:
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/67280665-d8e6-4186-bf11-d2ff9cd333dc)
 
-![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/SimTimes.png)
+## Graphical User Interface Details
 
-Do not edit the time in the GUI! The rate represents the rate at which the diagram will run, it is set to 20 Hz by default, but has been tested up to 1000 Hz. The maximum allowable rate is a function of the complexity of the simulation and experiment. Generally speaking, it is best practice to keep the rate as low as possible, as this will minimize the risk of data buffering.
+From the GUI, you can see and change ALL variables necessary for simulations and experiments. The GUI contains 5 tabs:
 
-A secondary rate parameter is present in the initializer script, under the variable name _serverRate_. This represents the rate at which data is pulled from the PhaseSpace system. For now, this rate must always be less then the base rate due to the UDP code provided by PhaseSpace not functioning properly. If the rate is set too high, data will buffer and the experiment will lag, causing the platforms to lose control.
+* `Initialize Parameters`: Contains all initializing parameters.
+* `Setup \& Run Simulations`: Contains any options needed for simulations.
+* `Setup \& Run Experiments`: Contains any options needed for experiments.
+* `Direct Hardware Controls`: Contains controls for the hardware, for use outside experiments (debugging, enabling flotation, etc...).
+* `Data Inspection`: Contains a tool that let's you import and plot data.
 
-Select RED and BLACK as the active platforms and click on the "Confirm Options" button. The two platforms should appear in the Simulation section of the GUI at their respective drop positions (as defined in the initializer). Normally, before running a simulation you would make changes to the simulation code so it runs whatever you want to simulate. 
+### Initialize Parameters
 
-This is done by navigating to the top level of the Simulink diagram and then entering the Phase #3: Experiment subsystem. From there, you can select either to Change RED Behavior or Change BLACK Behavior. Inside both of these you will find the "Sub-Phases" for the simulation/experiment. Generally speaking, sub-phases 1-3 are:
+The first tab contains various options that users need to set up for any simulations or experiments. User start by loading in the Simulink diagram that they want to run by selecting it from the dropdown menu:
 
-* Hold the platforms at their initial positions and then turn off the pucks.
-* Wait for a few seconds.
-* Turn on the pucks.
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2884059b-fc53-45ee-ab38-fd3d42a27622)
 
-Thus, when creating your own custom project it is best practice to do most of the major changes within the Sub-Phase #4 subsystem. Of course, advanced users can ignore this warning, as the template is only a guide. For this demonstration, we will not make any changes to the template code, so the RED platform should do a circular trajectory around BLACK as it tumbles at a fixed rate. 
+Just selecting the diagram will load it into memory and will open the diagram. Once the diagram has been selected and loaded, the next step is to confirm that the mass properties are correct. This can be done by clicking on the `Open Mass Properties App`. This will open the sub-app for setting up the mass properties:
 
-Going back to the GUI, click on the "Run Simulation" button. It may take some time for the diagram to compile, a small window should open up indicating that the simulation is running once the diagram has compiled.
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b129daf6-d9b7-4086-86a0-16d2aac4aad0)
 
-Once the simulation is complete, the "Play Animation" button will become available to the user. This allows you to play back the simulation you just ran at various speeds. The speed of the animation is controlled using the slider under "Animation Speed". The simulation data is stored in the _dataPacket_ variable in the workspace. To save the data using the GUI, click on the "Save Simulation" button. All data (simulated and experimental) is stored under the _Saved Data_ folder, with a time stamp indicating when the data was saved.
+From this sub-app, you can enter the information you collected when you measured the mass properties for the system. Normally, these options should not change unless you make changes to the hardware. If you want to simply override the calculations, you can check the `Override Properties` checkbox and then manually enter the desired masses and inertias.
 
-Congratulations! You have just completed your first simulation, and if you ran the animation you should have seen that RED successfully tracked a tumbling BLACK platform in a circular trajectory! Get used to that trajectory, you'll be seeing it a lot during your studies...
+Going back to the main application, the user must select what hardware is being used for the simulations and experiment by checking the boxes in the `Active Hardware` panel.
 
-A small note, at this time the "Create Video" option is not functional. Look forward to that in a future update!
+Having selected the desired hardware, the user can then click on the `Open Initial Conditions App` to modify the initial conditions of the simulation and experiment:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/e67f4784-14f5-4112-ab52-ccf4637d8d99)
+
+In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected. Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app.
+
+Step #5 is to set the durations for the various experiment phases. By default, the phases are as follows:
+
+* Phase #0: This phase is used to wait for data from the ground truth system.
+* Phase #1: This short phase is used to turn on the flotation.
+* Phase #2: During this phase, the platforms will all move to their `initial` locations using PD controllers.
+* Phase #3: This is the main experiment phases. User cannot directly edit the duration of this phase, and are instead required to edit the 4 sub-phases. Users can add sub-phases if desired, but will have to circumvent the use of the GUI to do so - this is generally reserved for more advanced users.
+* Phase #4: During this phase, the platforms will all move to their `home` locations using PD controllers.
+* Phase #5: During this phase, the platforms will hold their `home` positions.
+
+There is also a phase #6, but this phase is used to stop flotation and there is no duration associated. It simply runs from the end of phase #5 until the end of the experiment. In simulation, the diagram is stopped after phase #5.
+
+Finally, the users can tune the default control gains and thruster parameters in the `Step #6: Auxiliary Parameters` tab; the current gains are somewhat tuned for 100 Hz experiments, remember that if you change the sampling rate you MUST also update the derivative gains. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
+
+### Setup \& Run Simulations
+
+Moving on to the `Setup \& Run Simulations` tab, users can now run a simulation before they conduct any experiments. Here is an overview of the tab options:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/179b5e27-abbe-4b10-9eb3-28772a12cafe)
+
+There are two panels in this tab: Simulation Settings and Run Simulation. In the Simulation settings panel, users can change the solver type and the solver name. Fixed-step and variable-step are both supported - however, when running an experiment the solver type is automatically forced to fixed-step and the solver name is forced to be ode4. If you are running a variable-step simulation, you can change the basic performance settings in this tab. Lastly you can also add noise to the position states of the platforms. The last option is the ability to generate an animation of your simulation. Just check this box before starting a simulation to save a video of your simulation.
+
+Once you are happy with your settings, simply click `Start Simulation` to run your Simulink diagram. Please be aware that sometimes simulations can take longer then expected due to the logic being used in the diagram. This is especially true if you are running simulations with the arm involved - if your arm controller is not robust enough, the simulation will have a tendency to "explode". 
+
+Once the simulation is complete, you'll have new options available to you. You can set the animation speed (which is a continuous slider from "fast" to "slow"), you can hit `Play Animation` to see the result of the simulation, you can `Save Simulation Data` to save your simulation data to the Saved Data directory, you can use the Animation Scrubber to scrub through the simulation to a specific point in time, and lastly you can use the Skip To feature to jump directly to a precise time.
+
+When playing an animation, you will also see two additional options become available:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/1aff1afe-7a72-454f-9396-3e69b20be56d)
+
+While playing an animation you can hit `Pause Animation` to stop the animation, and then `Resume Animation` to resume from the pause point. While the animation is running, you can also hit `Stop Animation` at any time to stop the animation. Doing so means the animation will start from the beginning if you click on `Play Animation` again.
+
+When you select the `Save Simulation Data` button, the data will be saved to a class variable, and a dialog box will indicate where the data was saved to:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/cb29cf8d-e7e2-4cc2-b035-c33418e01fe8)
+
+This data can now be quickly analyzed using using the Data Inspector.
+
+### Data Inspector
+
+The `Data Inspector`
+
+
+
+
+
+
 
 You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)! First, familiarize yourself with the [facility itself](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed), the [cleaning procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment), and any [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures). Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
 
