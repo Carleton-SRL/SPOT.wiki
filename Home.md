@@ -40,8 +40,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
-
-## Using the Software
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
