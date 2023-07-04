@@ -27,8 +27,8 @@ Run the script, and the SPOT GUI should open.
 From the GUI, you can see and change ALL variables necessary for simulations and experiments. The GUI contains 5 tabs:
 
 * `Initialize Parameters`: Contains all initializing parameters.
-* `Setup \& Run Simulations`: Contains any options needed for simulations.
-* `Setup \& Run Experiments`: Contains any options needed for experiments.
+* `Setup & Run Simulations`: Contains any options needed for simulations.
+* `Setup & Run Experiments`: Contains any options needed for experiments.
 * `Direct Hardware Controls`: Contains controls for the hardware, for use outside experiments (debugging, enabling flotation, etc...).
 * `Data Inspection`: Contains a tool that let's you import and plot data.
 
@@ -67,7 +67,7 @@ Finally, the users can tune the default control gains and thruster parameters in
 
 ### Setup \& Run Simulations
 
-Moving on to the `Setup \& Run Simulations` tab, users can now run a simulation before they conduct any experiments. Here is an overview of the tab options:
+Moving on to the `Setup & Run Simulations` tab, users can now run a simulation before they conduct any experiments. Here is an overview of the tab options:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/179b5e27-abbe-4b10-9eb3-28772a12cafe)
 
