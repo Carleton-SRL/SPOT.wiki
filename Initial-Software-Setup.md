@@ -31,4 +31,4 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 ![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/assets/68435427/75b45db1-36cb-4456-9434-a281388d133a)
 
-Congratulations! You've set up the SPOT software on your own PC. If you are settings up a platform computer (NVIDIA Jetson), move on to [setting up Raspberry Pi hardware](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
+Congratulations! You've set up the SPOT software on your own PC. If you are settings up a platform computer (NVIDIA Jetson), move on to [setting up an NVIDIA Jetson](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
