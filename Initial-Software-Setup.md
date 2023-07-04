@@ -1,4 +1,4 @@
-The SPOT software can be downloaded and used on any Window 10 machine running MATLAB 2020a. Setup is straightforward:
+The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward:
 
 1. Read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o):
 
@@ -18,17 +18,17 @@ The SPOT software can be downloaded and used on any Window 10 machine running MA
 * In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
 
-![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/AddToPath.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/298ccba0-4b4a-4ca6-8603-3238ebcae75d)
 
 * Under the MATLAB "Home" tab, in "Environment", select "Set Path". You should see that several folders and subfolders are now on the MATLAB search path. Ensure that you click "Save", and then "Close".
 
 7. At this point you should have successfully added the SPOT custom Simulink blocks to your library! To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window.
 8. For testing, you can open a blank model. Under the "Simulation" tab, select "Library Browser". 
 
-![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/LibBrowser.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a6f2a33a-f38a-41d3-a214-731fa97c8e68)
 
 9. Once the browser is open, press F5 to refresh the library. If you scroll down, you should find the "SPOT Custom Library":
 
-![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/SpotCustomLib.png)
+![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/assets/68435427/75b45db1-36cb-4456-9434-a281388d133a)
 
-Congratulations! You've set up the SPOT software on your own PC. If you are settings up a new Raspberry Pi, move on to [setting up Raspberry Pi hardware](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
+Congratulations! You've set up the SPOT software on your own PC. If you are settings up a platform computer (NVIDIA Jetson), move on to [setting up Raspberry Pi hardware](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
