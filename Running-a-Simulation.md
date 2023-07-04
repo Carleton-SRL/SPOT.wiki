@@ -44,7 +44,9 @@ Just selecting the diagram will load it into memory and will open the diagram. O
 
 From this sub-app, you can enter the information you collected when you measured the mass properties for the system. Normally, these options should not change unless you make changes to the hardware. If you want to simply override the calculations, you can check the `Override Properties` checkbox and then manually enter the desired masses and inertias.
 
-Going back to the main application, the user must select what hardware is being used for the simulations and experiment by checking the boxes in the `Active Hardware` panel.
+Going back to the main application, the user must select what hardware is being used for the simulations and experiment by checking the boxes in the `Active Hardware` panel:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/cc6a7499-e460-4ce5-9e15-d956600a5252)
 
 Having selected the desired hardware, the user can then click on the `Open Initial Conditions App` to modify the initial conditions of the simulation and experiment:
 
