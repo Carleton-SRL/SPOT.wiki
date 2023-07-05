@@ -1,18 +1,12 @@
 Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the root for all other pages on the wiki. If you are a student of the lab, please feel free to update the wiki if you find anything out of date.
 
-## Frequently Asked Questions
-* [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
-* [Simulation Error - "No Saved deviceAddress Value"](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---%22No-Saved-deviceAddress-Value%22)
-* [Simulation Issue - Large Error between Simulation and Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Issue---Large-Error-between-Simulation-and-Experiment)
-* [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
-* [Experiment Issue - No Saved Data](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-No-Saved-Data)
-* [Experiment Issue - Code Changes are not Reflected in Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Code-Changes-Aren't-Being-Reflected-in-Experiment)
-* [Experiment Issue - Could Not Bind Name to Socket](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Error---Could-Not-Bind-Name-to-Socket)
-* [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
-* [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
-* [ Experiment Issue - GPIO Stuck ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---GPIO-Pins-Stuck-HIGH)
-* [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
-* [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
+## Getting Started
+* [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
+* [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
+* [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
+* [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
+* [High Level Robotic Manipulator Control](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control)
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
@@ -37,14 +31,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 * [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Fork))
 
-## Getting Started
-* [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
-* [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
-* [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
-* [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
-* [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
-* [High Level Robotic Manipulator Control](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control)
-
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
@@ -63,6 +49,20 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
 * [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
+
+## Frequently Asked Questions
+* [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
+* [Simulation Error - "No Saved deviceAddress Value"](https://github.com/Carleton-SRCL/SPOT/wiki/Simulation-Error---%22No-Saved-deviceAddress-Value%22)
+* [Simulation Issue - Large Error between Simulation and Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Issue---Large-Error-between-Simulation-and-Experiment)
+* [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
+* [Experiment Issue - No Saved Data](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-No-Saved-Data)
+* [Experiment Issue - Code Changes are not Reflected in Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Code-Changes-Aren't-Being-Reflected-in-Experiment)
+* [Experiment Issue - Could Not Bind Name to Socket](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Error---Could-Not-Bind-Name-to-Socket)
+* [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
+* [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
+* [ Experiment Issue - GPIO Stuck ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---GPIO-Pins-Stuck-HIGH)
+* [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
+* [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## SRCL Shared Photos + YouTube Channel
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
