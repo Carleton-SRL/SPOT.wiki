@@ -25,7 +25,11 @@ The first section from the device driver to understand is the properties section
 This section lists the properties of the Simulink block that you will be bale to edit, as well as their default values. The definitions for the properties are as follows:
 
 `POSITION_P_GAIN`: This sets the proportional gain for the POSITION CONTROLLER.
+
 `POSITION_I_GAIN`: This sets the integral gain for the POSITION CONTROLLER.
+
 `POSITION_D_GAIN`: This sets the derivative gain for the POSITION CONTROLLER.
+
 `MAX_POSITION`: This sets the maximum allowable position for the actuators. The range is 0 to 4096; this corresponds to -PI to PI. So the default limit is -PI/2 to PI/2, which is the hardware limit for the manipulator joints.
+
 `MIN_POSITION`: This sets the minimum allowable position for the actuators. 
