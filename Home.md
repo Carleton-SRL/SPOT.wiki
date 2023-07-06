@@ -33,7 +33,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
-* [Phasespace Tracking Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Phasespace-Tracking-Code-Overview)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
 
@@ -110,5 +109,6 @@ These Wiki entries are being kept for now, but contain information about hardwar
 * [Raspberry Pi Hardware Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup)
 * [Remote Access to Raspberry Pi 3](https://github.com/Carleton-SRCL/SPOT/wiki/Connecting-to-a-Raspberry-Pi-Remotely)
 * [Deploying Basic SPOT Functions](https://github.com/Carleton-SRCL/SPOT/wiki/Deploying-Basic-SPOT-Functions)
+* [Phasespace Tracking Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Phasespace-Tracking-Code-Overview)
 
 
