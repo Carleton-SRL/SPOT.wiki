@@ -24,12 +24,28 @@ The first section from the device driver to understand is the properties section
 
 This section lists the properties of the Simulink block that you will be bale to edit, as well as their default values. The definitions for the properties are as follows:
 
-`POSITION_P_GAIN`: This sets the proportional gain for the POSITION CONTROLLER.
+`POSITION_P_GAIN`: This sets the proportional gain for the POSITION CONTROL MODE.
 
-`POSITION_I_GAIN`: This sets the integral gain for the POSITION CONTROLLER.
+`POSITION_I_GAIN`: This sets the integral gain for the POSITION CONTROL MODE.
 
-`POSITION_D_GAIN`: This sets the derivative gain for the POSITION CONTROLLER.
+`POSITION_D_GAIN`: This sets the derivative gain for the POSITION CONTROL MODE.
 
 `MAX_POSITION`: This sets the maximum allowable position for the actuators. The range is 0 to 4096; this corresponds to -PI to PI. So the default limit is -PI/2 to PI/2, which is the hardware limit for the manipulator joints.
 
 `MIN_POSITION`: This sets the minimum allowable position for the actuators. 
+
+`MOVE_TIME`: This controls the period of time over which the joints will move to their commanded positions.
+
+`CURRENT_LIMIT`: This defines the maximum current (and therefore the maximum torque) of the actuators when in TORQUE CONTROL MODE. The range is 0 to 1023, where at 1023 the actuators will use 100% of their maximum torque. At 512, they will use 50% of their maximum torque. The stall torque for these actuators is 6 Nm.
+
+`SPEED_P_GAIN`: This defines the proportional gain for the SPEED CONTROL MODE.
+
+`SPEED_I_GAIN`: This defines the integral gain for the SPEED CONTROL MODE.
+
+`VELOCITY LIMIT`: This sets the maximum angular velocity of the joints when in SPEED CONTROL MODE. The range is 0 to 1023 and the units for each increment are 0.229 RPM (so the maximum speed setting is 234 RPM). By default, we leave this essentially unlimited (1023).
+
+`ACCELERATION_TIME`: This parameter defines the time to achieve the desired velocity in SPEED CONTROL MODE.
+
+
+
+
