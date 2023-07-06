@@ -47,7 +47,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
 * [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
-* [Computer Subsystem[(https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
+* [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 
 ## Frequently Asked Questions
