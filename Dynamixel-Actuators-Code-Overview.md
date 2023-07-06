@@ -99,6 +99,10 @@ This function is run every time step during the execution of the Simulink diagra
 
 This function is run only once at the END of the experiment, after `Stop Experiment` has been pressed. More specifically, it is executed when the command `kill -15 <PID>` is sent in Linux - this corresponds to the `TERMINATE` command in Linux.
 
+## Dynamixel Functions (C++)
+
+Having covered the main contents of the device driver for the Dynamixel actuators, we can now dig into the C++ functions which are called in the device driver. The C++ functions are contained within the `src` directory, in the `dynamixel_functions.cpp` file.
+
 
 
 
