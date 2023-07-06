@@ -1,4 +1,4 @@
-Sometimes, it can be convenient to circumvent the GUI and directly control the GPIO pins on the platforms. This can be done using the following commands while being remotely connected to the platforms. In the following sample code, `428` corresponds to the GPIO pin; changing this number will change with pin you are controlling.
+Sometimes, it can be convenient to circumvent the GUI and directly control the GPIO pins on the platforms. This can be done using the following commands while being [remotely connected to the platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer). In the following sample code, `428` corresponds to the GPIO pin; changing this number will change with pin you are controlling.
 
 ## Enabling Pins
 
