@@ -54,7 +54,7 @@ Ensure their air bearings have been cleaned (as shown in this video demonstratio
 4. Ensure the platform is on it's stand such that the air bearings are accessible.
 5. Install an air tank on the desired platform.
 6. Power on the platform.
-7. Open the software and run the GUI. Click on the button to float the desired platform. There should be an audible click and a change in pressure on the gauges.
+7. Open the software and run the GUI. Select the platforms you are using in the `Initialize Parameters tab. Click on the `Establish Connection...` button to establish communication with the platforms. Click on the `Pucks On` button to float the desired platform. There should be an audible click and a change in pressure on the gauges.
 8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol dissolves the platform panels.
 9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for roughly 5 seconds. Wipe the edge of the bearing once as well. Repeat for each bearing, using a different portion of the Kimwipe for each bearing.
 10. Stop the execution of the float program.
