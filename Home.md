@@ -2,7 +2,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Getting Started
 * [Initial Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
-* [NVIDIA Jetson Xavier NX Initial Setup](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
@@ -48,6 +47,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
 * [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
+* [Computer Subsystem[(https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 
 ## Frequently Asked Questions
