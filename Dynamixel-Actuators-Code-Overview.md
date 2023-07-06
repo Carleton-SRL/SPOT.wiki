@@ -46,6 +46,61 @@ This section lists the properties of the Simulink block that you will be bale to
 
 `ACCELERATION_TIME`: This parameter defines the time to achieve the desired velocity in SPEED CONTROL MODE.
 
+The next section of import is the `setupImpl` method, defined as:
+
+    function setupImpl(obj) 
+        if isempty(coder.target)
+            % Place simulation setup code here
+        else
+             coder.cinclude('dynamixel_sdk.h');
+             coder.cinclude('dynamixel_functions.h');
+             coder.ceval('initialize_dynamixel');
+        end
+    end
+
+This function is executed ONCE on startup and simply initializes the actuators. It does this by running the `initialize_dynamixel` C++ function, which will be covered later in this Wiki entry. This function is then followed by the `stepImpl` method:
+
+    function stepImpl(obj,Control_Mode, Joint1_Command, Joint2_Command, Joint3_Command)  
+        if isempty(coder.target)
+            % Place simulation output code here 
+        else
+            % Call C-function implementing device output
+
+            % include the dynamicel functions
+            coder.cinclude('dynamixel_sdk.h');
+            coder.cinclude('dynamixel_functions.h');
+
+            % Run the main controller code. If the switch state is
+            % true then this code will initialize the parameters and
+            % then start the actuator, and THEN run the command. If the
+            % switch state is false, it will not reinitialize the
+            % motor
+            coder.ceval('dynamixel_controller',Control_Mode, obj.POSITION_P_GAIN, obj.POSITION_I_GAIN, obj.POSITION_D_GAIN, obj.MAX_POSITION,...
+                               obj.MIN_POSITION, obj.MOVE_TIME, Joint1_Command, ...
+                               Joint2_Command, Joint3_Command, obj.CURRENT_LIMIT, Joint1_Command, Joint2_Command, Joint3_Command, obj.SPEED_P_GAIN,...
+                               obj.SPEED_I_GAIN, obj.VELOCITY_LIMIT, Joint1_Command, Joint2_Command, Joint3_Command, ...
+                               obj.ACCELERATION_TIME);
+                   
+                           
+        end
+    end
+
+This function is run every time step during the execution of the Simulink diagram. It calls the C++ function `dynamixel_controller` - covered later - which sets the parameters and send the commands to the actuators. The last function to look at is the `releaseImpl` function:
+
+    function releaseImpl(obj) %#ok<MANU>
+        if isempty(coder.target)
+            % Place simulation termination code here
+        else
+             coder.cinclude('dynamixel_sdk.h');
+             coder.cinclude('dynamixel_functions.h');
+             coder.ceval('terminate_dynamixel');
+        end
+    end
+
+This function is run only once at the END of the experiment, after `Stop Experiment` has been pressed. More specifically, it is executed when the command `kill -15 <PID>` is sent in Linux - this corresponds to the `TERMINATE` command in Linux.
+
+
+
 
 
 
