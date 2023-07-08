@@ -189,11 +189,11 @@ This function opens a COM port based on the device name, and then sets the baud 
 
 The main controller is defined in the `dynamixel_controller()` function. This is a large function so we will break it down into smaller chunks. First, let's take a look at the inputs for the function:
 
-    void dynamixel_controller(int CONTROL_MODE, double POSITION_P_GAIN, double POSITION_I_GAIN, double POSITION_D_GAIN, double MAX_POSITION,
-                                       double MIN_POSITION, double MOVE_TIME, double JOINT1_POS_RAD, 
-                                       double JOINT2_POS_RAD, double JOINT3_POS_RAD, double CURRENT_LIMIT, int JOINT1_BITS, int JOINT2_BITS, int JOINT3_BITS, double SPEED_P_GAIN,
-                                       double SPEED_I_GAIN, double VELOCITY_LIMIT, double JOINT1_SPD_RAD, double JOINT2_SPD_RAD, double JOINT3_SPD_RAD, 
-                                       double ACCELERATION_TIME)
+        void dynamixel_controller(int CONTROL_MODE, double POSITION_P_GAIN, double POSITION_I_GAIN, double POSITION_D_GAIN, double MAX_POSITION,
+                                           double MIN_POSITION, double MOVE_TIME, double JOINT1_POS_RAD, 
+                                           double JOINT2_POS_RAD, double JOINT3_POS_RAD, double CURRENT_LIMIT, int JOINT1_BITS, int JOINT2_BITS, int JOINT3_BITS, double SPEED_P_GAIN,
+                                           double SPEED_I_GAIN, double VELOCITY_LIMIT, double JOINT1_SPD_RAD, double JOINT2_SPD_RAD, double JOINT3_SPD_RAD, 
+                                           double ACCELERATION_TIME)
 
 These inputs are the same as the ones described earlier in this wiki entry, under the properties section. Inside the function, the first chunk of code is as follows:
 
