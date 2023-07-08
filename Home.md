@@ -28,7 +28,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
-* [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
