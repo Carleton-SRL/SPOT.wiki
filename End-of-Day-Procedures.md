@@ -38,22 +38,6 @@ If the charging brick LED turns red, then the platform is charging:
 
 Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day, so there is little risk of causing damage by leaving the platform connected overnight.
 
-## Charging the LED Batteries
-
-Demonstration video available here: https://youtu.be/_GZzT4T4Xq8
-
-Similar to the platforms, it is courteous to also ensure that the LED battery packs are charged for the next student. The charging dock can handle multiple packs at once, and it located next to the lab computer. 
-
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_led_1.png)
-
-Simply insert the pack into one of the slots in the dock, ensuring that the correct pins line up. Note that it might be a tight fit. Also note that one of the battery packs is currently (as of writing this) too big for the dock. 
-
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_led_2.png)
-
-Once the pack is plugged in, check the LED on the pack to confirm it is charging:
-
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_led_3.png)
-
 ## Packing up Cleaning Supplies
 
 It is **imperative** that the isopropyl alcohol be stored in the yellow "hazard" box that it was removed from during set up. If the laboratory is caught with chemicals outside of safe storage unattended, a significant fine can occur. 
