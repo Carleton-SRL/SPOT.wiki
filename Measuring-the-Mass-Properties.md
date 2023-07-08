@@ -42,7 +42,7 @@ Another way of measuring the inertia is the bifilar pendulum (BP) technique. Thi
 
 A video demonstration of the technique is also available [here](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ/photo/AF1QipNuVf5q6gG1Ae69QvhOEZ26Zs-wHxugczR7xO8H?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3). Once the frequency of the oscillations has been measured, the mass moment of inertia can be approximated as:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/c619a302-b65e-434d-aaf2-dac3747db2bc)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/abbe8a0c-2eb2-4be9-9c11-8eacf00831fa)
 
 This can all be done automatically in the Mass Properties application. Simply enter the measurements you took for the D, L, and the frequency of oscillation and then click on the "Calculate Inertia using Bifilar Pendulum Technique" to update the parameters. 
 
