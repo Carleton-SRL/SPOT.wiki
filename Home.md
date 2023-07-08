@@ -3,15 +3,16 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Setting up the Laboratory for an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
+* [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
+* [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
-* [Setting up the Laboratory for an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
-* [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
 * [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
