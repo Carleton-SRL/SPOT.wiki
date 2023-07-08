@@ -24,7 +24,7 @@ Each of the platforms has the same controls:
 
 `Fire Thrusters in Sequence`: This button fires the 8 thrusters on the platform in order (1,2,3...).
 
-`Cyle GPIOs ON/OFF`: This button cycles the enable state for all of the GPIO pins. This is good for debugging.
+`Cycle GPIOs ON/OFF`: This button cycles the enable state for all of the GPIO pins. This is good for debugging.
 
 `Open Remote SSH Command Shell`: This button establishes a remote connection via SSH to the target platform. From this terminal, you can send any Linux commands you normally would if you were directly controlling the Jetsons.
 
