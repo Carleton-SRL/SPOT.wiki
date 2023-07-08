@@ -4,9 +4,9 @@ In a perfect world, the graphical user interface for SPOT would never fail, and 
 
 # How to Debug
 
-If you need to debug the GUI, it is exactly like any other script. Simply double click on _GUI_v3_0X.mlapp_ and it will open the App Designer:
+If you need to debug the GUI, it is exactly like any other script. Simply double click on _GUI_v4_0_X_Main.mlapp_ (or any of the other sub-applications) and it will open the App Designer:
 
-![App Designer](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/app_designer.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b6803e1c-2633-42da-88a6-a6f1548070ac)
 
 By default, the designer will open on the "Design View", to see the actual code navigate to the "Code View". You can then scroll throughout to find the desired function. Note, that you can also navigate to a function directly in the "Design View" by right clicking on a button, clicking on "Callbacks", and then "Go to ___ callback". This will bring you directly to the code that is executed when that GUI function (button, menu option, etc.) is clicked:
 
