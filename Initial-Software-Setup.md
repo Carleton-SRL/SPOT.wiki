@@ -5,22 +5,25 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 
-3. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/matlab-students/).
-4. Open MATLAB and navigate to the "Home" tab; once there, under the "Environment" sub-header, click on "Add-Ons".
-5. Once open, use the "Search for add-ons" function to locate and install the "MATLAB Coder Support Package for NVIDIA Jetson and NVIDIA DRIVE Platforms". 
+2. If you are going through a first time setup on your own personal computer, please follow the steps below. If you are using the lab computer, then MATLAB should already be installed with the right software and you can skip to step 3.
+
+2a. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/matlab-students/).
+
+2b. Open MATLAB and navigate to the "Home" tab; once there, under the "Environment" sub-header, click on "Add-Ons".
+
+2c. Once open, use the "Search for add-ons" function to locate and install the "MATLAB Coder Support Package for NVIDIA Jetson and NVIDIA DRIVE Platforms". 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b4e68dd3-0dff-48ac-bc92-a8f8c010840d)
 
-6. Once the add-on has been installed, the SPOT software must be setup:
+3.If MATLAB and the required add-on have been installed, you can setup the custom Simulink library.
 
 * In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/298ccba0-4b4a-4ca6-8603-3238ebcae75d)
 
-* Under the MATLAB "Home" tab, in "Environment", select "Set Path". You should see that several folders and subfolders are now on the MATLAB search path. Ensure that you click "Save", and then "Close".
+7. At this point you have successfully added the SPOT custom Simulink blocks to your library. To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window or by using the Simulink button in the "Home" tab.
 
-7. At this point you should have successfully added the SPOT custom Simulink blocks to your library! To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window.
 8. For testing, you can open a blank model. Under the "Simulation" tab, select "Library Browser". 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a6f2a33a-f38a-41d3-a214-731fa97c8e68)
@@ -29,4 +32,4 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 ![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/assets/68435427/75b45db1-36cb-4456-9434-a281388d133a)
 
-Congratulations! You've set up the SPOT software on your own PC. If you are settings up a platform computer (NVIDIA Jetson), move on to [setting up an NVIDIA Jetson](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
+If you are settings up a fresh platform computer (NVIDIA Jetson), move on to [setting up an NVIDIA Jetson](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup). Otherwise, it's time to run your [first simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation).
