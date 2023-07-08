@@ -6,11 +6,11 @@ Assuming you have successfully completed the [initial software setup](https://gi
 
 To get started, open up an instance of MATLAB 2023a and navigate to your fork of the SPOT software. It should look something like this:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/c6f6a0cc-44af-46f0-9d8b-61f082990feb)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/37714896-9053-4b44-b263-6d95840d911c)
 
 To create a new project, run the [Setup_Experiment.m](https://github.com/Carleton-SRCL/SPOT/blob/main/Setup_Experiment.m) script. This will open a prompt in which you can enter the name of your project (**SPACES ARE NOT ALLOWED IN THE NAME**). For this case, we will call the project "GitHubDemonstration".
 
-![New project](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/NewProject.png)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/3338fc45-8023-4ab8-b947-208edf4014c3)
 
 Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is empty to start, and simply runs the main GUI. You can add any additional variables for your unique simulations in this script:
 
@@ -32,7 +32,7 @@ From the GUI, you can see and change ALL variables necessary for simulations and
 
 ### Initialize Parameters
 
-The first tab contains various options that users need to set up for any simulations or experiments. User start by loading in the Simulink diagram that they want to run by selecting it from the dropdown menu:
+The first tab contains various options that users need to set up for any simulations or experiments. Users start by loading in the Simulink diagram that they want to run by selecting it from the dropdown menu:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2884059b-fc53-45ee-ab38-fd3d42a27622)
 
