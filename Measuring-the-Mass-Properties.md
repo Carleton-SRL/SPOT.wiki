@@ -34,7 +34,7 @@ This will open the Mass Properties Application. In this application, you simply 
 
 Measurement of the moment of inertia can be performed using a few different techniques. One simple method is to use the reaction wheel, with known inertia, torque, and RPM, to apply a torque to the spacecraft. The angular acceleration of the spacecraft and the known applied torque can then be used to calculate the inertia via the simple equation:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/ded15b2b-feaf-4d06-8efb-8edfa75afd3a)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/dade89fb-af46-473e-81ea-6483c5f4934c)
 
 Another way of measuring the inertia is the bifilar pendulum (BP) technique. This method involves suspending the rigid body at two points approximately equidistant from the center of mass, applying a torque to induce oscillations, and then measuring the frequency of said oscillations:
 
