@@ -5,7 +5,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
-* [High Level Robotic Manipulator Control](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control)
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
