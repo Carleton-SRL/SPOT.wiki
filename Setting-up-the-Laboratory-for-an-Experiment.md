@@ -24,9 +24,9 @@ If extra cleaning is required, spray isopropyl alcohol (location described here:
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled, have their batteries charged (both the LED and platform batteries). They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://youtu.be/4xL3vRoF7FE
+To prepare the platforms for experiments, they must be fully assembled and have their batteries charged. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://youtu.be/4xL3vRoF7FE
 
-1. Simply unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
+1. Unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_1.png)
 
@@ -46,26 +46,21 @@ To prepare the platforms for experiments, they must be fully assembled, have the
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
 
-Ensure their air bearings have been cleaned (as shown in this video demonstration - https://youtu.be/eQQ0q6dXufQ):
+The next step is to ensure their air bearings have been cleaned (as shown in this video demonstration - https://youtu.be/eQQ0q6dXufQ):
 
-1. Wear the required PPE.
-2. Retrieve the isopropyl alcohol from the safety cabinet.
+1. Wear the required PPE (gloves).
+2. Retrieve the isopropyl alcohol (the same used to clean the table).
 3. Get Kimwipes from the cleaning supplies drawer in the lab.
-4. Ensure the platform is on it's stand such that the air bearings are accessible.
-5. Install an air tank on the desired platform.
-6. Power on the platform.
-7. Open the software and run the GUI. Select the platforms you are using in the `Initialize Parameters` tab. Click on the `Establish Connection` button to establish communication with the platforms. Click on the `Pucks On` button to float the desired platform. There should be an audible click and a change in pressure on the gauges.
+4. Ensure the platform is on it's stand such that the air bearings are accessible but are not touching the table.
+6. Power on the platform using the power panel. A blue light should illuminate.
+7. Open MATLAB and run the GUI if you have not done so already. If required, select the platforms you are using in the `Initialize Parameters` tab. Click on the `Establish Connection with Selected Platforms` button located on the `Direct Hardware Control` tab to establish communication with the platforms. Click on the `Pucks On` button to turn on the air flow to the air bearings for the desired platform. There should be an audible click and a change in pressure on the gauges.
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/32bf33a6-db12-4c43-be77-6f8d4f149dc9)
 
-8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol dissolves the platform panels.
-9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for roughly 5 seconds. Wipe the edge of the bearing once as well. Repeat for each bearing, using a different portion of the Kimwipe for each bearing.
-10. Stop the execution of the float program.
-11. Return the alcohol to the cabinet.
+8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol can damage the platform panels, so be careful.
+9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for a few seconds (2 should suffice). 
 
-And have attached the ground truth system LED battery packs:
+You must also confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One is connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. Once plugged in, you may need to:
 
-1. Locate battery pack for the desired platform. It should either be on the top level of the platform (remove the top panel to access it), in the charging dock, or in the "GPS & Ground Truth" drawer in the lab.
-2. Plug the Microdriver into the loose cable on the top deck of the platform.
-3. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates.
-4. The ground truth equipment on the platform is now ready to be used. Note, sometimes the Microdriver will go to sleep. When this happens, press the white button briefly until the yellow LED illuminates.
+1. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates.
+2. If the Microdriver will go to sleep. When this happens, press the white button briefly until the yellow LED illuminates.
