@@ -13,7 +13,7 @@ If you prefer to create a fork and work from GitHub (which can make version cont
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 
-2. If you are going through a first time setup on your own personal computer, please follow the steps below. If you are using the lab computer, then MATLAB should already be installed with the right software and you can skip to step 3.
+If you are going through a first time setup on your own personal computer, please follow the steps below. If you are using the lab computer, then MATLAB should already be installed with the right software and you can skip to step 3.
 
 2a. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/).
 
