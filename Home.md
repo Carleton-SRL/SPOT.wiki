@@ -25,11 +25,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Manually Controlling GPIO Pins](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 
-## How to Use GitHub (Students)
-* [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
-* [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
-* [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Fork))
-
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
@@ -48,6 +43,14 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
+
+## How to Use GitHub
+* [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
+* [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
+* [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Fork))
+* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
+* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
+* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
 ## Frequently Asked Questions
 * [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
@@ -71,32 +74,21 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 * Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 * Forking the SPOT Repository: https://youtu.be/Vu77edOiv6o
-
 * Charging a Platform: https://youtu.be/wDpUcpgEBgA
 * Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
 * Filling an Air Tank: https://youtu.be/2G6YD_iBmaA
 * Installing an Air Tank: https://youtu.be/4xL3vRoF7FE
-
 * Removing the Table Cover: https://youtu.be/SlMJ5HH1QAo
 * Retrieving the Isopropanol: https://youtu.be/FV0SlslyTb4
 * Table Cleaning Procedures: https://youtu.be/vPrkG5OoGf
 * Cleaning the Pucks and Moving a Platform: https://youtu.be/eQQ0q6dXufQ
 * Placing the Table Cover: https://youtu.be/UVv9MAwmUHA
-
 * Installing the Robotic Arm: https://youtu.be/ZjW5lB-b85M
 * Removing the Robotic Arm: https://youtu.be/DBf80lnoqBc
 * Cautious when Using the Robotic Arm: https://youtu.be/HPy-Iqhq7rs
-
 * Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
 * Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
 * Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
-
-
-## How to Use GitHub (Collaborators)
-
-* [Creating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Branch)
-* [Updating a Branch](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Branch)
-* [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
 ## Software Archive:
 
