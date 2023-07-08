@@ -117,6 +117,6 @@ You can also export the contents of the viewer to a vector graphic PDF; just ent
 
 ## Next Step
 
-You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)! First, familiarize yourself with the [facility itself](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed), the [cleaning procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment), and any [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures). Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
+You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
 
 
