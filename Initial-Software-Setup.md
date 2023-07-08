@@ -28,7 +28,7 @@ If you are going through a first time setup on your own personal computer, pleas
 * In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/23e294de-eb44-4703-af6c-02e6e50b5e31)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/7e35d085-4ee9-44f0-a40a-5b2ebc871d5d)
 
 7. At this point you have successfully added the SPOT custom Simulink blocks to your library. To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window or by using the Simulink button in the "Home" tab.
 
