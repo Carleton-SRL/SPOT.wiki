@@ -72,7 +72,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Wiki Video Links
 
-* Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
+* (Obsolete) Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 * Forking the SPOT Repository: https://youtu.be/Vu77edOiv6o
 * Charging a Platform: https://youtu.be/wDpUcpgEBgA
 * Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
@@ -85,10 +85,10 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * Placing the Table Cover: https://youtu.be/UVv9MAwmUHA
 * Installing the Robotic Arm: https://youtu.be/ZjW5lB-b85M
 * Removing the Robotic Arm: https://youtu.be/DBf80lnoqBc
-* Cautious when Using the Robotic Arm: https://youtu.be/HPy-Iqhq7rs
-* Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
+* Caution when Using the Robotic Arm: https://youtu.be/HPy-Iqhq7rs
+* (Obsolete) Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
 * Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
-* Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
+* (Obsolete) Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
 
 ## Software Archive:
 
