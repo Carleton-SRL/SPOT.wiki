@@ -50,7 +50,11 @@ Having selected the desired hardware, the user can then click on the `Open Initi
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/e67f4784-14f5-4112-ab52-ccf4637d8d99)
 
-In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected. Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app.
+In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d3334a08-1421-41da-97a8-176afce8f495)
+
+Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app.
 
 Step #5 is to set the durations for the various experiment phases. 
 
