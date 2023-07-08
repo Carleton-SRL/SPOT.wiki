@@ -1,4 +1,6 @@
-The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward:
+The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
+
+1a. 
 
 1. Read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o). A written guide for creating and updating a fork can be found here:
 
