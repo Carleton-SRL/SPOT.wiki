@@ -4,7 +4,9 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/28a0afca-37b6-47b8-940b-48a074ca50c6)
 
-1b. Once downloaded, unzip the folder and give it a name - we recommend "FirstNameLastName-SPOT". Place this folder wherever you want - we recommend the Documents folder. You can skip to step #2.
+1b. Once downloaded, unzip the folder and give it a name - we recommend "FirstNameLastName-SPOT". Place this folder wherever you want - we recommend the Documents folder:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/50d60a89-f316-4063-80e6-50659efa4c0f)
 
 If you prefer to create a fork and work from GitHub (which can make version control a breeze), read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o). A written guide for creating and updating a fork can be found here:
 
