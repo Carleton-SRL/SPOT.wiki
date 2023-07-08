@@ -48,7 +48,7 @@ Going back to the main application, the user must select what hardware is being 
 
 Having selected the desired hardware, the user can then click on the `Open Initial Conditions App` to modify the initial conditions of the simulation and experiment:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/e67f4784-14f5-4112-ab52-ccf4637d8d99)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/ce1ef0ea-647f-4b86-a519-d687d468021f)
 
 In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
 
