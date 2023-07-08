@@ -18,7 +18,7 @@ Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_
 
 Run the script, and the SPOT GUI should open.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/67280665-d8e6-4186-bf11-d2ff9cd333dc)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/540e2ee0-a7c7-4c52-9dce-cc5a4c881843)
 
 ## Graphical User Interface Details
 
@@ -28,7 +28,7 @@ From the GUI, you can see and change ALL variables necessary for simulations and
 * `Setup & Run Simulations`: Contains any options needed for simulations.
 * `Setup & Run Experiments`: Contains any options needed for experiments.
 * `Direct Hardware Controls`: Contains controls for the hardware, for use outside experiments (debugging, enabling flotation, etc...).
-* `Data Inspection`: Contains a tool that let's you import and plot data.
+* `Data Inspector`: Contains a tool that let's you import and plot data.
 
 ### Initialize Parameters
 
@@ -40,7 +40,7 @@ Just selecting the diagram will load it into memory and will open the diagram. O
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b129daf6-d9b7-4086-86a0-16d2aac4aad0)
 
-From this sub-app, you can enter the information you collected when you measured the mass properties for the system. Normally, these options should not change unless you make changes to the hardware. If you want to simply override the calculations, you can check the `Override Properties` checkbox and then manually enter the desired masses and inertias.
+From this sub-app, you can enter the information you collected if you measured [new mass properties for the system](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties). Normally, these options should not change unless you make changes to the hardware. If you want to simply override the calculations, you can check the `Override Properties` checkbox and then manually enter the desired masses and inertias.
 
 Going back to the main application, the user must select what hardware is being used for the simulations and experiment by checking the boxes in the `Active Hardware` panel:
 
