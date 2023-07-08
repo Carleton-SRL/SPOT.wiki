@@ -53,7 +53,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
 ## Frequently Asked Questions
-* [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
