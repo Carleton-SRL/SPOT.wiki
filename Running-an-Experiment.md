@@ -78,4 +78,6 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 14. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you can corrupt and lose the data. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
 
-Congratulations! You've completed your first experiment! You can load in the .mat files to see your data, which is stored in the variable _rt_dataClass_. Feel free to write your own visualization script, or you can use the `Data Inspector` tab in the GUI.
+Congratulations! You've completed your first experiment! You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though!
+
+If this is the end of the day and you need to clean up, follow the shutdown procedure and end of day cleanup.
