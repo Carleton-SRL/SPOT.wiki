@@ -58,7 +58,9 @@ You will also see a terminal open up and it will display the following informati
 
 Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data for any reason, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
 
-11. Once the cameras are ON and the code has been deployed, you are ready to start the experiment. Communicate with your lab partner regarding what you expect to happen, and ensure that all sides of the table are covered by someone. In an emergency, hit the E-Stop first, grab the platforms, and then stop the experiment. 
+11. Once the cameras are ON and the code has been deployed, you are ready to start the experiment. Communicate with your lab partner regarding what you expect to happen, and ensure that all sides of the table are covered by someone. 
+
+**IN AN EMERGENCY, get control of the platforms FIRST. Once you are sure the platforms will not leave the table, you can have someone press the e-stop, and then you can stop the experiment.**
 
 12. To start an experiment, click on the "Start Experiment" button. As soon as you press the button, the internal clock for the experiment will start counting up. By default, the platforms should:
 
