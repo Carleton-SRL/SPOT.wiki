@@ -33,7 +33,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
-* [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [NVIDIA Jetson Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Code-Overview)
 
 ## Hardware Guides
@@ -48,6 +47,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
 * [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
+* [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 
 ## Frequently Asked Questions
 * [PhaseSpace Fails to Lock On - "free(): invalid size"](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Fails-to-Lock-On---%22free():-invalid-size%22)
