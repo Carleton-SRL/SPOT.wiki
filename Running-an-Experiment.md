@@ -74,7 +74,7 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 13. Once the platforms have stopped floating, you can terminate the experiment by clicking on the "Stop Experiment" button. If the experiment has been successfully ended, the LEDs will turn off. 
 
-** IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW. **
+**IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW.**
 
 14. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you can corrupt and lose the data. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
 
