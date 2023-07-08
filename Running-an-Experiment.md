@@ -80,4 +80,4 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 Congratulations! You've completed your first experiment! You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though!
 
-If this is the end of the day and you need to clean up, follow the shutdown procedure and end of day cleanup.
+If this is the end of the day and you need to clean up, follow the shutdown procedure and [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures).
