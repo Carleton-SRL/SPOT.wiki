@@ -1,8 +1,7 @@
 Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the root for all other pages on the wiki. If you are a student of the lab, please feel free to update the wiki if you find anything out of date.
 
 ## Getting Started
-* [Setting up the Ground Station](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
-* [Downloading the SPOT Software](https://github.com/Carleton-SRCL/SPOT/wiki/Downloading-the-SPOT-Software)
+* [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Debugging or Disabling the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging--or-Disabling-the-SPOT-GUI)
