@@ -1,8 +1,12 @@
 The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
 
-1a. 
+1a. Navigate to the SPOT releases page (https://github.com/Carleton-SRCL/SPOT/releases), and find the latest release. You can click on the hyperlink for the latest release, which will bring you to a Dropbox where you can download the latest stable release:
 
-1. Read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o). A written guide for creating and updating a fork can be found here:
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/28a0afca-37b6-47b8-940b-48a074ca50c6)
+
+1b. Once downloaded, unzip the folder and give it a name - we recommend "FirstNameLastName-SPOT". Place this folder wherever you want - we recommend the Documents folder. You can skip to step #2.
+
+If you prefer to create a fork and work from GitHub (which can make version control a breeze), read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o). A written guide for creating and updating a fork can be found here:
 
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
@@ -17,20 +21,20 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b4e68dd3-0dff-48ac-bc92-a8f8c010840d)
 
-3.If MATLAB and the required add-on have been installed, you can setup the custom Simulink library.
+3. If MATLAB and the required add-on have been installed, you can setup the custom Simulink library.
 
 * In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/23e294de-eb44-4703-af6c-02e6e50b5e31)
 
-7. At this point you have successfully added the SPOT custom Simulink blocks to your library. To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window or by using the Simulink button in the "Home" tab.
+4. At this point you have successfully added the SPOT custom Simulink blocks to your library. To confirm it was done correctly, open a new instance of Simulink by typing "simulink" into the MATLAB Command Window or by using the Simulink button in the "Home" tab.
 
-8. For testing, you can open a blank model. Under the "Simulation" tab, select "Library Browser". 
+5. For testing, you can open a blank model. Under the "Simulation" tab, select "Library Browser". 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/a6f2a33a-f38a-41d3-a214-731fa97c8e68)
 
-9. Once the browser is open, press F5 to refresh the library. If you scroll down, you should find the "SPOT Custom Library":
+6. Once the browser is open, press F5 to refresh the library. If you scroll down, you should find the "SPOT Custom Library":
 
 ![SPOT Custom Lib](https://github.com/Carleton-SRCL/SPOT/assets/68435427/75b45db1-36cb-4456-9434-a281388d133a)
 
