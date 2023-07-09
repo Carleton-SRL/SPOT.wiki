@@ -60,6 +60,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## SRCL Shared Photos + YouTube Channel
+
 * [Google Photos](https://photos.google.com/share/AF1QipNfJT6JaXArg4jsdNeEDJND8l6JiP75N8nS3p4yscl8leAFTLd5wW7gAhIgfqgyiQ?key=SmpJNUhQNE05OGh2NUhSWXc0UmFkZnJVbHdGZmJ3)
 * [YouTube Channel](https://www.youtube.com/user/SRCLabCarleton/)
 
@@ -83,7 +84,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
 * (Obsolete) Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
 
-## Software Archive:
+## Software Archive
 
 * [Click here to access all past versions of the SPOT software and any CAD files](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
 
