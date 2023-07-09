@@ -8,6 +8,10 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
 * [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 
+## Advanced Software Guides
+* [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
+* [Graphical User Interface Details]()
+
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
@@ -25,6 +29,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Manually Controlling GPIO Pins](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 * [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
+* [Setting up a Shared SSH Key]()
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
