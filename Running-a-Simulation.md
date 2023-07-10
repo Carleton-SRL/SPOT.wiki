@@ -85,7 +85,7 @@ By default, the phases are as follows:
 * Phase #0: This phase is used to wait for data from the ground truth system.
 * Phase #1: This short phase is used to turn on the flotation.
 * Phase #2: During this phase, the platforms will all move to their `initial` locations using PD controllers.
-* Phase #3: This is the main experiment phases. User cannot directly edit the duration of this phase, and are instead required to edit the 4 sub-phases. Users can add sub-phases if desired, but will have to circumvent the use of the GUI to do so - this is generally reserved for more advanced users.
+* Phase #3: This is the main experiment phases. User cannot directly edit the duration of this phase, and are instead required to edit the 4 sub-phases. Users can add sub-phases if desired, but will have to circumvent the use of the GUI to do so - this is generally reserved for more advanced users. If you require less than 4 sub-phases, you can set unused ones to a duration of 0 s.
 * Phase #4: During this phase, the platforms will all move to their `home` locations using PD controllers.
 * Phase #5: During this phase, the platforms will hold their `home` positions.
 
