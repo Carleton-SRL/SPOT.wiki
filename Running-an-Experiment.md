@@ -46,7 +46,7 @@ There is also an `Extras` panel, which contains a button to `Refresh Software on
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2fb8aa08-fb99-4880-84d6-e3c3f7673cf1)
 
-Inside this panel, you have a button called `Build Code`. When you are ready to deploy your Simulink diagram, simply click this button. This process can take anywhere from 1 to 10 minutes depending on the complexity of your code. The default template should compile in about about 1 minute and 16 seconds. You can monitor the progress of the build procedure in the MATLAB command window. Any errors will also appear here.
+Inside this panel, you have a button called `Build Code`. When you are ready to deploy your Simulink diagram, simply click this button. This process can take anywhere from 1 to 10 minutes depending on the complexity of your code. The default template should compile in about about 2 minutes (usually). You can monitor the progress of the build procedure in the MATLAB command window. Any errors will also appear here.
 
 10. Assuming the code has built properly, the next step is to enable the PhaseSpace cameras. The toggle to do so is located right below the `Build Code` button. Set the toggle for PhaseSpace Cameras to `On`. You should see the cameras light up, and after a few seconds the LEDs on the platforms should illuminate. You should also see the LED on the GUI illuminate:
 
