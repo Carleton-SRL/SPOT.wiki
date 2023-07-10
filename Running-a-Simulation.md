@@ -30,6 +30,26 @@ From the GUI, you can see and change ALL variables necessary for simulations and
 * `Direct Hardware Controls`: Contains controls for the hardware, for use outside experiments (debugging, enabling flotation, etc...).
 * `Data Inspector`: Contains a tool that let's you import and plot data.
 
+There are also two toolbar options in the GUI, `File`, and `Tools`. At the moment, the `File` menu contains the following options:
+
+<img width="797" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/d2927c5b-9e9a-425b-82ff-df099fc0623f">
+
+The functionality of these options are as follows:
+
+* `Lab Links`: Contains links to the various lab sites (Google Photos, Youtube Channel, etc...).
+
+* `Help`: Contains links to the various YouTube videos made for the lab.
+
+* `Save GUI State`: This allows users to save the current parameters in the GUI for later use.
+
+* `Load GUI State`: This allows users to load in a saved state.
+
+* `Reset GUI Parameters to Default`: This allows users to load in the default parameters for the GUI. Default parameters are saved in the Resources folder, under `SPOTGUI_DEFAULTS`.
+
+* `Override Current Default Parameters`: This allows users to take the current GUI states and save them as the new default values. This will overwrite the values currently in the SPOTGUI_DEFAULTS.
+
+Under the `Tools` menu there is only one options right now, which is `Add Path to Custom Library`. This allows users to manually add a path to a custom library. This should not be required if users follow the Wiki carefully, but may be useful for certain scenarios.
+
 ### Initialize Parameters
 
 The first tab contains various options that users need to set up for any simulations or experiments. Users start by loading in the Simulink diagram that they want to run by selecting it from the dropdown menu:
