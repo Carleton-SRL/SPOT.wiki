@@ -115,7 +115,7 @@ When playing an animation, you will also see two additional options become avail
 
 While playing an animation you can hit `Pause Animation` to stop the animation, and then `Resume Animation` to resume from the pause point. While the animation is running, you can also hit `Stop Animation` at any time to stop the animation. Doing so means the animation will start from the beginning if you click on `Play Animation` again.
 
-When you select the `Save Simulation Data` button, the data will be saved to a class variable, and a dialog box will indicate where the data was saved to:
+When you select the `Save Simulation Data` button, the data will be saved to a `struct`, and a dialog box will indicate where the data was saved to:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/cb29cf8d-e7e2-4cc2-b035-c33418e01fe8)
 
@@ -123,11 +123,11 @@ This data can now be quickly analyzed using using the Data Inspector.
 
 ### Data Inspector
 
-The `Data Inspector` tab is intended to be used for quick data checking, and is (for now) not all that flexible. The inspector only accepted data stored in classes; loading data in other classes will not work. Here is the overview of the tab:
+The `Data Inspector` tab is intended to be used for quick data checking, and is (for now) not all that flexible. The inspector only accepted data stored in `structs`; loading data of other types will not work. Here is the overview of the tab:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/576fe90a-72c7-4246-b75d-49deb5eb068e)
 
-In this tab, you can load up to two files at the same time (usually one for simulation data and one for experimental data). More features may be added in the future. Once a data file has been loaded, the dropdown boxes for the x-axis and y-axis will be populated with the contents of the class. Usually the x-axis is time, but you can select whichever parameter you want:
+In this tab, you can load up to two files at the same time (usually one for simulation data and one for experimental data). More features may be added in the future. Once a data file has been loaded, the dropdown boxes for the x-axis and y-axis will be populated with the fields of the struct. Usually the x-axis is time, but you can select whichever parameter you want:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/e863ed47-c099-4f8d-87cd-6916e34e5044)
 
