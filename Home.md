@@ -29,7 +29,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Manually Controlling GPIO Pins](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 * [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
-* [Setting up a Shared SSH Key]()
+* [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
