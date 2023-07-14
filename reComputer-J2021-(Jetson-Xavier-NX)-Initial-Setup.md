@@ -75,3 +75,7 @@ Replace `username` with the username you created on first boot of the device, an
 # Install Additional Software (Optional)
 
 At this point, the Jetson is ready for use. You may want to install additional software or development tools depending on your project needs. To do so, use the `sudo apt install <SOFTWARENAME>` command.
+
+# Setting up an SSH Key
+
+One last step, if this is a fresh computer being installed, is to ensure you generate an SSH key to allow users to transfer files between the computers without needing to enter a password. This is critical for the latest release of the SPOT software. See [this guide](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer) for steps on how to accomplish this task.
