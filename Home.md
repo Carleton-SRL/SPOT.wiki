@@ -8,7 +8,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
 * [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 
-## Advanced Software Guides
+## Advanced Software Guides (WIP)
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details]()
 
