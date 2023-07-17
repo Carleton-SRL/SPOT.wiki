@@ -6,9 +6,16 @@ This wiki page will provide some additional details on how the Simulink diagram 
 
 The template file can be sub-divided into 7 different sections. These are:
 
+* `Experiment Loop`: Contains the logic to differentiate between the difference phases of the experiment/simulation.
+* `Memory Store Blocks`: Contains two sub-sections; one for required memory blocks, and one for user memory blocks.
+* `Plant Dynamics`: Contains the dynamics for the platforms.
+* `Log Data`: Contains the data logging logic.
+* `External Hardware Interfaces`: Contains any of the code required to interface with hardware during an experiment.
+* `Resources`: Contains any code that doesn't fit in the other categories; for example, the code that ensures all three platforms are time synchronized.
+
 ### Experiment Loop
 
-The `Experiment Loop` is where most users will make changes. This contains the control laws for all platforms, with the exception of the robotic manipulator. This section is a large If-Else-Action loop; each If-Action subsystem is activated based on the phase durations that the user set up in the GUI. So, Phase #0 starts at `t = 0 s` and stops at `t = Phase0_End`. There are 6 phases that a user can modify in this section of the code, as shown:
+The `Experiment Loop` is where most users will make changes. This contains the control laws for all platforms, including the robotic manipulator. This section is a large If-Else-Action loop; each If-Action subsystem is activated based on the phase durations that the user set up in the GUI. So, Phase #0 starts at `t = 0 s` and stops at `t = Phase0_End`. There are 6 phases that a user can modify in this section of the code, as shown:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/7e12397d-7b31-4656-a851-c5019153b99f)
 
@@ -39,7 +46,49 @@ This section of the code is only active if the user has opted to include the man
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d757d2b4-2c04-490a-b07c-1e7f5994003f)
 
-This particular logic essentially does one of two things: if this is an experiment, then the desired joint angles are passed through directly to the actuator position controller; if this is a simulation, then the desired joint angles are passed to a PD position controller. At the moment, this PD controller is not equivalent to the one in the Dynamixel actuators, so don't expect identical behavior.
+This particular logic does one of two things: if this is an experiment, then the desired joint angles are passed through directly to the actuator position controller; if this is a simulation, then the desired joint angles are passed to a PD position controller. At the moment (2023-07-17), this PD controller is NOT equivalent to the one in the Dynamixel actuators, so don't expect identical behavior. However, it should provide a good idea of what to expect. As a general rule the arm in experiment will have little to no overshoot when commanded using the position or speed controller. It is also important to note that by default the template only includes the behavior for the position controller. It is up to the user to change the controller to meet their needs. Just remember to read up on the manipulator control block so that you send the correct commands to the actuators.
+
+Going back once again to the top level of the diagram, let's take a look at `Phase #3`. This is the experiment phases. Navigating into the `Phase #3: Experiment` If-Action block, you'll be presented with the usual If-Statement regarding whether or not this is a simulation and and which platforms are being used. Let's open up the `Change RED Behavior` If-Action block; the other two blocks contain similar logic.
+
+Inside this block, users are presented with yet another If-Statement:
+
+<img width="954" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/682d2a9b-853a-4753-afcb-d96132f94855">
+
+This If-Statement is used to differentiate between the various sub-phases. The reason we have sub-phases is typically to ensure that your true experiment starts at rest. We typically recommend the following:
+
+* `Sub-Phase #1`: Get to desired starting position for the experiment (assuming it is different from the initial position).
+* `Sub-Phase #2`: Turn off the pucks so that the platform is completely at rest.
+* `Sub-Phase #3`: Turn on the pucks to allow flotation.
+* `Sub-Phase #4`: Perform the desired experiment.
+
+Users do not need to follow this structure; in fact, simply setting the duration for these phases to 0 in the GUI will allow you to completely skip them. Inside the sub-phase If-Action blocks, users will see identical logic to what was found in the other phases. In the template file - as of writing this entry - the RED platform is following a circular trajectory around the center of the table while rotating:
+
+<img width="499" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b711e49c-4218-4687-b1c2-47895337d653">
+
+Going back to the top level of the diagram, there are three other phases. These won't be covered here, as they are identical to Phase #2 (except that the platforms head towards their `home` locations). Let's instead take a look at the `Memory Store` section.
+
+### Memory Store (Required and Users)
+
+There are two sub-sections that have memory store blocks: one contains required blocks, and the other contains user blocks. Simulink's Memory Store Blocks are crucial components when dealing with complex control systems and models that require the retention of information when data is being passed through If-Action blocks. This is because If-Action blocks execute conditionally depending on certain conditions, causing non-uniform execution order. 
+
+If data flows from an If-Action block to other blocks that execute at a different rate, it can lead to inconsistencies or data inconsistencies in your model. Memory Store Blocks help to alleviate this problem by maintaining the data from previous time steps in the simulation. This feature ensures that data is reliably stored and transferred regardless of the execution order or timing of various parts of your model. This stability is critical in developing robust, accurate simulations, particularly when working with intricate system dynamics or control strategies.
+
+Right now the `User Memory Store` section is empty, but there are many required blocks already present. These include things like commanded forces and torques, spacecraft positions, experiment time, and so on.
+
+<img width="530" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c888e750-af54-4593-a0c1-dbb1d95fb0f9">
+
+When adding a new memory store block, you must have a `Data Store Memory` Simulink block at the top level of your diagram. Then when you write data to the block you add a `Data Store Write` block and pass data to the block. If you want to read the data, you add a `Data Store Read` block. You cannot write arrays to a memory store block - you can only write single values.
+
+<img width="364" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/bdb4e42f-2ef8-464d-b808-b0c3ec0faa2c">
+
+Let's now move on to the data logging section of the template.
+
+### Log Data
+
+
+
+
+
 
 [IN PROGRESS]
 
