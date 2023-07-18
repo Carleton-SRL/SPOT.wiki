@@ -242,6 +242,39 @@ The function of each subsystem is as follows:
 * `PhaseSpace Camera Code`: This contains the code used to receive the position data from the PhaseSpace cameras.
 * `Thruster Control Control`: This contains the code used to command the thrusters.
 
+Navigating into the `Robotic Arm Code`, users will find another If-Else block, which only activates if the user is both NOT running a simulation, and if the platform is RED (identified by the WhoAmI block). If we navigate into the `Change RED Behavior` subsystem, users will find the device driver used to control the robotic manipulator. The code for this block is covered in [this](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview) section of the Wiki and won't be repeated here.
+
+<img width="344" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c4347022-75c6-4502-96a8-f70c93980751">
+
+Going back to the top level of the diagram, we can now navigate into the `Manipulator Encoder Data` subsystem. Here, users will find the same logic as in the `Robotic Arm Code`, which prevents this code from running in simulation and on any other platform besides RED. Clicking into the `Change RED Behavior` subsystem, users will find the `ReadArm_Position_Rates` device driver:
+
+https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview
+
+This device driver reads the encoder data for the three Dynamixel actuators and returns both the angles and angular velocities. These are then stored into their corresponding Memory Write blocks. Users should also note that this device driver has 3 inputs; these inputs correspond to the joint angles from the previous time-step. The C++ function inside the driver uses this data to ensure that when no new encoder data is available, the previous state is held constant rather then returning `0`. These encoders, as implemented in SPOT 4.0.0-RC.1, are slow to read data and typically return the joint angles at a rate of < 5 Hz.
+
+Back at the top level of the diagram, we can now navigate into the `PhaseSpace Camera Code`. In this subsystem, users will find an If-Else statement. This statement checks if the diagram is running as a simulation. When it is a simulation, a continuous clock is used as the universal time. No states are set in this case, as they are created by the `Plant` subsystem. 
+
+<img width="603" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ef1a4f6e-6652-468e-9f93-6df3e1deceb8">
+
+In the case of an experiment, the `Use Hardware to Obtain States` If-Action block is activated. Within this block, a lot is happening, so let's break it down. First, a UDP receiver is used to obtain data being sent by the PhaseSpace code:
+
+<img width="548" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d454122-8bb7-4412-a4ed-a7fae3513828">
+
+This data is ASSUMED to be a [10,1] and of type `double`; in other words, this block will not work if the size or data type is changed. This data is reshaped before being passed into a demux block. This block splits out the time from the rest of the data packet. The time is then passed into the `Adjust Time` subsystem, which looks like:
+
+<img width="781" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/9b01fcea-0f39-46a4-b20e-16b1d877de92">
+
+All this subsystem does is reset the time to start from 0 as soon as it has received confirmation that all of the selected platforms are active and are receiving data. This is done based on the `ClockStart` signal. This signal comes from the `CheckForSync` MATLAB function, which waits until it can communicate with all active platforms before sending a `1`. Once the time has been corrected, it is passed into a mux block and merged with the rest of the packet. Then, it is demuxed again, this time into [4,3,3]. Each of these outputs from the mux block is demuxed another time so that each output from the mux block corresponds to a single variable, like so:
+
+<img width="370" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/064e617a-1bdd-4ed1-ada3-f8133e75cbe6">
+
+The demux for BLACK and BLUE are the same as for RED, except that they only have three outputs (RED includes the time). The position data is then converted from `mm` to `m`, and everything is stored into their corresponding Memory Write blocks. 
+
+Going back to the top level of the diagram one last time, we can open up the `Thruster Control Code`. This code controls the control mixer for the platforms.
+
+<img width="522" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5bc81a6a-8569-4a04-8447-6ed96db71e15">
+
+
 
 
 
