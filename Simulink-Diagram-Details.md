@@ -228,6 +228,19 @@ Similar to the RED dynamics, there are forces and torques being sent into a MATL
 
 This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf).
 
+### Hardware Interfaces
+
+The external hardware interface section of the diagram contains 5 subsystems:
+
+<img width="577" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/bcce6a76-a077-4390-8780-cfd938aa9a7f">
+
+The function of each subsystem is as follows:
+
+* `Float Code`: This contains the code to float the platform, specifically a GPIO write block set to write to pin 428.
+* `Robotic Arm Code`: This contains the code used to interface with the manipulator and send it commands.
+* `Manipulator Encoder Data`: This contains the code used to interface with the manipulator and read the encoder values.
+* `PhaseSpace Camera Code`: This contains the code used to receive the position data from the PhaseSpace cameras.
+* `Thruster Control Control`: This contains the code used to command the thrusters.
 
 
 
