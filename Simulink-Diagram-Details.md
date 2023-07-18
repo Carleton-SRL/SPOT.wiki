@@ -89,9 +89,75 @@ Navigating into the `Data Logger Subsystem`, users will see the following:
 
 <img width="506" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e0475d70-523e-4353-804b-29becc0b45b4">
 
-This subsystem uses the `mux` blocks to combine the different memory store blocks into one array. This array is then written to either
+This subsystem uses the `mux` blocks to combine the different memory store blocks into one array. This array is then written to either:
 
-* `out.dataPacket`: This array only exists in simulation. After a simulation is performed, the data is written to this array
+* `out.dataPacket`: This array only exists in simulation. After a simulation is performed, this array is saved to the workspace. An additional function built into the GUI also converts this packet into a structure to more easily identify the variables. 
+* 'Data Logger`: This subsystem is a custom device driver (i.e. a C++ function) which writes the data to a text file while an experiment is performed. The data is stored as a comma-delimited data set. When the user clicks on the `Save Experiment Data` in the GUI, the data is copied from the target platforms onto the ground station, where it is imported and then converted to a structure (identical to what is done to the simulation data). The `CustomDataLogger` function is as follows:
+
+    #include <iostream>
+    #include <iomanip>
+    #include <fstream>
+    #include <ctime>
+    
+    #include "custom_data_logger.h"
+    
+    using namespace std;
+    
+    string newName = ""; 
+    
+    void createFile() {
+        
+        string name = "ExpLog";
+        int i = 1;
+        newName = name;
+        while(true){
+        
+            ifstream file(newName);
+            if(file.good()){
+             
+                newName = name + to_string(i);
+                i++;
+                
+            } else {
+            
+                break;
+                
+            }
+                   
+            
+        }
+        
+        ofstream file(newName);
+        file.close();
+       
+    }
+    
+    // This function opens a text file and appends data into it.
+    // The function will accept an array of unknown size, and will
+    // loop through the array and append the data to the file.
+    
+    void appendDataToFile(double exp_data[], int num_params)
+    {
+        
+        ofstream myfile;
+        myfile.open (newName, ios::app);
+        
+        for (int i = 0; i < num_params-1; i++) {
+            myfile << exp_data[i] << ","; 
+        }
+        
+        myfile << exp_data[num_params-1];
+        myfile << endl;
+        
+        myfile.close();
+    }
+
+The function is fairly self-descriptive, but in brief there are two functions: the `createFile` function takes no inputs and creates a text file with the name ExpLog*, where the * is replaced with an integer. This number is set based on how many data files exist on the platform computer. This way, no data is every accidentally overwritten. The `appendDataToFile` takes in an array and the number of parameters, and then writes the data to the text file that was opened using the `createFile` function.
+
+Adding new data is as simple as expanding the mux block which is writing to the `dataPacket_AUX_2` GoTo block. Once you have added a Memory Store block at the top level, and have passed data into a Memory Write block, then you can connect the corresponding Memory Read block to the mux block. By default, when creating the structure the function will have no way of knowing the name of the variable you have added. It will simply name the variable `CustomUserDataX`, where X will increment based on how many variables the user has added to the mux block.
+
+### Plant Dynamics
+
 
 
 
