@@ -1,3 +1,20 @@
+## Robotic Manipulator Electrical Connections
+
+The robotic manipulator is connected to the platform using the RS485 standard. There are two required parts for the electrical connections of the manipulator:
+
+* [Robotis USB2DYNAMIXEL](https://emanual.robotis.com/docs/en/parts/interface/usb2dynamixel/)
+* [Robotis SMPS2DYNAMIXEL](https://www.robotis.us/smps2dynamixel/)
+
+You'll also need RS485 passthrough cables, like [these](https://www.robotis.us/robot-cable-4p-180mm-10pcs/). Lastly, the arm needs 12V to be powered. The platforms all support passing 12V. The SMPS2DYNAMIXEL uses a 5.5x2.5 mm barrel jack port. The final assembled board is shown below:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d26bdd47-2bcb-473b-bc28-d502bb67e7d4)
+
+The other end of the USB cable is connected directly to the platform computer - any USB port will do. The RS485 connector coming out of the SMPS2DYNAMIXEL goes to the shoulder actuator for the robotic manipulator.
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/14cf3d9e-9887-4806-ae9a-56e1cb434dc5)
+
+## Installation of the Robotic Manipulator
+
 A video guide for this wiki is available here: https://youtu.be/ZjW5lB-b85M
 
 To install the robotic manipulator, you need to collect the required tools. The robotic manipulator is located in the same cabinet as the compressed air tanks, and the socket screws are located in the tools drawer. There should be four socket screws which are used to install the arm:
