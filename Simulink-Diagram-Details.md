@@ -85,12 +85,14 @@ Let's now move on to the data logging section of the template.
 
 ### Log Data
 
+Navigating into the `Data Logger Subsystem`, users will see the following:
 
+<img width="506" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e0475d70-523e-4353-804b-29becc0b45b4">
 
+This subsystem uses the `mux` blocks to combine the different memory store blocks into one array. This array is then written to either
 
+* `out.dataPacket`: This array only exists in simulation. After a simulation is performed, the data is written to this array
 
-
-[IN PROGRESS]
 
 
 
