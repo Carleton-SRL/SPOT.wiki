@@ -158,6 +158,79 @@ Adding new data is as simple as expanding the mux block which is writing to the 
 
 ### Plant Dynamics
 
+The `Plant Dynamics` section of the diagram contains the dynamics models for the platforms. As of SPOT 4.0.0-RC.1 the dynamics do not include Hill's equations - this may change for future versions. Users will note that this section of code is only executed if the `isSim` variable is equal to 1 - thus the code is not run when a experiment is being performed. This variable is set automatically by the GUI.
+
+<img width="578" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ef728a66-97bb-4e62-bef3-b8d9dcfd69fb">
+
+Clicking into the `Simulate Plant Dynamics` subsystem, users will be presented with three additional subsystems:
+
+* `RED and ARM Dynamics`: Contains the dynamics for both the RED platform alone as well as the dynamics for the case where the manipulator is attached.
+* `BLACK Dynamics`: Contains the dynamics for the BLACK platform.
+* `BLUE Dynamics`: Contains the dynamics for the BLUE platform.
+
+<img width="385" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5a06e313-ef15-48c8-a8a9-adef65fa121f">
+
+The dynamics for all three platforms are the same for case where there is no manipulator attached to RED. Let's click on the RED and ARM dynamics subsystem as an example. Inside this subsystem is another If-Block, which takes the `platformSelection` as an input. This parameter is determined in the GUI when the user selects different combinations of platforms. This will be discussed in the Advanced GUI Details section of the Wiki. For now, simply know that if the platformSelection is 4, 5, 10, or 11, then the coupled RED+ARM dynamics are used; otherwise, the RED dynamics are used.
+
+<img width="394" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b52d69e9-41cb-4fe6-ae00-132cd20f6f50">
+
+For now, let's investigate the `RED Only` If-Action block. Inside this block is another subsystem called `RED Dynamics` - click on that one as well. At this point users will see the following:
+
+<img width="778" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/2867e574-c178-4a95-b888-f1b427996f77">
+
+From left to right, we have the saturated forces (more on them later) going into the `Red Dynamics Model` subsystem. This function contains the following code:
+
+<img width="427" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b0359f6e-f2a3-4da7-b8a5-97fd7c5c1f54">
+
+Inside the `RED_dynamics` MATLAB function is the following code:
+
+    function x_ddot = RED_dynamics(control_inputs, mRED, IRED)
+    
+        %#codegen
+        % Fully define the size of x_ddot() for code generation:
+        x_ddot     = zeros(3,1);
+        
+        % Extract the servicer model parameters from the model_param vector defined
+        % in initialize.m:
+        
+        % Extract the control inputs from the control_input vector:
+        Fx        = control_inputs(1);              % [N]
+        Fy        = control_inputs(2);              % [N]
+        Tz        = control_inputs(3);              % [N.m]
+        
+        % Calculate the state acceleration vector:
+        x_ddot(1) = Fx/mRED;                      % [m/s^2]
+        x_ddot(2) = Fy/mRED;                      % [m/s^2]
+        x_ddot(3) = Tz/IRED;                      % [rad/s^2]
+    
+    end
+
+This function is taking in the control inputs, the mass of RED, and the inertia of RED, and is calculating the accelerations of for RED using the control inputs and Newton's Second Law (force = mass * acceleration). The accelerations are then integrated twice to get the velocity and position of the RED platform. These are then stored into their corresponding Memory Write blocks. 
+
+The dynamics for BLACK and BLUE are identical, with the only difference being their mass properties. So, let's go back up to the `RED and ARM Dynamics` subsystem and investigate the coupled `RED+ARM` If-Action block. Inside this block, users will see another subsystem called `RED+ARM Dynamics` - click on this one as well. Inside this subsystem, users will see the following:
+
+<img width="692" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/58efb309-b65b-40f9-b35b-d215e2d9904e">
+
+Similar to the RED dynamics, there are forces and torques being sent into a MATLAB functions simply called `Dynamics Model`. Inside the dynamics model is the following code:
+
+    function xdot  = DynamicsModel(x, InertiaS, CoriolisS, u, Gamma1, Gamma2, Gamma3, Gamma5, Gamma4, Gamma6)
+    
+        fqdot1 = Gamma1*(tanh(Gamma2*x(10)) - tanh(Gamma3*x(10))) + Gamma4*tanh(Gamma5*x(10)) + Gamma6*x(10);
+        fqdot2 = Gamma1*(tanh(Gamma2*x(11)) - tanh(Gamma3*x(11))) + Gamma4*tanh(Gamma5*x(11)) + Gamma6*x(11);
+        fqdot3 = Gamma1*(tanh(Gamma2*x(12)) - tanh(Gamma3*x(12))) + Gamma4*tanh(Gamma5*x(12)) + Gamma6*x(12);
+        
+        q_ddot = pinv(InertiaS)*(u - CoriolisS*x(7:12) - [0;0;0;fqdot1;fqdot2;fqdot3]);
+        
+        xdot   = [ x(7:12)
+                   q_ddot   ];
+               
+    end
+
+This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf).
+
+
+
+
 
 
 
