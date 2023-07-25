@@ -24,7 +24,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 * [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
-* [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-What-are-the-IP-Addresses-for-the-Lab-Computers)
+* [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
 * [Manually Controlling GPIO Pins](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins)
 * [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 * [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
