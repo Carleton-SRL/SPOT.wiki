@@ -31,3 +31,4 @@ You can also access the platform computers remotely using the SPOT GUI. Under th
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/9f5a7fbf-0139-4090-a3df-5ac657ce48bc)
 
+Once done, a gentle exit from the ssh session is to use `CTRL + d`, which causes a `logout`.
