@@ -25,7 +25,7 @@ For non-Linux users, some common commands to navigate include:
 * `ls`: This command lists all files and folders in the current directory.
 * `touch FILENAME`: This command creates a new text file in the current directory called `FILENANE`.
 
-Once done, a gentle exit from the ssh session is to use `CTRL + d`, which causes a `logout`.
+Once done, a gentle exit from the ssh session is to use the keyboard shortcut `CTRL + D`, which causes a `logout`.
 
 ## Via GUI
 
