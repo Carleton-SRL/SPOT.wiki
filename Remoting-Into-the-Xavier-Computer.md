@@ -25,10 +25,10 @@ For non-Linux users, some common commands to navigate include:
 * `ls`: This command lists all files and folders in the current directory.
 * `touch FILENAME`: This command creates a new text file in the current directory called `FILENANE`.
 
+Once done, a gentle exit from the ssh session is to use `CTRL + d`, which causes a `logout`.
+
 ## Via GUI
 
 You can also access the platform computers remotely using the SPOT GUI. Under the `Direct Hardware Control` tab, you can click on any of the `Open Remote SSH Command Shell` buttons to remotely access the selected platform. Note that the buttons are disable in the image below; you need to have selected your active platforms and established a connection with them.
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/9f5a7fbf-0139-4090-a3df-5ac657ce48bc)
-
-Once done, a gentle exit from the ssh session is to use `CTRL + d`, which causes a `logout`.
