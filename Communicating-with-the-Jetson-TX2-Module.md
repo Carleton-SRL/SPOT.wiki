@@ -1,4 +1,4 @@
-Basic communication with the Jetson TX2 module (located by default at the top deck of the RED platform) is included in SPOT 4.0.0-RC.2 and newer versions of the software. Communication is handled with two key pieces of code: A UDP send block in the template Simulink diagram, and a simply Python script which receives the UDP data.
+Basic communication with the Jetson TX2 module (located by default at the top deck of the RED platform) is included in SPOT 4.0.0-RC.2 and newer versions of the software. Communication is handled with two key pieces of code: A UDP send block in the template Simulink diagram, and a simple Python script which receives the UDP data.
 
 ## Simulink
 On the Simulink side, the UDP send block is located in the resources section:
