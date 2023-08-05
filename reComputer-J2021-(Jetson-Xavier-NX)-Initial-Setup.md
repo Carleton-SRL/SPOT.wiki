@@ -2,6 +2,8 @@
 
 In the lab we use the reComputer J2021, which is a Jetson Xavier NX-based development board designed by Seeed Studio. It boasts a six-core NVIDIA Carmel ARM® CPU, a 384-core NVIDIA Volta™ GPU, and 8GB of LPDDR4x memory. This guide will help you set up a new reComputer J2021 for the first time.
 
+<img width="603" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/8ddc3323-e54a-40b8-abb0-f97397955b01">
+
 ## Prerequisites
 
 * [NVIDIA Jetson NX Development Board (reComputer J2021)](https://www.seeedstudio.com/reComputer-J2021-p-5438.html)
