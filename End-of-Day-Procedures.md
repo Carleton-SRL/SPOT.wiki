@@ -24,7 +24,7 @@ Only two platforms can be charged at a time. Generally, charge the platforms tha
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_1.png)
 
-Next, **ENSURE THAT YOU UNPLUG THE XAVIER AND THE JETSON FROM THE BATERRY.** Skipping this step can break the onboard computers:
+Next, **ENSURE THAT YOU UNPLUG THE XAVIER AND THE JETSON FROM THE BATTERY.** Skipping this step can break the onboard computers:
 
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_2.png)
 
