@@ -9,7 +9,7 @@ Inside the subsystem labelled 'Send Data to TX2`, users will find an If-Action b
 
 <img width="197" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/91a9988e-b2c8-4cba-ac87-1154b8925224">
 
-This simply concatenates the time value and the 18 state values (3x positions and 3x velocities, for 3x platforms), and then sends this data via UDP to:
+This simply concatenates the time value and the 19 values (1x time, then 3x positions and 3x velocities for 3x platforms), and then sends this data via UDP to:
 
 <img width="329" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/61b79cde-5de5-49ed-a4c7-635e247f9778">
 
