@@ -274,6 +274,64 @@ Going back to the top level of the diagram one last time, we can open up the `Th
 
 <img width="522" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5bc81a6a-8569-4a04-8447-6ed96db71e15">
 
+The If-Statement blocks in this section of code check if a simulation is running (in which case everything is executed), or if an experiment is running (in which case only the code for RED, BLACK, or BLUE is executed - depending on which platform the code is running on). The logic inside the If-Action blocks is a bit different for RED, so we will use it as the primary example. Clicking into the `Change Red Behavior` subsystem, we see the following logic:
+
+<img width="653" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/538ce91c-82c4-472c-9ee7-4d4cf911a4a7">
+
+Thsi subsystem contains two other subsystems. The first one, `Rotate Forces to Body`, contains the following logic:
+
+<img width="910" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/7aa9c370-eee7-4a7a-b012-5e21453056cd">
+
+This takes the forces calculated in the **inertial** frame and rotates them into the **body** frame. This is done using a rotation matrix `C_bI` under inside the `Create Rotation Matrix` MATLAB User Defined Function:
+
+    function C_bI = RotateFrame(Rz)
+    
+        C_bI = [  cos(Rz) sin(Rz)
+                 -sin(Rz) cos(Rz) ];
+    
+    end
+
+Going back up two levels we can see that the body forces are being passed alongside the commanded torque into the subsystem called `Calculate Thruster ON/OFF`. Inside this subsystem is a fairly lengthy piece of logic. So, we will break it down in chunks, moving from left to right. The first piece of code is as follows:
+
+<img width="326" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/01001a6e-5b84-44c4-917d-3dce1b9e103e">
+
+This code does one of two things: if the robotic manipulator is being used, then the function `MakeHWithArm` is called; otherwise, the function `MakeH` is called. These functions are the thrust distribution matrices; these take the desired thrust and torque, and converts them into individual thruster cycles. Here is the code for `MakeH`:
+
+    function H = MakeH(thruster_dist2CG_RED,F_thrusters_RED)
+    
+        Vec1 = [ -1
+                 -1
+                  0 
+                  0
+                  1
+                  1
+                  0
+                  0 ];
+              
+        Vec2 = [  0
+                  0
+                  1
+                  1
+                  0
+                  0
+                 -1
+                 -1 ];
+             
+        Vec3 = thruster_dist2CG_RED./1000;
+        
+        Mat1 = [Vec1, Vec2, Vec3]';
+        
+        Mat2 = diag((F_thrusters_RED./2));
+        
+        H    = Mat1*Mat2;
+    
+    end
+
+This is a [3,8] matrix. The first row represents the approximate forces being applied in the X-direction. The second row represents the same, but for the Y-direction. The last row represents the torques applied by each thruster on the platform COG.
+
+**WIP**
+
+
 
 
 
