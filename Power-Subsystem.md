@@ -16,9 +16,14 @@ A control panel was designed that has a main power switch, as well as status LED
 
 ![Power diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg)
 
-An updated version of the power system is given below, which includes specifics on the circuitry for the Control Panel. Also note that the previous version has a minor error in the direction of one of the MOSFETs, which is corrected in the new version.
+An updated version of the power system is given below with the following changes:
+* includes specifics on the circuitry for the Control Panel
+* corrects direction of MOSFET from previous version
+* updated with Jetson Xavier NX as main computer, with relevant GPIOs highlighted
+* updated GPIO resistors to represent current configuration (1k Ohm instead of 10k Ohm)
+* modified 22k Ohm pulldown resistor for thruster GPIOs to span GND instead of the e-stop MOSFET drain
 
-![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram.png)
+![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson.png)
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
