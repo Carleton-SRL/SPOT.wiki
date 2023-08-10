@@ -54,28 +54,35 @@ Note: Use teflon tape for all threaded fittings.
 
 To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have an extremely fast response time, and are very inexpensive. One MOSFET is used for each solenoid valve. The following table lists the components used in the design of the solenoid control board, and the following figure shows the solenoid control board.
 
-![Transistor board parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A4.png)
+| Name | Manufacturer (Supplier) | Part Number | Use |
+| --------------- | --------------- | --------------- | --------|
+| MOSFET (N-channel) | Nexperia USA Inc. (Digikey) | 568-7512-5-ND <br /> 1727-5893-ND | Onboard
+| Push Terminals | TE Connectivity (Digikey) | A104596-ND <br /> A104586-ND | Onboard 
+| Signal Cable F | Tensility (Digikey) | 839-1103-ND (obsolete) <br /> 839-1075-ND (obsolete) | Onboard
+| Signal Cable M | Tensility (Digikey) | 839-1054-ND (obsolete) <br /> 839-1075-ND (obsolete)| Onboard
+| Current limiting resistors | | | Using 1kΩ
+| Pulldown resistors | | | Using 22 kΩ
+| Solderless Breadboard | | | Onboard
 
-The transistors listed in the above table are also referenced under the part number (P/N) 1727-5893-ND. An alternative to the push terminals listed in the above table is the P/N A104572-ND, which is a very similar connector. As of February 2022, both the transistors and push terminals are active on Digikey. The cables listed in the above table are no longer available from Digikey. The alternative cables that will be used in the construction of BLUE (P/N 839-1075-ND and P/N 839-1082-ND) are also no longer available from Digikey.
 
 ![The board of MOSFETs used to control the solenoid valves](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg)
 
-![The board of MOSFETs used to control the solenoid valves model](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel.png)
+![The board of MOSFETs used to control the solenoid valves model](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel-aug2023.png)
 
-The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor. When the on-board computer applies a +3.3 V signal to the gate (the ground of the computer is connected to the source of the MOSFET), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
+The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor (and pass through a current-limiting resistor first). When the on-board computer applies a +2.7 V signal to the gate (the ground of the computer sits at the same potential as the MOSFET source), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
 
-In case of a MOSFET failure, it is desirable to protect the on-board computer from the 12 V line. Therefore, a 10 k&Omega;  resistor is placed in series with the signal cable. Pulldown resistors of 22 k&Omega; are placed between the gate and the source pins, in order to allow the electrons to flow to ground when the on-board computer sends a Low signal.
+In case of a MOSFET failure, it is desirable to protect the on-board computer from the 12 V line. Therefore, a resistor (1 k&Omega;) is placed in series with the signal cable. Pulldown resistors of 22 k&Omega; are placed between the gate and ground in order to allow the electrons to flow to ground when the on-board computer sends a Low signal. In a previous iteration, the pulldown resistors were placed between the gate and source of the MOSFET, but we found that this was the source of major problems when paired with the Jetson Xavier NX.
 
 Power flows through the solenoid and transistor circuitry as follows:
-1. +5 V and GND leave the 5 V regulator and power the on-board computer.
+1. +5 V and GND leave the 5 V regulator and power the on-board computer (Arduino Pro Mini).
 
-2. +12 V leaves the 12 V regulator and immediately goes to all solenoids.
+2. +12 V leaves the 12 V regulator and immediately goes to all solenoids and the on-board computer (Jetson Xavier NX).
 
 3. The MOSFETs are downstream of the solenoids. Therefore, when current is not allowed to flow, there is a 12 V drop across the MOSFET. However, when current is allowed to flow, the 12 V drop is across the solenoid valve which causes it to open.
 
-4.The source pin of the MOSFETs is connect to GND.
+4. The source pin of the MOSFETs is connect to GND (kind of, see below note).
 
-5.The on-board computer supplies the Gate with 0 or +3.3 V with respect to GND. When the High signal is supplied, the MOSFET acts as a short, and when the Low signal is applied, the MOSFET acts as a break in the circuit.
+5. The on-board computer supplies a 0 or +3.3 V signal with respect to GND, which is used to actuate the Gate of the MOSFET. When the High signal is supplied, the MOSFET allows current to flow, and when the Low signal is applied, the MOSFET acts as a break in the circuit.
 
 
 It should be noted that the source pins of all the MOSFETs used for switching the solenoids pass through another MOSFET before reaching the GND terminal on the 12 V regulator. This additional MOSFET is used for emergency stop purposes, discussed in [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System). The air bearing MOSFET is exempt from the emergency stop circuit.
