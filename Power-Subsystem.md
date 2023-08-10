@@ -1,11 +1,22 @@
-The power system is responsible for delivering 5 V and 12 V to the various on-board components. A 24 V, 10 Ah battery supplies power, in parallel, to a 5 V and a 12 V voltage regulator. The 5 V regulator has a throughput of 30 W, which is used to power the [on-board computers](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup), [cameras](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem), and other sensors. The 12 V regulator can output 350 W of power, which is used to drive the [solenoid valves](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem#solenoid-valve-actuation), [reaction wheel](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem), [robotic arm](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control), and any future 12 V components. Push terminals are installed for each voltage level, such that adding a new component requiring power is a trivial task. Cables are run to the upper and lower decks that provide 12 V and 5 V of power, so that any component on any deck can access power. The components used in the power subsystem are listed in the Tables below. 
+The power system is responsible for delivering 5 V and 12 V to the various on-board components. A 24 V, 10 Ah battery supplies power, in parallel, to a 5 V and a 12 V voltage regulator. The 5 V regulator has a throughput of 30 W, which is used to power the [on-board computers](https://github.com/Carleton-SRCL/SPOT/wiki/Raspberry-Pi-Hardware-Setup), [cameras](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem), and other sensors. The 12 V regulator can output 350 W of power, which is used to drive the [solenoid valves](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem#solenoid-valve-actuation), [reaction wheel](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem), [robotic arm](https://github.com/Carleton-SRCL/SPOT/wiki/High-Level-Robotic-Manipulator-Control), and any future 12 V components. Push terminals are installed for each voltage level, such that adding a new component requiring power is a trivial task. Cables are run to the upper and lower decks that provide 12 V and 5 V of power, so that any component on any deck can access power. The components used in the power subsystem are listed in the Table below. 
 
-Table B1 gives some updated parts from the build of BLUE in 2022. For example, the Battery Charging Plug may use either the SC1381-ND or the SC1382-ND parts (updated due to a lower shipping time at the time).
-
-![Power subsystem components](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_Table_A8.png)
-
-
-![Power subsystem components 2](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_table_b1.png)
+| Name | Manufacturer (Supplier) | Part Number | Use |
+| --------------- | --------------- | --------------- | --------------- |
+| Battery + Charger | Hui Electronics (aliexpress.com) | BCC-Shenzen-24V-10Ah | Onboard|
+| Battery Charger Plug | Switchcraft Inc. (Digikey) | SC1381-ND <br /> SC1382-ND | Installed on battery chargers |
+| Control Panel Jack | Switchcraft Inc. (Digikey) | SC1390-ND | Onboard |
+| Battery Jack | Tensility International Corp (Digikey) | 839-1144-ND | Onboard |
+| Battery Plug | MPD (Digikey) | 172-4204-ND | Onboard |
+| Power Switch | E-Switch (Digikey) | EG1515-ND | Onboard |
+| 12 VDC Regulator | CUI Inc (Digikey) | VHB350W-Q24-S12 (obsolete) <br /> VHB350-D24-S12 | Onboard|
+| 5 VDC Regulator | CUI Inc (Digikey) | PYB30-Q24-S5 (obsolete) | Onboard |
+| Push Terminals | TE Connectivity (Digikey) | A104596-ND <br /> A104586-ND | Onboard | 
+| Arduino Pro Mini (5V/16MHz) | SparkFun Electronics (Digikey) | 1568-1055-ND | Onboard |
+| Breakaway Male Header Pins | Molex (Digikey) | WM50017-36-ND | Onboard |
+| Protoboard (100mm x 75mm) | DFRobot (DigiKey) | 1738-1005-ND | Onboard |
+| Protoboard (78mm x 58mm) | DFRobot (DigiKey) | 1738-1001-ND | Onboard |
+| Micro USB Cable, Plug Up | CNC Tech (Digikey) | 1175-1694-ND | No longer used (power to RP3s) |
+| TTL-232R FTDI Cable, 5V | FTDI Ltd (Digikey) | 768-1029-ND | Yes, to program Arduino Pro Minis |
 
 
 The following Figure shows the main components how they are installed on the avionics deck of the spacecraft platforms. 
@@ -34,6 +45,6 @@ Below are images of the front and back of BLUE's control panel, for reference, o
 <img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/control-panel-BLUE-1.jpg" width = "600" />
 <img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/control-panel-BLUE-2.jpg" width = "600" />
 
-<img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel.png" width = "900" />
+<img src = "https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel-aug2023.png" width = "900" />
 
 
