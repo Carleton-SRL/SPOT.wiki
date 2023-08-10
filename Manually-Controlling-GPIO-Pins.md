@@ -36,7 +36,7 @@ To set a pin LOW:
 
 ## Sample Command Script
 
-An example script of commands for enabling and setting all relevant GPIOs to low outputs is given below, which can be copy-pasted into a [Xavier terminal](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer). Doing so turns off any random thrusters that may have turned on upon startup.
+An example script of commands for enabling and setting all relevant GPIOs to low outputs is given below, which can be copy-pasted into a [Xavier terminal](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer).
 
 `ls /sys/class/gpio/` \
 `echo 436 > /sys/class/gpio/export`\
