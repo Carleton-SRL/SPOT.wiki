@@ -12,14 +12,11 @@ The same _good_ and _bad_ signals are transmitted blindly to all receivers. Ther
 
 ![Emergency stop panel](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/estop_control_panel_annotated.jpg)
 
-The electrical diagram of the emergency stop system is shown in the electrical diagram below
-![Electrical diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg)
-
-![Electrical diagram 2](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram.png)
+The electrical diagram of the emergency stop system is shown in the main electrical diagram (see the [Power Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem) page).
 
 ## Programming the Arduino Pro Mini
 
-The Arduino Pro Mini can be connected to a computer using the TTL-232R-5V FTDI cable, as specified in the [power](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem) system and shown in the image below. In order to program the Arduino Pro Mini, there MUST NOT be a signal applied to the RX/TX lines of the Arduino. In other words, the Arduino cannot be connected to the (powered) RF receiver whilst programming.
+The Arduino Pro Mini can be connected to a computer using the TTL-232R-5V FTDI cable shown in the image below. In order to program the Arduino Pro Mini, there MUST NOT be a signal applied to the RX/TX lines of the Arduino. In other words, the Arduino cannot be connected to the (powered) RF receiver whilst programming.
 
 <img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-ftdi-cable.jpg" width = "400" />
 
@@ -29,9 +26,15 @@ To connect the FTDI cable to the Arduino Pro Mini, line up the green cable with 
 
 <img src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/programming-arduino-connected.jpg" width = "600" />
 
-To program the Arduino, the Arduino IDE is used. The settings for programming BLUE's Arduino Pro Mini are given in the below image. The files to program each of the platform's Arduinos are provided in the [software](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Control%20Panel/Software) folder. In the programming process, the user first specifies the options for the Arduino at hand. For the current configuration of the Arduino Pro Mini and FTDI cable, there are some key steps to the uploading process: (1) In the IDE, press on the checkmark icon to "Verify" the code; (2) On the Arduino Pro Mini, press and hold the RESET button; (3) While still holding the RESET button, press the "Upload" button in the IDE; (4) Immediately as the IDE message box says "Uploading", release the RESET button; (5) Wait for message saying the upload was successful.
+To program the Arduino, the Arduino IDE is used. The files to program each of the platform's Arduinos are provided in the [software](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Control%20Panel/Software) folder. In the programming process, the user first specifies the options for the Arduino at hand in the _Tools_ tab (see below image):
+* Board: Arduino Pro or Pro Mini
+* Processor: ATmega328P (5V, 16MHz)
 
 ![Upload options](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-UploadOptions.png)
+
+For the current configuration of the Arduino Pro Mini and FTDI cable, there are some key steps to the uploading process: (1) In the IDE, press on the checkmark icon to "Verify" the code; (2) On the Arduino Pro Mini, press and hold the RESET button; (3) While still holding the RESET button, press the "Upload" button in the IDE; (4) Immediately as the IDE message box says "Uploading", release the RESET button; (5) Wait for message saying the upload was successful. 
+
+If the upload fails, it is likely that the RX/TX pins are receiving data, or the RESET button was not activated/deactivated properly.
 
 ## Calibrating the Arduino Pro Mini
 
