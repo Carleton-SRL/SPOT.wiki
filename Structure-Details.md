@@ -25,5 +25,5 @@ The body frame $\mathcal{F}_B = \lbrace \vec{\mathcal{B}}_x \ \vec{\mathcal{B}}_
 Male and female docking interfaces can be attached onto the chaser and target platforms, respectively. Rough measurements of the positions of the docking interfaces are provided (in cm) below:
 ![Measurements](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Structure-Measurements.png)
 
-When docked, the chaser and target are oriented as show in the figure below, with relevant (rough) measurements given in cm:
+When docked, the chaser and target are oriented as shown in the figure below, with relevant (rough) measurements given in cm:
 ![Docking](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Structure-Docking.png)
