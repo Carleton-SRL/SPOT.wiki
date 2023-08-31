@@ -3,9 +3,9 @@ This guide is a WIP for setting up the hardware PWM.
 
 ## The Hardware
 
-You need to buy: https://ca.robotshop.com/products/mini-maestro-12-channel-usb-servo-controller-assembled
-The latest Windows drivers are: https://www.pololu.com/docs/0J40/3.a
-The latest firmware is: https://www.pololu.com/docs/0J40/4.f
+* You need to buy: https://ca.robotshop.com/products/mini-maestro-12-channel-usb-servo-controller-assembled
+* The latest Windows drivers are: https://www.pololu.com/docs/0J40/3.a
+* The latest firmware is: https://www.pololu.com/docs/0J40/4.f
 
 ## Photo Documentation
 
