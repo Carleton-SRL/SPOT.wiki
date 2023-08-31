@@ -48,6 +48,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
 * [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
 * [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
+* [Hardware PWM Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-the-Pololu-Mini-Maestro-12-(Hardware-PWM))
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 
