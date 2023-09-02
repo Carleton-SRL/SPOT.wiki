@@ -70,7 +70,15 @@ Having selected the desired hardware, the user can then click on the `Open Initi
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/ce1ef0ea-647f-4b86-a519-d687d468021f)
 
-In this sub-app, you can set the drop, initial, and home states for the three platforms. You can also set the drop states for the arm attachment. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
+In this sub-app, you can set the drop, initial, and home states for the three platforms. These are defined as follows:
+
+* `Drop`: This only applies to simulations, and represents the starting location of the platforms - in other words, where you place them on the table before starting an experiment.
+
+* `Initial`: This is the location that the platforms will try to get to during Phase #2 of an experiment (see below for phase descriptions). Generally you want the initial and drop locations to be pretty close together.
+
+* `Home`: This is the location that the platforms will try to get to during Phase #4 and Phase #5 of the experiment; in other words, once the experiment phase is complete, where are the platforms going to go before shutting down.
+
+You can also set the drop states for the arm attachment. There is no equivalent for the initial and home states for the arm - they are "hardcoded" into the diagram. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d3334a08-1421-41da-97a8-176afce8f495)
 
