@@ -329,6 +329,68 @@ This code does one of two things: if the robotic manipulator is being used, then
 
 This is a [3,8] matrix. The first row represents the approximate forces being applied in the X-direction. The second row represents the same, but for the Y-direction. The last row represents the torques applied by each thruster on the platform COG.
 
+Whichever function is used, the output matrix is passed into a pseudo-inverse sub-system. The inside of this sub-system looks like:
+
+<img width="736" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/a0e6f30f-c0a2-4931-9f3c-9bcf505d4339">
+
+Once the pseudo-inverse has been calculated, it is multiplied by the commanded forces and torque in the body-fixed frame. This calculation results in duty cycle. This duty cycle is passed into the `check_thrust_decay` function, which is:
+
+    function [thrust_decay_factor, count]  = check_thrust_decay(PWMs,thruster_count_threshold)
+    
+    % normalize PWMs
+    if max(PWMs) > 1
+        PWMs = PWMs/max(PWMs);
+    end
+    
+    count = sum(PWMs > thruster_count_threshold);
+    
+    positives_only = max(PWMs,0);
+    sum_of_duty_cycles = sum(positives_only);
+    
+    average_duty_cycle_per_thruster = sum_of_duty_cycles/count;
+    
+    % Look up the thrust decay for this average duty cycle
+    if (average_duty_cycle_per_thruster < 0.3) || (count == 0)
+        thrust_decay_factor = 1;
+    else
+        thrust_decay_factor = max(0.6 - 2*average_duty_cycle_per_thruster + 1, 0.5);   
+    end
+
+This function normalizes the signal such that it falls between 0 and 1, then it ensures that there is no negative signal. A simple decay function is then applied to estimate how much the thrust decreases with as more thrusters are turned on at the same time. Once the 'decayed' thruster forces are obtained, the thrust distribution matrix is recalculated to account for the decay, the pseuo-inverse is taken again, the inverse of H is multiplied by the forces and torques in the body frame, negatives are removed, and the new signal is passed into a function called `ThrusterSat`:
+
+    function ThrustPer_Final  = ThrusterSat(ThrustPer)
+    
+    ValveTime       = 0.007;
+    TControl        = 1/24;
+    ThrustPer_Final = zeros(8,1);
+    
+    if max(ThrustPer) > 1
+        ThrustPer_Sat = ThrustPer/max(ThrustPer);
+    else
+        ThrustPer_Sat = ThrustPer;
+    end
+    
+    for i = 1:8
+        if ThrustPer_Sat(i) > ValveTime/TControl 
+            ThrustPer_Final(i) = ThrustPer_Sat(i);
+        else
+            ThrustPer_Final(i) = 0;
+        end
+    end
+       
+    
+    end
+
+This function exists because there is a minimum time required for the thruster to fully actuate. This time is estimated to be 0.0045 (from trial and error), but this number is only an estimate. This function also includes a parameter called `TControl`; this parameter is the hardware PWM frequency (24Hz) and should only be modified if the frequency of the hardware PWM is modified.
+
+Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final for loop in this function checks to ensure that the commanded duty cycle is greater then the ratio of the valve time and the thruster control (which is 10.8%). Essentially, this means that when a duty cycle below 10.8% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
+
+The new duty cycle is then multiplied by a gain defined in the initializer. Generally this should be set to 1, but if users want to reduce air use quickly they can apply a small gain to limit the maximum duty cycle. This duty cycle is then passed out from the sub-system. The rest of the subsystem reverses the calculations to get a new force estimate (_Sat) which are used only in simulations to better model the real behavior of the platforms.
+
+Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to the hardware code. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one `PWM_Write` function for the entire diagram. For details on the hardware PWM code, refer to the relevant Wiki page.
+
+### Resources
+
 **WIP**
 
 
