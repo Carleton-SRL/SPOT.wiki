@@ -12,6 +12,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details]()
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
+* [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
