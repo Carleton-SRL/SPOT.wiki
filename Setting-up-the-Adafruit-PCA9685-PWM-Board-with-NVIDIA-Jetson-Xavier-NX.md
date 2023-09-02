@@ -38,3 +38,4 @@ Testing communication with the PCA9685 can be done via command line on the NVIDI
 
 <img width="634" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/869ea7e6-fc1a-4b5b-99e5-844711d9b48b">
 
+The board is now ready to be used in the SPOT software! 
