@@ -58,9 +58,11 @@ The next step is to ensure their air bearings have been cleaned (as shown in thi
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/32bf33a6-db12-4c43-be77-6f8d4f149dc9)
 
 8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol can damage the platform panels, so be careful.
-9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for a few seconds (2 should suffice). 
+9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for a few seconds (1-2 should suffice). 
 
-You must also confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One is connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. Once plugged in, you may need to:
+You must also confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One is connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. 
 
-1. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates.
-2. If the Microdriver will go to sleep. When this happens, press the white button briefly until the yellow LED illuminates.
+NOTE: When running an experiment, sometimes the LEDs do not turn on. If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
+
+1. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
+2. Sometimes the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
