@@ -6,4 +6,6 @@ If your experiment worked previously, but today one of the platforms is not stab
 
 It is **highly** recommended that you calibrate the PhaseSpace system every day before you run your experiment for maximum accuracy and precision. However, if you don't calibrate the system for a few weeks it is unlikely to cause significant problems.
 
+_Are the platforms still unstable?_
+
 Sometimes, you might find that the platform PD controllers are oscillating wildly and nothing you are attempting (e.g., calibrations or changing gains) is resolving the problem. In this case, the whole system just needs to be reset: each platform, the main computer, the PhaseSpace computer, and the internet router. And even, sometimes, this doesn't solve the problem either. In that case, go home, and try again tomorrow.
