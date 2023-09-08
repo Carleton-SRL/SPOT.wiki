@@ -50,7 +50,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Robotic Manipulator Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Robotic-Manipulator-Subsystem)
 * [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
 * [Ground Truth System](https://github.com/Carleton-SRCL/SPOT/wiki/Ground-Truth-System)
-* [Control Mixer](https://github.com/Carleton-SRCL/SPOT/wiki/Control-Mixer)
 * [Computer Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/reComputer-J2021-(Jetson-Xavier-NX)-Initial-Setup)
 * [Hardware PWM Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Adafruit-PCA9685-PWM-Board-with-NVIDIA-Jetson-Xavier-NX)
 
