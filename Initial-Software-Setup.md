@@ -2,7 +2,7 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 1. Navigate to the SPOT releases page (https://github.com/Carleton-SRCL/SPOT/releases), and find the latest release. You can click on the hyperlink for the latest release, which will bring you to a Dropbox where you can download the latest stable release:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/28a0afca-37b6-47b8-940b-48a074ca50c6)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/642fb962-c077-4cb1-aed6-bccc56a55f03)
 
 2. Once downloaded, unzip the folder and give it a name - we recommend "FirstNameLastName-SPOT". Place this folder wherever you want - we recommend the Documents folder:
 
