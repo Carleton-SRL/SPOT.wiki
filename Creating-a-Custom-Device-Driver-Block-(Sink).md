@@ -4,7 +4,7 @@ Developing a device driver block falls into two categories:
 * Source blocks, which can read data from the destination hardware for further use in the Simulink diagram;
 * Sink blocks, which can take data from the Simulink diagram and pass it along to the destination hardware;
 
-This guide will cover the development of a sink block, which is also referred to a "digital write" block by MathWorks. To demonstrate this process, we will develop a simple block that will send data to the Raspberry Pi:
+This guide will cover the development of a sink block, which is also referred to a "digital write" block by MathWorks. To demonstrate this process, we will develop a simple block that will send data to the Jetson:
 
 # Driver Folder Structure
 The folder structure for a device driver block contains the following:
@@ -20,7 +20,7 @@ For this example, you can delete the "Source" file.
 
 # Writing Source Code
 
-Next, create a new MATLAB file and write the following code, which will take one Simulink input (of data type double) and will print it to the terminal on the Raspberry Pi:
+Next, create a new MATLAB file and write the following code, which will take one Simulink input (of data type double) and will print it to the terminal on the Jetson:
 
     #include <iostream>
     #include <iomanip>
@@ -238,7 +238,7 @@ Allows you to create different types of constants that you can send to your gene
             end
         end
 
-Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be the function we created that will print a double sent from Simulink to the Pi via the terminal. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
+Contain the most critical functions: **setupImpl**, **stepImpl**, and **releaseImpl**. The first block will contain any functions that should only be run once during the initialization of the diagram. For example, this could be the function that opens a UDP communication port. The second block contains the functions that will be run once every time step. In our case, that will be the function we created that will print a double sent from Simulink to the Jetson via the terminal. The last block contains functions that should only be run once when the Simulink diagram is terminated. For example, this could be a function that closes a UDP communication port. In this example, we will not need any setup or release functions.  To call the function we created, add the following code to the step block:
 
            function stepImpl(obj, u)   %#ok<INUSD>
                if isempty(coder.target)
