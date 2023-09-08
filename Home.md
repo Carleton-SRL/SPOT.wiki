@@ -34,6 +34,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
 * [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
 * [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
+*[Copying Files from Windows to Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-from-Linux-to-Windows)
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
