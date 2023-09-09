@@ -40,7 +40,7 @@ The following code snippet highlights the setup:
 ### Pin Configuration
 The pins are defined in a list called PINS. Here, the pins numbered 7, 12, 13, 15, 16, 18, 22, and 23 are chosen. The specific board numbering mode (GPIO.BOARD) is selected to reference pins by their physical location on the board.
 
-To ensure a smooth operation without warning messages, the script sets GPIO.setwarnings(False). This prevents any warnings from being displayed that might arise if a pin has been previously configured and not cleaned up.
+To ensure a smooth operation without warning messages, the script sets `GPIO.setwarnings(False)`. This prevents any warnings from being displayed that might arise if a pin has been previously configured and not cleaned up.
 
 ### Pin Initialization
 After defining the pins, the script initializes each pin to be an output pin and sets its initial state to low (off). This is achieved through the following loop:
@@ -49,7 +49,7 @@ After defining the pins, the script initializes each pin to be an output pin and
         GPIO.setup(pin, GPIO.OUT)
         GPIO.output(pin, GPIO.LOW)
 
-In this loop, each pin in the PINS list is set as an output using GPIO.setup(pin, GPIO.OUT). Immediately after, its state is set to low with GPIO.output(pin, GPIO.LOW), ensuring that no thruster is activated inadvertently upon script initialization.
+In this loop, each pin in the PINS list is set as an output using `GPIO.setup(pin, GPIO.OUT)`. Immediately after, its state is set to low with `GPIO.output(pin, GPIO.LOW)`, ensuring that no thruster is activated inadvertently upon script initialization.
 
 ## Setting up the UDP Receive Functionality
 
