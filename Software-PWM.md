@@ -141,7 +141,7 @@ The main portion of the script consists of a continuous loop that updates the st
 
 Here's a breakdown of the above segment:
 
-* The script continuously checks the current time and compares it to the`1next_toggle_time` for each pin.
+* The script continuously checks the current time and compares it to the `next_toggle_time` for each pin.
 * If the current time surpasses the next toggle time for a pin, the state of that pin is toggled (from HIGH to LOW or vice versa).
 * The next toggle time for the pin is recalculated based on the corresponding duty cycle and the PWM frequency.
 
