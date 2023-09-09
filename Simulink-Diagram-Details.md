@@ -358,10 +358,10 @@ Once the pseudo-inverse has been calculated, it is multiplied by the commanded f
 
 This function normalizes the signal such that it falls between 0 and 1, then it ensures that there is no negative signal. A simple decay function is then applied to estimate how much the thrust decreases with as more thrusters are turned on at the same time. Once the 'decayed' thruster forces are obtained, the thrust distribution matrix is recalculated to account for the decay, the pseuo-inverse is taken again, the inverse of H is multiplied by the forces and torques in the body frame, negatives are removed, and the new signal is passed into a function called `ThrusterSat`:
 
-    function ThrustPer_Final  = ThrusterSat(ThrustPer)
+    function ThrustPer_Final  = ThrusterSat(ThrustPer, PWMFreq)
     
     ValveTime       = 0.007;
-    TControl        = 1/24;
+    TControl        = 1/PWMFreq;
     ThrustPer_Final = zeros(8,1);
     
     if max(ThrustPer) > 1
@@ -381,13 +381,13 @@ This function normalizes the signal such that it falls between 0 and 1, then it 
     
     end
 
-This function exists because there is a minimum time required for the thruster to fully actuate. This time is estimated to be 0.0045 (from trial and error), but this number is only an estimate. This function also includes a parameter called `TControl`; this parameter is the hardware PWM frequency (24Hz) and should only be modified if the frequency of the hardware PWM is modified.
+This function exists because there is a minimum time required for the thruster to fully actuate. This time is estimated to be 0.007 (from specifications), but this number is only an estimate. This function also includes a parameter called `TControl`; this parameter is the inverse of the software PWM frequency and is defined using a parameter from the initializer.
 
-Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final for loop in this function checks to ensure that the commanded duty cycle is greater then the ratio of the valve time and the thruster control (which is 10.8%). Essentially, this means that when a duty cycle below 10.8% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
+Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final for loop in this function checks to ensure that the commanded duty cycle is greater than the ratio of the valve time and the thruster control (which is 3.5%). Essentially, this means that when a duty cycle below 3.5% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
 
-The new duty cycle is then multiplied by a gain defined in the initializer. Generally this should be set to 1, but if users want to reduce air use quickly they can apply a small gain to limit the maximum duty cycle. This duty cycle is then passed out from the sub-system. The rest of the subsystem reverses the calculations to get a new force estimate (_Sat) which are used only in simulations to better model the real behavior of the platforms.
+The rest of the subsystem reverses the calculations to get a new force estimate (_Sat) which are used only in simulations to better model the real behavior of the platforms.
 
-Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to the hardware code. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one `PWM_Write` function for the entire diagram. For details on the hardware PWM code, refer to the relevant Wiki page.
+Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to a UDP block. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one UDP block for the entire diagram. For details on the software PWM code, refer to the relevant [Wiki page](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM).
 
 ### Resources
 
