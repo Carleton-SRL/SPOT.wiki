@@ -117,3 +117,30 @@ To ensure the script can handle external termination requests, a signal handler 
 ### Timestamps and Pin States
 * `next_toggle_time`: A list initialized with zeros that will be used to store timestamps or durations for when each pin (thruster) should change its state next.
 * `pin_states`: This list, initialized with all values set to GPIO.LOW, represents the current state (on or off) of each pin (thruster).
+
+## Main Script Execution
+
+The main portion of the script consists of a continuous loop that updates the state of the thrusters based on the received duty cycles, listens for incoming data, and manages safe script termination.
+
+### Continuous Thruster Control
+
+    try:
+        while True:
+            current_time = time.time()
+
+            for i, pin in enumerate(PINS):
+                if current_time >= next_toggle_time[i]:
+                    if pin_states[i] == GPIO.LOW:
+                        pin_states[i] = GPIO.HIGH
+                        next_toggle_time[i] = current_time + (duty_cycles[i] / 100) * (1 / pwm_frequency)
+                    else:
+                        pin_states[i] = GPIO.LOW
+                        next_toggle_time[i] = current_time + (1 - duty_cycles[i] / 100) * (1 / pwm_frequency)
+                    
+                    GPIO.output(pin, pin_states[i])
+
+Here's a breakdown of the above segment:
+
+* The script continuously checks the current time and compares it to the`1next_toggle_time` for each pin.
+* If the current time surpasses the next toggle time for a pin, the state of that pin is toggled (from HIGH to LOW or vice versa).
+* The next toggle time for the pin is recalculated based on the corresponding duty cycle and the PWM frequency.
