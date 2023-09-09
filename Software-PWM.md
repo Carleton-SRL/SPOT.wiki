@@ -144,3 +144,57 @@ Here's a breakdown of the above segment:
 * The script continuously checks the current time and compares it to the`1next_toggle_time` for each pin.
 * If the current time surpasses the next toggle time for a pin, the state of that pin is toggled (from HIGH to LOW or vice versa).
 * The next toggle time for the pin is recalculated based on the corresponding duty cycle and the PWM frequency.
+
+### UDP Data Reception and Processing
+
+    # Check for new data
+    try:
+        more_data, client_address = server_socket.recvfrom(NUM_DOUBLES * 8 - len(data))
+        if more_data:
+            data += more_data
+        if len(data) == NUM_DOUBLES * 8:
+            doubles = struct.unpack('d' * NUM_DOUBLES, data)
+            if int(doubles[0]) == SAFETY_BIT:
+                pwm_frequency = doubles[1]
+                duty_cycles = doubles[2:10]
+            data = b''
+    except BlockingIOError:
+        pass
+
+* The script listens for incoming data using the UDP socket.
+* If new data is received, it is appended to the current data.
+* Once a full packet (determined by `NUM_DOUBLES * 8`) is received, the data is unpacked into double precision numbers.
+* The first number is checked against the `SAFETY_BIT` to validate the data.
+* If the data is valid, the PWM frequency and duty cycles for the thrusters are updated.
+
+### Safe Termination
+
+    except KeyboardInterrupt:
+        GPIO.output(PINS[0], GPIO.LOW)
+        GPIO.output(PINS[1], GPIO.LOW)
+        GPIO.output(PINS[2], GPIO.LOW)
+        GPIO.output(PINS[3], GPIO.LOW)
+        GPIO.output(PINS[4], GPIO.LOW)
+        GPIO.output(PINS[5], GPIO.LOW)
+        GPIO.output(PINS[6], GPIO.LOW)
+        GPIO.output(PINS[7], GPIO.LOW)
+        GPIO.cleanup()
+        server_socket.close()
+        print("\nExiting...")
+
+    finally:
+        GPIO.output(PINS[0], GPIO.LOW)
+        GPIO.output(PINS[1], GPIO.LOW)
+        GPIO.output(PINS[2], GPIO.LOW)
+        GPIO.output(PINS[3], GPIO.LOW)
+        GPIO.output(PINS[4], GPIO.LOW)
+        GPIO.output(PINS[5], GPIO.LOW)
+        GPIO.output(PINS[6], GPIO.LOW)
+        GPIO.output(PINS[7], GPIO.LOW)
+        GPIO.cleanup()
+        server_socket.close()
+
+* If a KeyboardInterrupt (like Ctrl+C) or a termination signal is received, the script gracefully shuts down all thrusters by setting their states to LOW.
+* The GPIO pins are cleaned up to ensure they're returned to a safe state.
+* The UDP server socket is closed.
+* The `finally` block ensures that even if there's an exception or unexpected termination, the cleanup code is executed to guarantee safety.
