@@ -1,4 +1,4 @@
-## Overview
+# Overview
 This Wiki entry will cover the Python script that is currently (as of RC.4) being used to control the thrusters on all three platforms. The script is broken into distinct components:
 
 * Importing the requisite libraries.
@@ -8,7 +8,7 @@ This Wiki entry will cover the Python script that is currently (as of RC.4) bein
 * Receiving and converting the desired duty cycle into a PWM signal at the desired frequency.
 * Shutting down the GPIOs and UDP when the script is terminated or when it fails due to an error.
 
-### Importing Libraries
+## Importing Libraries
 The Python script relies on the use of either the Jetson.GPIO or RPi.GPIO libraries (for our purposes they are equivalent). The import section of the code is as follows:
 
     import Jetson.GPIO as GPIO
@@ -24,6 +24,12 @@ The various libraries provide the following functionalities:
 * `struct`: This library is used for packing and unpacking binary data.
 * `signal`: This library is to handle signals (i.e. what to do when the code completes or fails).
 
+## Setting up the GPIO Pins
+
+Once the necessary libraries are imported, the script defines which pins will be used to control the thrusters. In this script, 8 pins are specified for this purpose.
+
+The following code snippet highlights the setup:
+
     # Define the 8 pins you want to use.
     PINS = [7, 12, 13, 15, 16, 18, 22, 23]
 
@@ -31,9 +37,25 @@ The various libraries provide the following functionalities:
     GPIO.setmode(GPIO.BOARD)
     GPIO.setwarnings(False)
 
+### Pin Configuration
+The pins are defined in a list called PINS. Here, the pins numbered 7, 12, 13, 15, 16, 18, 22, and 23 are chosen. The specific board numbering mode (GPIO.BOARD) is selected to reference pins by their physical location on the board.
+
+To ensure a smooth operation without warning messages, the script sets GPIO.setwarnings(False). This prevents any warnings from being displayed that might arise if a pin has been previously configured and not cleaned up.
+
+### Pin Initialization
+After defining the pins, the script initializes each pin to be an output pin and sets its initial state to low (off). This is achieved through the following loop:
+
     for pin in PINS:
         GPIO.setup(pin, GPIO.OUT)
         GPIO.output(pin, GPIO.LOW)
+
+In this loop, each pin in the PINS list is set as an output using GPIO.setup(pin, GPIO.OUT). Immediately after, its state is set to low with GPIO.output(pin, GPIO.LOW), ensuring that no thruster is activated inadvertently upon script initialization.
+
+## Setting up the UDP Receive Functionality
+
+To receive control signals for the thrusters, the script employs the User Datagram Protocol (UDP). UDP is a connectionless protocol, making it suitable for real-time applications where speed is crucial.
+
+Below is the code snippet that sets up the UDP server:
 
     # UDP setup
     IP_ADDRESS = '127.0.0.1'
@@ -46,6 +68,23 @@ The various libraries provide the following functionalities:
     server_socket.bind(server_address)
     server_socket.setblocking(0)
 
+### UDP Configuration
+* `IP_ADDRESS`: This specifies the IP address where the server should listen for incoming data. The address '127.0.0.1' is the loopback address, which means the server is listening for data sent from the same device.
+* `PORT`: The port number 48291 is where the server listens for incoming packets.
+* `NUM_DOUBLES`: This variable specifies the number of double values expected in the incoming data. In this context, it's set to 10.
+
+### Socket Initialization
+* Socket Creation: The script first creates a new UDP socket using `socket.socket(socket.AF_INET, socket.SOCK_DGRAM)`. Here, `socket.AF_INET` specifies the use of IPv4, and `socket.SOCK_DGRAM` indicates the use of UDP.
+* Socket Options: The `setsockopt` method is used to modify the socket's behavior. In this case, `socket.SOL_SOCKET` and `socket.SO_REUSEADDR` are used to allow the reuse of the socket address. This is particularly useful to prevent the "Address already in use" error if the script is restarted quickly.
+* Binding the Socket: The bind method binds the socket to the specified IP address and port. In this case, it binds to the loopback address and port 48291.
+* Non-blocking Mode: Lastly, `server_socket.setblocking(0)` sets the socket to non-blocking mode. This means the script won't get stuck waiting for data; instead, it will raise an exception if no data is available, allowing for more responsive behavior.
+
+## Initializing Parameters and Handling Signals
+
+To ensure smooth and safe operation, this script initializes key parameters for thruster control and incorporates a mechanism to handle termination signals gracefully.
+
+Here is the pertinent code:
+
     data = b''
 
     def signal_handler(sig, frame):
@@ -55,11 +94,29 @@ The various libraries provide the following functionalities:
 
     SAFETY_BIT = 568471
     duty_cycles = [0] * len(PINS)
-    pwm_frequency = 50  # Default to 50Hz
+    pwm_frequency = 5  # Default to 5Hz
 
     # Initialize timestamps and states for each pin
     next_toggle_time = [0] * len(PINS)
     pin_states = [GPIO.LOW] * len(PINS)
+
+### Data Initialization
+* `data`: This variable is initialized to an empty bytes object (b''). It's used to store incoming UDP data.
+
+### Signal Handling
+To ensure the script can handle external termination requests, a signal handler is set up:
+
+* `signal_handler`: This function raises a KeyboardInterrupt exception when called. Its purpose is to allow the script to perform any necessary cleanup actions before exiting.
+* `signal.signal(signal.SIGTERM, signal_handler)`: This line sets the `signal_handler` function to be called when the script receives a termination signal (SIGTERM), such as from a kill command.
+
+### Thruster Parameters
+* `SAFETY_BIT`: This constant, set to 568471, serves as a verification value in incoming data to ensure that control signals are legitimate. So if the software fails and the script continues, it should recognize that it is no longer receiving good data and should not accept new duty cycle values.
+* `duty_cycles`: An initialized list of zeros, with a length equal to the number of pins (thrusters). This list will store the duty cycle values for each thruster.
+* `pwm_frequency`: The frequency for Pulse Width Modulation (PWM) is set to a default value of 5Hz. This is good for the relatively long time it takes for the thruster valves to open.
+
+### Timestamps and Pin States
+* `next_toggle_time`: A list initialized with zeros that will be used to store timestamps or durations for when each pin (thruster) should change its state next.
+* `pin_states`: This list, initialized with all values set to GPIO.LOW, represents the current state (on or off) of each pin (thruster).
 
     try:
         while True:
@@ -114,33 +171,3 @@ The various libraries provide the following functionalities:
         GPIO.output(PINS[7],GPIO.LOW)
         GPIO.cleanup()
         server_socket.close()
-
-
-Key Components:
-RPi.GPIO: A library to control the Raspberry Pi's GPIO pins.
-socket: A library to handle network communication.
-struct: A library used for packing and unpacking binary data.
-signal: A library to handle signals.
-Details:
-GPIO Setup:
-The GPIO pins defined in the PINS list are initialized for output.
-All pins are set to a LOW state initially.
-UDP Setup:
-The UDP server is set up on IP address 127.0.0.1 and port 48291.
-The server is configured to reuse the same address and set to non-blocking mode.
-Signal Handling:
-A signal handler is set up to catch the termination signal (SIGTERM). This ensures a safe cleanup in case the script is terminated externally.
-Main Loop:
-The script continuously checks the current time and compares it to the next toggle time for each GPIO pin.
-Depending on the duty cycle, it toggles the GPIO pin's state.
-The script listens for incoming UDP packets. When a packet is received, it checks for a safety bit to ensure the data's validity. If the safety bit matches, the script updates the PWM frequency and duty cycles for the pins.
-Cleanup:
-On receiving a keyboard interrupt (Ctrl+C), or at the end of the script execution, all GPIO pins are set to a LOW state, and the GPIO library and server socket are cleaned up.
-Usage:
-This script can be run on a Raspberry Pi to set up a UDP server that listens for commands to control the GPIO pins. External devices or software can send UDP packets with the appropriate structure to control the state of the GPIO pins and set PWM frequencies and duty cycles.
-
-Note: Before deploying this script in a production environment, consider adding error handling and validation mechanisms to ensure the safety and reliability of the system.
-
-
-
-
