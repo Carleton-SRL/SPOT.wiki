@@ -13,6 +13,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Graphical User Interface Details]()
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
+* [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
 
 ## General Information
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
