@@ -26,7 +26,7 @@ To set a pin LOW:
 
 `echo 0 > /sys/class/gpio/gpio428/value`
 
-## Checking with Pins are Active
+## Checking which Pins are Active
 
 `ls /sys/class/gpio/`
 
