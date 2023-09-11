@@ -213,11 +213,17 @@ The dynamics for BLACK and BLUE are identical, with the only difference being th
 
 Similar to the RED dynamics, there are forces and torques being sent into a MATLAB functions simply called `Dynamics Model`. Inside the dynamics model is the following code:
 
-    function xdot  = DynamicsModel(x, InertiaS, CoriolisS, u, Gamma1, Gamma2, Gamma3, Gamma5, Gamma4, Gamma6)
+    function xdot  = DynamicsModel(x, InertiaS, CoriolisS, u,...
+        Gamma1_sh, Gamma2_sh, Gamma3_sh, Gamma5_sh, Gamma4_sh, Gamma6_sh,...
+        Gamma1_el, Gamma2_el, Gamma3_el, Gamma5_el, Gamma4_el, Gamma6_el,...
+        Gamma1_wr, Gamma2_wr, Gamma3_wr, Gamma5_wr, Gamma4_wr, Gamma6_wr)
     
-        fqdot1 = Gamma1*(tanh(Gamma2*x(10)) - tanh(Gamma3*x(10))) + Gamma4*tanh(Gamma5*x(10)) + Gamma6*x(10);
-        fqdot2 = Gamma1*(tanh(Gamma2*x(11)) - tanh(Gamma3*x(11))) + Gamma4*tanh(Gamma5*x(11)) + Gamma6*x(11);
-        fqdot3 = Gamma1*(tanh(Gamma2*x(12)) - tanh(Gamma3*x(12))) + Gamma4*tanh(Gamma5*x(12)) + Gamma6*x(12);
+    
+        fqdot1 = Gamma1_sh*(tanh(Gamma2_sh*x(10)) - tanh(Gamma3_sh*x(10))) + Gamma4_sh*tanh(Gamma5_sh*x(10)) + Gamma6_sh*x(10);
+    
+        fqdot2 = Gamma1_el*(tanh(Gamma2_el*x(11)) - tanh(Gamma3_el*x(11))) + Gamma4_el*tanh(Gamma5_el*x(11)) + Gamma6_el*x(11);
+    
+        fqdot3 = Gamma1_wr*(tanh(Gamma2_wr*x(12)) - tanh(Gamma3_wr*x(12))) + Gamma4_wr*tanh(Gamma5_wr*x(12)) + Gamma6_wr*x(12);
         
         q_ddot = pinv(InertiaS)*(u - CoriolisS*x(7:12) - [0;0;0;fqdot1;fqdot2;fqdot3]);
         
@@ -226,7 +232,7 @@ Similar to the RED dynamics, there are forces and torques being sent into a MATL
                
     end
 
-This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf).
+This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf). The `Gamma` parameters were experimentally determined. 
 
 ### Hardware Interfaces
 
@@ -272,7 +278,7 @@ The demux for BLACK and BLUE are the same as for RED, except that they only have
 
 Going back to the top level of the diagram one last time, we can open up the `Thruster Control Code`. This code controls the control mixer for the platforms.
 
-<img width="522" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5bc81a6a-8569-4a04-8447-6ed96db71e15">
+<img width="855" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4f7023d4-cb1a-43a9-a0a8-364d4c9489f8">
 
 The If-Statement blocks in this section of code check if a simulation is running (in which case everything is executed), or if an experiment is running (in which case only the code for RED, BLACK, or BLUE is executed - depending on which platform the code is running on). The logic inside the If-Action blocks is a bit different for RED, so we will use it as the primary example. Clicking into the `Change Red Behavior` subsystem, we see the following logic:
 
@@ -356,7 +362,7 @@ Once the pseudo-inverse has been calculated, it is multiplied by the commanded f
         thrust_decay_factor = max(0.6 - 2*average_duty_cycle_per_thruster + 1, 0.5);   
     end
 
-This function normalizes the signal such that it falls between 0 and 1, then it ensures that there is no negative signal. A simple decay function is then applied to estimate how much the thrust decreases with as more thrusters are turned on at the same time. Once the 'decayed' thruster forces are obtained, the thrust distribution matrix is recalculated to account for the decay, the pseuo-inverse is taken again, the inverse of H is multiplied by the forces and torques in the body frame, negatives are removed, and the new signal is passed into a function called `ThrusterSat`:
+This function normalizes the signal such that it falls between 0 and 1, then it ensures that there is no negative signal. A simple decay function is then applied to estimate how much the thrust decreases as more thrusters are turned on at the same time. Once the 'decayed' thruster forces are obtained, the thrust distribution matrix is recalculated to account for the decay, the pseuo-inverse is taken again, the inverse of H is multiplied by the forces and torques in the body frame, negatives are removed, and the new signal is passed into a function called `ThrusterSat`:
 
     function ThrustPer_Final  = ThrusterSat(ThrustPer, PWMFreq)
     
@@ -383,9 +389,9 @@ This function normalizes the signal such that it falls between 0 and 1, then it 
 
 This function exists because there is a minimum time required for the thruster to fully actuate. This time is estimated to be 0.007 (from specifications), but this number is only an estimate. This function also includes a parameter called `TControl`; this parameter is the inverse of the software PWM frequency and is defined using a parameter from the initializer.
 
-Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final for loop in this function checks to ensure that the commanded duty cycle is greater than the ratio of the valve time and the thruster control (which is 3.5%). Essentially, this means that when a duty cycle below 3.5% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
+Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final `for` loop in this function checks to ensure that the commanded duty cycle is greater than the ratio of the valve time and the thruster control (which is 3.5%). Essentially, this means that when a duty cycle below 3.5% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
 
-The rest of the subsystem reverses the calculations to get a new force estimate (_Sat) which are used only in simulations to better model the real behavior of the platforms.
+The rest of the subsystem reverses the calculations to get a new force estimate (for example, `RED_Fx_Sat`) which are only used in simulations to better model the real behavior of the platforms.
 
 Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to a UDP block. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one UDP block for the entire diagram. For details on the software PWM code, refer to the relevant [Wiki page](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM).
 
