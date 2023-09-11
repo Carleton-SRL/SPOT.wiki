@@ -158,7 +158,7 @@ Adding new data is as simple as expanding the mux block which is writing to the 
 
 ### Plant Dynamics
 
-The `Plant Dynamics` section of the diagram contains the dynamics models for the platforms. As of SPOT 4.0.0-RC.1 the dynamics do not include Hill's equations - this may change for future versions. Users will note that this section of code is only executed if the `isSim` variable is equal to 1 - thus the code is not run when a experiment is being performed. This variable is set automatically by the GUI.
+The `Plant Dynamics` section of the diagram contains the dynamics models for the platforms. As of SPOT 4.0.0-RC.4 the dynamics do not include Hill's equations - this may change for future versions. Users will note that this section of code is only executed if the `isSim` variable is equal to 1 - thus the code is not run when a experiment is being performed. This variable is set automatically by the GUI.
 
 <img width="578" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ef728a66-97bb-4e62-bef3-b8d9dcfd69fb">
 
@@ -397,8 +397,56 @@ Going back up to the `Thruster Control Code`, the output of the If-Action subsys
 
 ### Resources
 
-**WIP**
+Navigating back to the root of the template, we can now dig into the final section of the diagram: `Resources`.
 
+<img width="522" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/acd78280-b70e-473e-a0a0-b1c6e8c403ce">
+
+This section of the template contains 4 sub-systems:
+
+* `Platform Identification`: This is a Device Driver which identifies which of the three platforms the code is currently running on.
+* `Check Connection`: This contains a UDP Send block which sends a `1` to to a specific port. See the `PhaseSpace Camera Code` for details on what this does.
+* `Simulation Status`: This contains a single Memory Store block for the `isSim` parameter.
+* `Send Data to TX2`: This contains a UDP Send block which sends the positions and velocities of all three platforms to the NVIDIA Jetson TX2.
+
+The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems are all self-explanatory, so let's focus on the `Platform Identification`. Navigating into this subsystem, users will see the an If-Action block that only runs in experiments. Navigating into this action subsystem, users will find a single device driver labelled `IdentifyPlatform`. The source code for this driver can be located [here](), but for completeness here is the code:
+
+    #include <iostream>
+    #include <unistd.h>
+    #include <cstring>
+    
+    #include "resource_headers.h"
+    
+    int getComputerIdentifier(const char* hostname) {
+        if (std::strcmp(hostname, "spot-red") == 0) {
+            return 1;
+        } else if (std::strcmp(hostname, "spot-black") == 0) {
+            return 2;
+        } else if (std::strcmp(hostname, "spot-blue") == 0) {
+            return 3;
+        } else {
+            return 0;  // No match found
+        }
+    }
+    
+    int WhoAmI() {
+        char hostname[256];
+        if (gethostname(hostname, sizeof(hostname)) == 0) {
+            int identifier = getComputerIdentifier(hostname);
+            return identifier;
+        } else {
+            std::cerr << "Failed to get the hostname." << std::endl;
+            return 1;
+        }
+    
+        return 0;
+    }
+
+
+In essence, this code retrieves the hostname of the computer that the code is running on. It compares the retrieved hostname with these specific strings: "spot-red", "spot-black", and "spot-blue", and returns corresponding integer identifiers.
+
+This is accomplished using use functions. First, the `getComputerIdentifier()` function takes the retrieved hostname as an input and compares it with the specified strings using `std::strcmp()`. If a match is found, the function returns the corresponding identifier (1 for "spot-red", 2 for "spot-black", and 3 for "spot-blue"). If there is no match, the function returns 0 as the default value. 
+
+In the `whoAmI()` function, the code retrieves the hostname using `gethostname()` and calls `getComputerIdentifier()` to obtain the identifier based on the matched hostname. The identifier is returned as an integer and is used in identifying the active platform.
 
 
 
