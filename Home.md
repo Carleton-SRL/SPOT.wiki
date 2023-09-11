@@ -8,9 +8,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
 * [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 
-## Advanced Software Guides (WIP)
+## Advanced Software Guides
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
-* [Graphical User Interface Details]()
+* [Graphical User Interface Details (WIP)]() 
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
 * [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
