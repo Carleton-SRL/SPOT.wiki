@@ -12,7 +12,7 @@ The microdrivers are assigned to each platform through software. The ID numbers 
 
 Any Microdriver can be used for any platform, as long as its ID is set to the correct one for that platform. To set the ID of any Microdriver, follow the steps listed below:
 
-1. Open the PhaseSpace Configuration Manager at 192.168.0.109.
+1. Open the PhaseSpace Configuration Manager at 198.168.1.109.
 
 2. Login - user: admin, password: phasespace.
 
