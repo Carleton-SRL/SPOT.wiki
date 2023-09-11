@@ -408,7 +408,7 @@ This section of the template contains 4 sub-systems:
 * `Simulation Status`: This contains a single Memory Store block for the `isSim` parameter.
 * `Send Data to TX2`: This contains a UDP Send block which sends the positions and velocities of all three platforms to the NVIDIA Jetson TX2.
 
-The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems are all self-explanatory, so let's focus on the `Platform Identification`. Navigating into this subsystem, users will see the an If-Action block that only runs in experiments. Navigating into this action subsystem, users will find a single device driver labelled `IdentifyPlatform`. The source code for this driver can be located [here](), but for completeness here is the code:
+The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems are all self-explanatory, so let's focus on the `Platform Identification`. Navigating into this subsystem, users will see the an If-Action block that only runs in experiments. Navigating into this action subsystem, users will find a single device driver labelled `IdentifyPlatform`. The source code for this driver can be located [here](https://github.com/Carleton-SRCL/SPOT/tree/main/Custom_Library/Resources/IdentifyPlatform), but for completeness here is the code:
 
     #include <iostream>
     #include <unistd.h>
