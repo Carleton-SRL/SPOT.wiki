@@ -12,7 +12,7 @@ To create a new project, run the [Setup_Experiment.m](https://github.com/Carleto
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/3338fc45-8023-4ab8-b947-208edf4014c3)
 
-Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is empty to start, and simply runs the main GUI. You can add any additional variables for your unique simulations in this script:
+Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is mostly empty to start, and simply runs the main GUI - though it does also initialize some parameters for the robotic arm. You can add any additional variables for your unique simulations in this script:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/5c9ccace-6795-4357-8290-0fe4112dfeab)
 
