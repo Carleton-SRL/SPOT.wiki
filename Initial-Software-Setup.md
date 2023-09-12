@@ -12,7 +12,7 @@ Once you follow the link, you'll need to click on the **Download** button as sho
 
 <img width="516" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/be0f45a4-3e52-4e94-ae27-ac98e2fbad6b">
 
-Inside the extracted folder, you'll see another folder called `SPOT`. This is the main working folder, and you'll want to copy and pasted this into whatever directory you want - we recommend the `Documents` directory. Once pasted, rename the SPOT folder and give it a unique name - we recommend "FirstNameLastName-SPOT". 
+Inside the extracted folder, you'll see another folder called `SPOT`. This is the main working folder, and you'll want to copy and paste this into whatever directory you want - we recommend the `Documents` directory. Once pasted, rename the SPOT folder and give it a unique name - we recommend "FirstNameLastName-SPOT". 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/50d60a89-f316-4063-80e6-50659efa4c0f)
 
