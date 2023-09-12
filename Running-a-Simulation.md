@@ -12,9 +12,84 @@ To create a new project, run the [Setup_Experiment.m](https://github.com/Carleto
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/3338fc45-8023-4ab8-b947-208edf4014c3)
 
-Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is mostly empty to start, and simply runs the main GUI - though it does also initialize some parameters for the robotic arm. You can add any additional variables for your unique simulations in this script:
+Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is mostly empty to start, and simply runs the main GUI - though it does also initialize some parameters for the robotic arm. You can add any additional variables for your unique simulations in this script. The default code is shown below:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/5c9ccace-6795-4357-8290-0fe4112dfeab)
+    % The following script is the initializer for SPOT 4.0; in this script,
+    % users define all initials parameters and/or constants required for
+    % simulation and experiment.
+    
+    clear;
+    clc;
+    close all force;
+    
+    warning('off','all')
+    
+    %% Start the graphical user interface:
+    
+    run('GUI_v4_0_Main');
+    
+    %% Place any custom variables or overwriting variables in this section
+    
+    % As an example, here are the control parameters for the manipulator.
+    
+    % Set torque limits on joints
+    
+    Tz_lim_sharm                   = .1; % Shoulder Joint [Nm]
+    
+    Tz_lim_elarm                   = .1; % Elbow Joint [Nm]
+    
+    Tz_lim_wrarm                   = .1; % Wrist Joint [Nm]
+    
+    % Transpose Jacobian controller gains:
+    
+    Kp = [0.08 0 0
+          0    0.08 0
+          0    0    0.002];
+    Kv = [0.05 0 0
+          0    0.05 0
+          0    0    0.005];
+    
+    % Initialize the PID gains for the ARM:
+    
+    Kp_sharm                       = 1.5;
+    Kd_sharm                       = 1.0;
+    
+    Kp_elarm                       = 1.2;
+    Kd_elarm                       = 0.8;
+    
+    Kp_wrarm                       = 2;
+    Kd_wrarm                       = 0.6;
+    
+    
+    % Define the model properties for the joint friction:
+    % Based on https://ieeexplore.ieee.org/document/1511048
+    
+    %Shoulder
+    Gamma1_sh = 0.005; 
+    Gamma2_sh = 5;
+    Gamma3_sh = 40;
+    Gamma4_sh = 0.015; 
+    Gamma5_sh = 800; 
+    Gamma6_sh = 0.005;
+    
+    %Elbow
+    Gamma1_el = 0.12; 
+    Gamma2_el = 5;
+    Gamma3_el = 10;
+    Gamma4_el = 0.039; 
+    Gamma5_el = 800;
+    Gamma6_el = 0.000001;
+    
+    %Wrist
+    Gamma1_wr = 0.025;
+    Gamma2_wr = 5;
+    Gamma3_wr = 40;
+    Gamma4_wr = 0.029;
+    Gamma5_wr = 800; 
+    Gamma6_wr = 0.02;
+    
+    % Set the PWM frequency
+    PWMFreq = 5; %[Hz]
 
 Run the script, and the SPOT GUI should open.
 
