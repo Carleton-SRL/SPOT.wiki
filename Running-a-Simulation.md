@@ -93,7 +93,7 @@ Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_
 
 Run the script, and the SPOT GUI should open.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/540e2ee0-a7c7-4c52-9dce-cc5a4c881843)
+<img width="597" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/cad45601-8dd9-41f1-b362-a4da1d8235af">
 
 ## Graphical User Interface Details
 
