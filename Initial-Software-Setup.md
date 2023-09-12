@@ -21,7 +21,7 @@ If you prefer to create a fork and work from GitHub (which can make version cont
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 
-If you are going through a first time setup on your own personal computer, please follow the steps below. If you are using the lab computer, then MATLAB should already be installed with the right software and you can skip to step 6.
+If you are going through a first time setup on your own personal computer, please follow the steps below. If you are using the lab computer, then MATLAB should already be installed with the right software and you can skip the rest of this guide.
 
 3. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/).
 
@@ -31,7 +31,7 @@ If you are going through a first time setup on your own personal computer, pleas
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/b4e68dd3-0dff-48ac-bc92-a8f8c010840d)
 
-6. If MATLAB and the required add-on have been installed, you can setup the custom Simulink library.
+6. If MATLAB and the required add-on have been installed, you can setup the custom Simulink library. This step is **only required if you are using a personal computer - do not do it on the lab computer**.
 
 * In MATLAB, navigate to your personal branch of the SPOT repository.
 * Right click on Custom_Library and select "Add to Path" and "Selected Folders and Subfolders".
