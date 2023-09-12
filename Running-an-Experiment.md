@@ -66,7 +66,7 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 * Start floating after 10 seconds (Phase #0);
 * Hold a float for 5 seconds (Phase #1);
-* Navigate to their initial positions over a period of 20 seconds (Phase #2);
+* Navigate to their initial positions over a period of 30 seconds (Phase #2);
 * RED \& BLUE will track a circle around the center point of the table while BLACK spins in the center at a constant rate, all over 170 seconds (Phase #3);
 * Go to the home position over a period of 30 seconds (Phase #4);
 * Hold the home position for a period of 20 seconds (Phase #5);
