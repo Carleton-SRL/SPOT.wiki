@@ -6,7 +6,7 @@ Assuming you have successfully completed the [initial software setup](https://gi
 
 To get started, open up an instance of MATLAB 2023a and navigate to your SPOT working folder. It should look something like this:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/37714896-9053-4b44-b263-6d95840d911c)
+<img width="330" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4ff3f77e-fc46-4780-8496-9b1b2080c6d0">
 
 To create a new project, run the [Setup_Experiment.m](https://github.com/Carleton-SRCL/SPOT/blob/main/Setup_Experiment.m) script. This will open a prompt in which you can enter the name of your project (**SPACES ARE NOT ALLOWED IN THE NAME**). For this case, we will call the project "GitHubDemonstration".
 
