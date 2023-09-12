@@ -182,7 +182,7 @@ The current gains are somewhat tuned for 100 Hz experiments and a thruster PWM f
 
 Moving on to the `Setup & Run Simulations` tab, users can now run a simulation before they conduct any experiments. Here is an overview of the tab options:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/179b5e27-abbe-4b10-9eb3-28772a12cafe)
+<img width="592" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4f33b0bd-4336-489e-8208-1cda830ed7ad">
 
 There are two panels in this tab: Simulation Settings and Run Simulation. In the Simulation settings panel, users can change the solver type and the solver name. Fixed-step and variable-step are both supported - however, when running an experiment the solver type is automatically forced to fixed-step and the solver name is forced to be ode4. If you are running a variable-step simulation, you can change the basic performance settings in this tab. This panel also contains the option to add noise to the position states of the platforms. The last option is the ability to generate an animation of your simulation. This option will be unavailable until the user has run a simulation. Once a simulation has been performed, just check this box before pressing `Play Animation` to save a video of your simulation (while saving an animation, users cannot pause or stop the animation).
 
