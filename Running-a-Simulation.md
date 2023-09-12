@@ -107,7 +107,7 @@ From the GUI, you can see and change **most** variables necessary for simulation
 
 There are also two toolbar options in the GUI, `File`, and `Tools`. At the moment, the `File` menu contains the following options:
 
-<img width="797" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/d2927c5b-9e9a-425b-82ff-df099fc0623f">
+[<img width="797" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/d2927c5b-9e9a-425b-82ff-df099fc0623f">](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
 
 The functionality of these options are as follows:
 
