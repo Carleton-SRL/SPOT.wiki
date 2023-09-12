@@ -1,5 +1,5 @@
 # Overview
-This Wiki entry will cover the Python script that is currently (as of RC.4) being used to control the thrusters on all three platforms. The script is broken into distinct components:
+This Wiki entry will cover the Python script that is currently (as of [SPOT 4.0.0-RC.4](https://github.com/Carleton-SRCL/SPOT/releases/tag/4.0.0-RC.4)) being used to control the thrusters on all three platforms. The script is broken into distinct components:
 
 * Importing the requisite libraries.
 * Setting up the GPIO pins.
