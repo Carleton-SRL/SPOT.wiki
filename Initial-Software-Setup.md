@@ -1,10 +1,18 @@
-The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
+The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. **The software will only work on MATLAB 2023a**. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
 
 1. Navigate to the SPOT releases page (https://github.com/Carleton-SRCL/SPOT/releases), and find the latest release. You can click on the hyperlink locating on the release page to navigate to a Dropbox link, where you can download the latest stable release:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/642fb962-c077-4cb1-aed6-bccc56a55f03)
 
-2. Once downloaded, unzip the folder and give it a name - we recommend "FirstNameLastName-SPOT". Place this folder wherever you want - we recommend the Documents folder:
+Once you follow the link, you'll need to click on the **Download** button as shown:
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2b835160-8949-4a0f-be6a-9883bfefcc92)
+
+2. Once downloaded, unzip the folder:
+
+<img width="516" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/be0f45a4-3e52-4e94-ae27-ac98e2fbad6b">
+
+Inside the extracted folder, you'll see another folder called `SPOT`. This is the main working folder, and you'll want to copy and pasted this into whatever directory you want - we recommend the `Documents` directory. Once pasted, rename the SPOT folder and give it a unique name - we recommend "FirstNameLastName-SPOT". 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/50d60a89-f316-4063-80e6-50659efa4c0f)
 
