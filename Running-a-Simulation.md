@@ -129,7 +129,7 @@ Under the `Tools` menu there is only one options right now, which is `Add Path t
 
 The first tab contains various options that users need to set up for any simulations or experiments. Users start by loading in the Simulink diagram that they want to run by selecting it from the dropdown menu:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2884059b-fc53-45ee-ab38-fd3d42a27622)
+<img width="597" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/df61d761-4953-4435-9abc-cc6777ea1cea">
 
 Just selecting the diagram will load it into memory and will open the diagram. Once the diagram has been selected and loaded, the next step is to confirm that the mass properties are correct. This can be done by clicking on the `Open Mass Properties App`. This will open the sub-app for setting up the mass properties:
 
@@ -157,11 +157,9 @@ You can also set the drop states for the arm attachment. There is no equivalent 
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d3334a08-1421-41da-97a8-176afce8f495)
 
-Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app.
+Once you are satisfied with the initial conditions, you can close the sub-app and return to the main app. Step #5 is to set the durations for the various experiment phases:
 
-Step #5 is to set the durations for the various experiment phases. 
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/599ca90e-f5fd-476a-9e6f-c4391216ea54)
+<img width="147" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5a9a6dc1-3255-430b-91e4-4c844a72c3dc">
 
 By default, the phases are as follows:
 
@@ -176,9 +174,9 @@ There is also a phase #6, but this phase is used to stop flotation and there is 
 
 Finally, the users can tune the default control gains and thruster parameters in the `Step #6: Auxiliary Parameters` tab:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/8e02d2e5-2763-48d1-a544-6bf17ab8a44e)
+<img width="296" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/05673c38-7786-4451-a998-93dcf44c33e6">
 
-The current gains are somewhat tuned for 100 Hz experiments, remember that if you change the sampling rate you MUST also update the derivative gains. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
+The current gains are somewhat tuned for 100 Hz experiments and a thruster PWM frequency of 5 Hz, so **remember that if you change the sampling rate or PWM frequency you MUST also update gains**. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
 
 ### Setup \& Run Simulations
 
