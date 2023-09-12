@@ -14,7 +14,7 @@ Once you follow the link, you'll need to click on the **Download** button as sho
 
 Inside the extracted folder, you'll see another folder called `SPOT`. This is the main working folder, and you'll want to copy and paste this into whatever directory you want - we recommend the `Documents` directory. Once pasted, rename the SPOT folder and give it a unique name - we recommend "FirstNameLastName-SPOT". 
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/50d60a89-f316-4063-80e6-50659efa4c0f)
+<img width="637" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c4fc99f7-b4b0-47b5-84ee-e3c422cc2137">
 
 If you prefer to create a fork and work from GitHub (which can make version control a breeze), read through and follow the GitHub forking guide (or watch the video guide for creating a fork: https://youtu.be/Vu77edOiv6o). A written guide for creating and updating a fork can be found here:
 
