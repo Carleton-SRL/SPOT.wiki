@@ -1,4 +1,6 @@
-**Note to the reader - right now, the hardware PWM board is not being used for the thrusters. See [this guide](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM) for an overview of the software PWM. However, the hardware PWM was left installed in the event that others wish to use it.** This guide will cover the code used for the hardware PWM on all three platforms. This code is located in the `Custom_Library` folder, under `NVIDIA_Jetson`. The functions specifically covered here are in the `src` folder, in the file `pca9685_controller.cpp`.
+**Note to the reader - right now, the hardware PWM board is not being used for the thrusters. See [this guide](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM) for an overview of the software PWM. However, the hardware PWM was left installed in the event that others wish to use it.** 
+
+This guide will cover the code used for the hardware PWM on all three platforms. This code is located in the `Custom_Library` folder, under `NVIDIA_Jetson`. The functions specifically covered here are in the `src` folder, in the file `pca9685_controller.cpp`.
 
 ## Initialization of the PCA9685
 
