@@ -4,7 +4,7 @@ Assuming you have successfully completed the [initial software setup](https://gi
 
 ## Getting Started
 
-To get started, open up an instance of MATLAB 2023a and navigate to your fork of the SPOT software. It should look something like this:
+To get started, open up an instance of MATLAB 2023a and navigate to your SPOT working folder. It should look something like this:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/37714896-9053-4b44-b263-6d95840d911c)
 
