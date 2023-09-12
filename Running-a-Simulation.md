@@ -97,7 +97,7 @@ Run the script, and the SPOT GUI should open.
 
 ## Graphical User Interface Details
 
-From the GUI, you can see and change ALL variables necessary for simulations and experiments. The GUI contains 5 tabs:
+From the GUI, you can see and change **most** variables necessary for simulations and experiments. The GUI contains 5 tabs:
 
 * `Initialize Parameters`: Contains all initializing parameters.
 * `Setup & Run Simulations`: Contains any options needed for simulations.
