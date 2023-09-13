@@ -198,3 +198,5 @@ Here's a breakdown of the above segment:
 * The GPIO pins are cleaned up to ensure they're returned to a safe state.
 * The UDP server socket is closed.
 * The `finally` block ensures that even if there's an exception or unexpected termination, the cleanup code is executed to guarantee safety.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
