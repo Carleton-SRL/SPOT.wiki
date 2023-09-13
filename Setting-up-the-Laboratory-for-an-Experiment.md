@@ -66,3 +66,5 @@ NOTE: When running an experiment, sometimes the LEDs do not turn on. If this hap
 
 1. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
 2. Sometimes the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
