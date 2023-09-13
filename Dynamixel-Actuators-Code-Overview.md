@@ -555,6 +555,6 @@ The termination function is called `terminate_dynamixel()` and it has not inputs
     
     }
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
 
