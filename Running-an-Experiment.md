@@ -83,3 +83,5 @@ Congratulations! You've completed your first experiment! You can load in the .ma
 If you run an experiment and it does not behave like the simulation, do check the `Frequently Asked Questions` section of this Wiki (located on the `Home` page). You may find that your issue is known and has a workaround or an explanation.
 
 If this is the end of the day and you need to clean up, follow the [shutdown procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure) and [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures).
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
