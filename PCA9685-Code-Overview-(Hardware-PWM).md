@@ -271,3 +271,5 @@ The points to highlight are the `setupImpl`, the `stepImpl`, and the `releaseImp
 	end 
 
 In brief, the setup function calls the `initPCA9685` C++ code to initialize the PCA9685. This is only run ONCE at the start of the code execution. The `stepImpl` is called every time step, and sends the latest duty cycle commands from the Simulink diagram. Lastly, the `releaseImpl` function closes the PCA9685 connection and sets the duty cycles to zero to ensure they thrusters are off.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
