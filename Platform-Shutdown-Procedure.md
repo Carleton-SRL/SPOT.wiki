@@ -13,3 +13,5 @@ When you are ready to shut down for the day, follow these steps to put away the 
 5. Wait until the pressure reads 0 on both gauges. At this point, you can return to the GUI and click on `Pucks Off`. The platform can now be safety powered down. If desired you can also safely unscrew the air tank to remove it for charging.
 
 6. Repeat this process for any other platforms on the table.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
