@@ -448,7 +448,7 @@ This is accomplished using use functions. First, the `getComputerIdentifier()` f
 
 In the `whoAmI()` function, the code retrieves the hostname using `gethostname()` and calls `getComputerIdentifier()` to obtain the identifier based on the matched hostname. The identifier is returned as an integer and is used in identifying the active platform.
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
 
 
