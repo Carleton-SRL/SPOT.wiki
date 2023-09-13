@@ -41,3 +41,5 @@ Once a platform is fully charged, this LED will turn green. The wall adapter wil
 ## Packing up Cleaning Supplies
 
 It is **imperative** that the isopropyl alcohol be stored in the yellow "hazard" box that it was removed from during set up. If the laboratory is caught with chemicals outside of safe storage unattended, a significant fine can occur. 
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
