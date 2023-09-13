@@ -222,4 +222,4 @@ You can also export the contents of the viewer to a vector graphic PDF; just ent
 
 You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
