@@ -1,6 +1,9 @@
 The propulsion system passes compressed air through nozzles to generate thrust to allow the spacecraft platform to translate and rotate on the table. Air at 80 psi, delivered from the plumbing system discussed [here](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing), is expelled through air nozzles. At this pressure, the air nozzles are rated to produce 1.0 N of thrust. However, in practice it appears that this value is near 0.25 N. An experimental setup to accurately determine the thrust produced by each thruster is being developed by another student. The components specific to the propulsion system are listed in the table below
 
-![Propulsion Parts](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A2.png)
+| Name | Manufacturer (Supplier) | Part Number | Quantity |
+| --------------- | --------------- | --------------- | --------------- |
+| Air Nozzle | Silvent | [MJ4](https://www.silvent.com/products/air-nozzles/mj4/) | 8 |
+| Solenoid Valve | Peter Paul (Sempress Pneumatics)| [582W19DGM 12VDC](https://peterpaul.com/valves/2-way-normally-closed/series-58-model-582) | 8 |
 
 The nozzle is attached to the output of the solenoid valve, using some spare tubing. The figure below shows the solenoid valve and nozzle assembly.
 
@@ -17,9 +20,33 @@ The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the 
 Compressed air at 4,500 psi is stored in small air tank that are typically used for paintball/air gun applications (First Strike Hero 2's carbon fiber air tank - 88/4500). The method for filling the tanks [is discussed here](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions). This section, however, discusses how the air from the tank is regulated and delivered to the air bearings and thrusters.
 The components used are listed in the Table below.
 
-![Propulsion system parts list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_Table_A3.png)
+| Name | Manufacturer (Supplier) | Part Number | Quantity |
+| --------------- | --------------- | --------------- | --------------- |
+| Air Tank | First Strike (ansgear.com) | [First Strike Hero 2 (88/4500)](https://ansgear.com/first-strike-hero-2-carbon-fiber-air-tank-88-4500-choose-your-regulator/) | 1 |
+| Air Tank Adapter | ansgear.com | [EMPIREUFABLACK](https://ansgear.com/empire-ufa-universal-fill-adapter-black/) | 1 | 
+| Steel Tubing to M 1/8" NPT | MMC | [52215K439](https://www.mcmaster.com/52215K439/) | 1 | 
+| 1/4” Steel Tubing | MMC | [89895K411](https://www.mcmaster.com/89895K411/) | 2" |
+|Steel Tubing to M 1/8” NPT Elbow |MMC |[52245K545](https://www.mcmaster.com/52245K545/) |1|
+|Teflon Tape |MMC |[6802K11](https://www.mcmaster.com/6802K11/) |1|
+|High Pressure Regulator |Swagelok |KCP1FLC2A2P10000 |1|
+|Pressure Relief Valve (100 psi) |MMC |[5784T11](https://www.mcmaster.com/5784T11/) |1|
+|Pressure Relief Valve Adapter |MMC |[4464K351](https://www.mcmaster.com/4464K351/) |1|
+|Low Pressure Regulator| MMC |[3834T51](https://www.mcmaster.com/3834T51/)| 1|
+|Secondary Air Filter |MMC |[41575K61](https://www.mcmaster.com/41575K61/) |1|
+|Pressure Gauge 0-160 psi (Nozzle line) |MMC |[4000K718-4000K575](https://www.mcmaster.com/4000K718-4000K575/) |1|
+|Pressure Gauge 0-100 psi (Air Bearing line) |MMC| [4000K718-4000K574](https://www.mcmaster.com/4000K718-4000K574/) |1|
+|Clear PVC Tubing |MMC |[1487T1](https://www.mcmaster.com/1487T1/) |50 ft|
+|1/8” PVC Tubing Tee with 1/8” M NPT |MMC |5121K941 |1|
+|1/8” PVC Tubing to 1/8” M NPT |MMC |[2808K22](https://www.mcmaster.com/2808K22/) |2|
+|1/8” PVC Tubing Elbow| MMC |[2808K115](https://www.mcmaster.com/2808K115/) |13|
+|1/8” PVC Tubing Tee |MMC |[5117K13](https://www.mcmaster.com/5117K13/) |9|
+|1/8” PVC Tubing to 1/8” F NPT| MMC |[5121K511](https://www.mcmaster.com/5121K511/)| 2|
+|1/8” PVC Tubing to M 10-32 |MMC |[5117K83](https://www.mcmaster.com/5117K83/) |20|
+|1/8” PVC Tubing Cross |MMC| [5463K93](https://www.mcmaster.com/5463K93/)| 1|
+|Steel Tubing Cutter |MMC |[2751A12](https://www.mcmaster.com/2751A12/) |1|
 
-Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any 'last minute' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. A schematic of the air flow and corresponding pressures is shown below ![Air flow diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_flow_diagram.JPG)
+
+Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any 'last minute' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. A schematic of the air flow and corresponding pressures is shown below. ![Air flow diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_flow_diagram.JPG)
 
 Many fittings are used. The following figure shows the air flow from the top of the bus deck, and the subsequent figure shows the air flow from the underside of the bus deck.
 
