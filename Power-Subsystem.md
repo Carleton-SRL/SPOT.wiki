@@ -2,7 +2,8 @@ The power system is responsible for delivering 5 V and 12 V to the various on-bo
 
 | Name | Manufacturer (Supplier) | Part Number | Use |
 | --------------- | --------------- | --------------- | --------------- |
-| Battery + Charger | Hui Electronics (aliexpress.com) | BCC-Shenzen-24V-10Ah | Onboard|
+| Battery | Hui Electronics (aliexpress.com) | BCC-Shenzen-24V-10Ah | Onboard|
+| Battery Charger | Hui Electronics (aliexpress.com) | XVE-2940200 | On bench |
 | Battery Charger Plug | Switchcraft Inc. (Digikey) | SC1381-ND <br /> SC1382-ND | Installed on battery chargers |
 | Control Panel Jack | Switchcraft Inc. (Digikey) | SC1390-ND | Onboard |
 | Battery Jack | Tensility International Corp (Digikey) | 839-1144-ND | Onboard |
