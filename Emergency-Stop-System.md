@@ -2,7 +2,12 @@ In an emergency, it is important to have a system that is completely separate fr
 
 Communication between the emergency stop button on the ground station table and the Arduino Mini is accomplished through 315 MHz RF transmitters and receivers. The software on the Arduino minis and RF documentation can be found [here](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Control%20Panel). The main wireless link between the ground station computer and the Raspberry Pi 3 is through Wi-Fi. The following Table shows the emergency stop components used.
 
-![Emergency stop components](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/estop_Table_A9.png)
+| Name | Manufacturer (Supplier) | Part Number | Quantity | 
+| ----- | -------------------- | ----------- | ----------|
+| RF Link Transmitter (315 MHz) | Sparkfun Electronics (Robotshop) |[RB-Spa-664](https://www.robotshop.com/products/rf-link-transmitter-315-mhz)| 1 |
+| RF Link Receiver (315 MHz) | Sparkfun Electronics (Robotshop)|[RB-Spa-662](https://www.robotshop.com/products/rf-link-receiver-315mhz)| 1 |
+| E-Stop Button |Amazon | |1 |
+| Arduino Pro Mini (328 5V/16MHz) | Sparkfun Electronics (Digikey) | [1568-1055-ND](https://www.digikey.ca/en/products/detail/sparkfun-electronics/DEV-11113/5140820?s=N4IgTCBcDaIIwFYBsAOAtHADAhaByAIiALoC%2BQA)| 2 |
 
 The RF transmitter is connected to an Arduino Mini and is embedded in the Emergency Stop Button located on the ground station table. The RF transmitter is wired to the Arduino Mini exactly as outlined in the documentation. A 12 V supply line is used, to increase the outgoing signal of the transmitter. An antenna is also used, to increase the range of the signal. The transmitter electronics are plugged into a power source and is continuously operating. The RF receiver electronics are attached to the Arduino Mini on the control panel of the spacecraft platforms exactly as outlined in the RF receiver documentation. An antenna is also used on the receiver to increase reception. When the Emergency Stop button is raised, the RF transmitter repeatedly transmits a _good_ signal (the number 20). When the receiver electronics receive the _good_ signal, a High signal is applied to the gate of the emergency stop MOSFET. When the Emergency Stop button is pressed, the RF transmitter repeatedly sends a _bad_ signal (the number 13). When the _bad_ signal is received, a Low signal is sent to the gate of the MOSFET by the Arduino Mini. If no signal is received for 5 seconds, the receiving Arduino Mini automatically triggers the Emergency stop, as there is a fault in the system rendering the system unsafe.
 
@@ -32,7 +37,13 @@ To program the Arduino, the Arduino IDE is used. The files to program each of th
 
 ![Upload options](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Arduino-UploadOptions.png)
 
-For the current configuration of the Arduino Pro Mini and FTDI cable, there are some key steps to the uploading process: (1) In the IDE, press on the checkmark icon to "Verify" the code; (2) On the Arduino Pro Mini, press and hold the RESET button; (3) While still holding the RESET button, press the "Upload" button in the IDE; (4) Immediately as the IDE message box says "Uploading", release the RESET button; (5) Wait for message saying the upload was successful. 
+For the current configuration of the Arduino Pro Mini and FTDI cable, there are some key steps to the uploading process: 
+
+1. In the IDE, press on the checkmark icon to "Verify" the code; 
+2. On the Arduino Pro Mini, press and hold the RESET button; 
+3. While still holding the RESET button, press the "Upload" button in the IDE; 
+4. Immediately as the IDE message box says "Uploading", release the RESET button; 
+5. Wait for message saying the upload was successful. 
 
 If the upload fails, it is likely that the RX/TX pins are receiving data, or the RESET button was not activated/deactivated properly.
 
