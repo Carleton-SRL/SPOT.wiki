@@ -35,7 +35,7 @@ An updated version of the power system is given below with the following changes
 * updated GPIO resistors to represent current configuration (1k Ohm instead of 10k Ohm)
 * modified 22k Ohm pulldown resistor for thruster GPIOs to span GND instead of the e-stop MOSFET drain
 
-![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson.png)
+![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson-bkg.png)
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
