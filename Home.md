@@ -8,38 +8,39 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
 * [End of Day Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures)
 
+## General Information
+* [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
+* [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
+* [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
+* [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
+* [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
+* [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
+
+## Commercial Lab Components
+* [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
+* [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
+* [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
+* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
+
+## Communications
+* [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
+* [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
+* [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
+* [Copying Files from Windows to Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-from-Linux-to-Windows)
+* [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
+* [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
+* [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
+
+## Custom Device Drivers
+* [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
+* [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
+
 ## Advanced Software Guides
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details (WIP)]() 
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
 * [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
-
-## General Information
-* [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
-* [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
-* [Emergency Procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures)
-* [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
-* [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
-* [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
-* [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
-* [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
-* [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
-* [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
-* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
-* [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
-* [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
-* [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
-* [Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
-* [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
-* [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
-* [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
-* [Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
-* [Copying Files from Windows to Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-from-Linux-to-Windows)
-
-## Custom Device Drivers
-* [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
-* [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
@@ -55,6 +56,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Hardware PWM Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Adafruit-PCA9685-PWM-Board-with-NVIDIA-Jetson-Xavier-NX)
 
 ## How to Use GitHub
+* [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
 * [Creating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Fork)
 * [Updating a Fork](https://github.com/Carleton-SRCL/SPOT/wiki/Updating-a-Fork)
 * [Creating a Pull Request (Fork)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Fork))
@@ -63,12 +65,14 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Creating a Pull Request (Branch)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Pull-Request-(Branch))
 
 ## Frequently Asked Questions
+* [Software Issue - Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
 * [Experiment Issue - LEDs on platform(s) not turning on or finicky connection](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-or-finicky-connection)
 * [Hardware Issue - Pucks not turning on](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-Pucks-not-turning-on)
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
+* [Hardware Issue - Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## SRCL Shared Photos + YouTube Channel
