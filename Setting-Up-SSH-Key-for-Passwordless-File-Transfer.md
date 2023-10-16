@@ -1,6 +1,6 @@
 ## Setting Up SSH Key for Passwordless File Transfer 
 
-This guide will help you set up SSH keys on three Linux systems to enable passwordless file transfer between them. We'll assume that you already have SSH installed on all systems. If not, please install OpenSSH with `sudo apt-get install openssh-server`.
+This guide will help you set up SSH keys on three Linux systems to enable passwordless file transfer between them. We'll assume that you already have SSH installed on all systems. If not, please install OpenSSH with `sudo apt-get install openssh-server`. You only need to follow this guide if you are setting up the entire SPOT software suite from scratch (include the onboard computers).
 
 ### Generate SSH Key
 
