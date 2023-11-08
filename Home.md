@@ -26,7 +26,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
 * [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
-* [Copying Files from Windows to Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-from-Linux-to-Windows)
+* [Copying Files from Linux to Windows](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-from-Linux-to-Windows)
 * [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
 * [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
