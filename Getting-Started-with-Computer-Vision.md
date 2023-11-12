@@ -134,7 +134,7 @@
 
 ## Functions
 
-CalibrationProcedure.py
+1. CalibrationProcedure.py
 Purpose: Single camera calibration, to be used in aruco marker detection and pose determination
 
 Inputs:
