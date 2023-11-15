@@ -34,15 +34,15 @@ To connect via remote ssh, you will need:
 1. Laptop with networking enabled
 2. Micro-B USB to USB-A cable
 
-Connection via remote ssh can be established using the USB-Ethernet interface on the Jetson. To do so, plug in the Micro-B cable into the Jetson's Micro-B port. Open the terminal on your computer and try pinging the Jetson at its default IP address, which is `192.168.55.1`, as shown below:
+Connection via remote ssh can be established using the USB-Ethernet interface on the Jetson. To do so, plug in the Micro-B cable into the Jetson's Micro-B port. Open the terminal on your computer and try pinging the Jetson at its default IP address, which is `192.168.1.113`, as shown below:
 
 ```
-ping 192.168.55.1
+ping 192.168.1.113
 ```
 
 If the ping response is successful, you can now ssh into the device using the ssh command:
 ```
-ssh spot@192.168.55.1
+ssh spot@192.168.1.113
 ```
 You will be prompted for the password, type the password, `srcl2017` and press enter. You will now be logged in to the Jetson remotely.
 
