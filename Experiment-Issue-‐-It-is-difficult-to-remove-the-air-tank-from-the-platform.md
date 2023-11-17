@@ -1,0 +1,1 @@
+It is likely that you did not depressurize the system before attempting to remove the tank. To depressurize, turn the pucks on and then unscrew the pin of the air tank adaptor such that air is no longer being supplied to the system. Ensure the two pressure gauges on the back of the platform read zero before removing the tank.
