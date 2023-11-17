@@ -1,0 +1,1 @@
+scp /local/path/to/file remoteusername@remoteaddress:/path/to/destination
