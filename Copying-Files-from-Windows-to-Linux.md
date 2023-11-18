@@ -1,4 +1,4 @@
-Copying files from Linux to Windows is simple! On the ground station computer, open a command prompt window:
+Copying files from Windows to Linux is simple! On the ground station computer, open a command prompt window:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/887dec74-7e52-49fc-bf8a-f3d9bb7d6c34)
 
