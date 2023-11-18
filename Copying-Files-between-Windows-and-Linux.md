@@ -19,3 +19,4 @@ To copy a file or folder from the Windows-based ground station to the remote Lin
 
 `pscp.exe -pw srcl2023 -r C:\Users\SPOT\Documents\pwm_script.py spot-red@192.168.1.110:/home/spot-red/`
 
+This line will copy the file `pwm_script.py` from the ground station to the spot-red Xavier, and will place it in the /spot-red/ folder.
