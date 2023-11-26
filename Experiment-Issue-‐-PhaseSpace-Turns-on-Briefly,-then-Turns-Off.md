@@ -1,0 +1,1 @@
+For some reason, this can happen when you set the profile for the LED drivers in the MasterClient or the Configuration Manager to all120. Go into both pieces of software and set them to be "default".
