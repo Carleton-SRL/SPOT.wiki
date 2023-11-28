@@ -2,7 +2,7 @@
 
 The facility at Carleton University has three main components: a large gravity offset table and three spacecraft simulator platforms (chaser, target, and obstacle). The platforms utilize compressed air and air bearings to create a near-frictionless environment. These platforms are self-contained and completely autonomous during any experiments. An off-board computer is used to upload the guidance, navigation, and control (GN&C) software, initiate experiments, transmit data from the motion capture cameras to the platforms, and download the experimental data at the end of each test.
 
-<img width="946" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3696c41f-36ad-43ef-8afe-075f298cea59">
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-SPOT.jpg">
 
 ## High-Level Overview
 
@@ -22,7 +22,7 @@ A 3.5 m by 2.4 m granite table serves as the base upon which the chaser and targ
 
 All three platforms are 0.3 by 0.3 by 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The chaser platform contains the vision system on the top level, while the battery and required electronics, and the on-board computer, are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The target spacecraft is identical to the chaser, but does not include a reaction wheel or a vision system.
 
-<img width="887" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e33b2052-7483-4bbe-8a81-474fecc7cd18">
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e33b2052-7483-4bbe-8a81-474fecc7cd18">
 
 The propulsion system is responsible for the translation and attitude control of the platforms. Air is delivered to the eight thrusters located below the lower deck and is passed through nozzles to produce thrust. Air pressure through the nozzles is 80 psig, which allows the thruster to produce a peak thrust of 1 N. However, the actual thrust from each thruster is greatly diminished by the pressure loss through the piping, resulting in a thrust closer to 0.25 N (or less). 
 
@@ -38,4 +38,6 @@ To determine the ground-truth position of the platforms during an experiment, an
 
 The robotic manipulator consists of a modified version of the pro-series robotic arms available from CrustCrawler. Some modifications to the arm were required to ensure compatibility with the spacecraft, as well as to improve the overall rigidity of the linkages. The completed manipulator consists of two linkages, followed by the electromagnetic gripper. The gripper component is attached to the distal link of the robotic manipulator. Once the gripper is inserted into the dock, the electromagnet on the target spacecraft is turned on, which ensure a rigid capture. Thus, this capture mechanism is active in the sense that it requires the chaser be functional and cooperative. Each joint is actuated using a Dynamixel MX-64, which are "smart" actuators. In this case, a smart actuator refers to the fact that each joint actuator has a built-in PID controller and corresponding sensors, in addition to the motor itself.
 
-<img width="905" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb71d1e9-4eac-4d09-ab2c-6ccbeff01ad8">
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3696c41f-36ad-43ef-8afe-075f298cea59">
+
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb71d1e9-4eac-4d09-ab2c-6ccbeff01ad8">
