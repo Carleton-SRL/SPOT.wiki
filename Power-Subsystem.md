@@ -39,6 +39,13 @@ An updated version of the power system is given below with the following changes
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
+## Magnet
+
+The image below gives the circuit for the electromagnet on BLACK, which is powered by the 12 V line. The white wire connects the onboard computer to the gate of the MOSFET and sits at a +3.3 V potential to turn the magnet on.
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/89787972/a3d86d18-68dc-4603-8c9e-95b7677f2323)
+
+
 ## Images of Implementation
 
 Below are images of the front and back of BLUE's control panel, for reference, of how the electrical schematic was implemented. The circular hole leaves room for the battery charging jack, and the rectangular hole leaves room for the rocker switch. A model of the breadboard used on the bottom deck for power the solenoids using MOSFETs is also provided below.
