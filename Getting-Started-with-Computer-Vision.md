@@ -1249,20 +1249,16 @@
    - This variable determines whether the to run the error analysis diagnostic (True) or not (False).
 
 **Outputs**
-- Left_calibration_matrix.npy
-   - This is the calibration matrix the stereo camera left input calibration matrix.
-- Left_distortion_coefficients.npy
-   - 
-- Right_calibration_matrix.npy
-   - 
-- Right_distortion_coefficients.npy
-   - 
-- TranslationVector.npy
-   - 
-- RotationVector.npy
-   - 
-- mean_error_alt
-   - 
+- _Left_calibration_matrix.npy_
+   - This is the calibration matrix of the stereo camera left input calibration matrix.
+- _Left_distortion_coefficients.npy_
+   - These are the determined distortion coefficients for the stereo camera left lens.
+- _Right_calibration_matrix.npy_
+   - This is the calibration matrix of the stereo camera right input calibration matrix.
+- _Right_distortion_coefficients.npy_
+   - These are the determined distortion coefficients for the stereo camera right lens.
+- _mean_error_alt_
+   - This function takes calibration-related parameters and calculates the mean error using an alternative method involving computing the reprojection errors for both left and right cameras and then calculating the mean error. This provides an additional diagnostic measure for assessing the quality of the stereo calibration. The mean error is a measure of how well the stereo calibration model fits the observed data.
 
 ### BFD_RPY_Stereo.py
 
@@ -1511,16 +1507,27 @@
 </details>
 
 **Purpose**
--  This function converts live feed from a stereo camera into roll, pitch, and yaw measurements of the detected ArUco markers and export the data into a test file. 
+-  This function converts live feed from a stereo camera into roll, pitch, and yaw measurements of the detected ArUco markers and exports the data into a test file. 
 
 **Inputs**
-- _1_
-   - explain 1
-- _2_
-   - explain 2
+- _Left_calibration_matrix.npy_
+   - The calibration procedure estimates the intrinsic parameters such as focal lengths and optical centers of the left camera. The resulting camera matrix is then used for undistorting images and mapping 3D points to 2D image coordinates.
+- _Right_calibration_matrix.npy_
+   - The calibration procedure estimates the intrinsic parameters such as focal lengths and optical centers of the right camera. The resulting camera matrix is then used for undistorting images and mapping 3D points to 2D image coordinates.
+- _Left_distortion_coefficients.npy_
+   - These are the distortion coefficients and used in the camera calibration functions to correct for distortion effects in the left camera's images.
+- _Right_distortion_coefficients.npy_
+   - These are the distortion coefficients and used in the camera calibration functions to correct for distortion effects in the right camera's images.
+- _RotationVector.npy_
+   - In camera calibration and pose estimation, rotation vectors are often obtained as part of the calibration process. They represent the rotation of the camera from its initial position. These rotation vectors are crucial for determining the pose of the camera relative to a known coordinate system.
+- _TranslationVector.npy_
+   - In stereo vision, the translation vector is crucial for determining the baseline between the left and right cameras. The baseline, along with the focal lengths, is used to compute depth information for 3D reconstruction.
 
 **Outputs**
-- combined_data_L.csv
-- combined_data_R.csv
+- _combined_data_L.csv_
+   - This file is generated during the execution of the script and contains information about the detected ArUco markers in the left camera's view, along with their corresponding pose and additional details such as ID, Roll/Pitch/Yaw angles, X/Y/Z vectors, and time.
+- _combined_data_R.csv_
+   - This file is generated during the execution of the script and contains information about the detected ArUco markers in the right camera's view, along with their corresponding pose and additional details such as ID, Roll/Pitch/Yaw angles, X/Y/Z vectors, and time.
+- The script displays a horizontal view of the live stereo frames with ArUco markers and pose information. Pressing the 'q' key terminates the script and closes the visualization window. Additionally, various informative messages and details are printed to the console during the calibration and live pose detection processes.
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
