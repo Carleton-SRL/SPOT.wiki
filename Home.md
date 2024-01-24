@@ -32,6 +32,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver)
+* [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
