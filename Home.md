@@ -24,6 +24,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Communications
 * [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
+* [Sending Data from the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
 * [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
 * [Copying Files between Windows and Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-between-Windows-and-Linux)
