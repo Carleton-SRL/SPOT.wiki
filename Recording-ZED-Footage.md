@@ -38,7 +38,7 @@ The Python code to save images is as follows:
 
 To move the saved files from the TX2 to the ground station PC, the easiest method is to use FileZilla. This Secure File Transfer Protocol (SFTP) tool is already installed on the ground station PC. Assuming the TX2 is turned ON, simply open FileZilla, and then using the `QuickConnect` dropdown menu, select the first option (which should be 192.168.1.114 - however, there are two options in the dropdown. You may have to try the other option to connect):
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/8f9645c6-e510-420e-885c-17623634aec0)
+![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d741cbba-b9f0-438a-b49e-7feb47a054fb)
 
 Once connected, users should see the file directory of the `Remote Site`, which in this case is the TX2. Users can then navigate to the directory where the images were saved, and then drag and drop the entire folder into the desired `Local Site` directory. 
 
