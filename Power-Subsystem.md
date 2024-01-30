@@ -31,17 +31,25 @@ A control panel was designed that has a main power switch, as well as status LED
 An updated version of the power system is given below with the following changes:
 * includes specifics on the circuitry for the Control Panel
 * corrects direction of MOSFET from previous version
-* updated with Jetson Xavier NX as main computer, with relevant GPIOs highlighted
+* updated with Jetson Xavier NX as main computer, with relevant GPIOs highlighted (as of Jan 2024)
 * updated GPIO resistors to represent current configuration (1k Ohm instead of 10k Ohm)
 * modified 22k Ohm pulldown resistor for thruster GPIOs to span GND instead of the e-stop MOSFET drain
 
-![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson-bkg.png)
+![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson-Jan2024.png)
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
+## GPIO Pins
+
+The GPIO pins that actuate the thrusters are specified in the "pwm_scripy.py" file. These are the pins specified in the most recent (Jan 2024) electrical diagram using the Jetson Xavier as the main computer.
+
+![image](https://github.com/Carleton-SRCL/SPOT/assets/89787972/bfa62ffa-1111-4644-8c14-1bbbba897bbf)
+
 ## Magnet
 
-The image below gives the circuit for the electromagnet on BLACK, which is powered by the 12 V line. The white wire connects the onboard computer to the gate of the MOSFET and sits at a +3.3 V potential to turn the magnet on.
+The image below gives the circuit for the electromagnet on BLACK, which is powered by the 12 V line. The white wire connects the onboard computer to the gate of the MOSFET and sits at a +3.3 V potential to turn the magnet on. 
+
+In the most recent version of this circuit with the Jetson Xavier as the main computer, the 470 kOhm resistors were replaced with 1 kOhm resistors. This ensures the magnet operates at full strength.
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/89787972/a3d86d18-68dc-4603-8c9e-95b7677f2323)
 
