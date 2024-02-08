@@ -14,7 +14,7 @@ This simply concatenates the time value and the 19 values (1x time, then 3x posi
 <img width="329" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/61b79cde-5de5-49ed-a4c7-635e247f9778">
 
 ## Jetson TX2
-On the TX2 board, a simple python script is used. The Python code is as follows - **NOTE** that this code is assuming that BLUE is sending the data. If you want to receive the data from another platform, change the `IP_ADDRESS` line to match the IP of the device sending the data:
+On the TX2 board, a simple python script is used. The Python code is as follows:
 
     import socket
     import struct
