@@ -20,7 +20,7 @@ On the TX2 board, a simple python script is used. The Python code is as follows 
     import struct
     import time
 
-    IP_ADDRESS = '192.168.1.112' # Set the IP address to receive data from (in this case, BLUE)
+    IP_ADDRESS = '' # Set the IP to allow connections from any address
     PORT = 46875
     NUM_DOUBLES = 19
 
