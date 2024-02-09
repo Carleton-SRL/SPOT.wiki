@@ -4,12 +4,12 @@
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
 <!-- $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ : this is a Note -->
 
-Last updated: Feb 08, 2024 at 16:00:00
+Last updated: Feb 09, 2024 at 08:40:08
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame |
-| BLACK Platform  | $\&#x1F7E2$ | Nominal |
+| BLACK Platform  | $\&#x1F534$ | There is a thruster stuck ON; Will be investigated further at 11:30am on Feb 09, 2024.|
 | BLUE Platform | $\&#x1F7E2$ | Nominal |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal |
