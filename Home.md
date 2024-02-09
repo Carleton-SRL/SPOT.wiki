@@ -82,6 +82,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 * [Hardware Issue - Pucks not turning on](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-Pucks-not-turning-on)
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
 * [Hardware Issue - Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
+* [Hardware Issue - One or More Thrusters are Stuck Open](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-One-or-More-Thrusters-are-Stuck-Open)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## SRCL Shared Photos + YouTube Channel
