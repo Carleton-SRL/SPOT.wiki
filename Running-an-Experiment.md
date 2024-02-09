@@ -38,7 +38,7 @@ There is also an `Extras` panel, which contains a button to `Refresh Software on
 
 8. After placing one platform, ensure that you have clicked Pucks OFF in the GUI, so that the platform sits down on the table and does not move. Once the first platform is in position, you may place the second platform, then the third (if required).
 
-8. Once you are satisfied with your experiment setup, you can now move on to the `Setup & Run Experiments` tab. In this tab, you have all of the controls and visuals you need when running an experiment. Note that you also have a button called `Step #8: Establish Connection with Selected Platforms`; this button is identical to the on in the `Direct Hardware Control` tab. You do not need to press it again unless you have lost communication with the hardware, or if the platforms are already on the table.
+8. Once you are satisfied with your experiment setup, you can now move on to the `Setup & Run Experiments` tab. In this tab, you have all of the controls and visuals you need when running an experiment. Note that you also have a button called `Step #8: Establish Connection with Selected Platforms`; this button is identical to the one in the `Direct Hardware Control` tab. You do not need to press it again unless you have lost communication with the hardware, or if the platforms are already on the table.
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d0108b2-0f7b-42f4-a812-fc38619860b5)
 
