@@ -5,6 +5,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
+* [Experiment Booking Logistics](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Booking-Logistics)
 * [Setting up the Laboratory for an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment)
 * [Running an Experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment)
 * [Platform Shutdown Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure)
