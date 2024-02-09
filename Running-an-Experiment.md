@@ -84,4 +84,6 @@ If you run an experiment and it does not behave like the simulation, do check th
 
 If this is the end of the day and you need to clean up, follow the [shutdown procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure) and [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures).
 
+If you noticed off-nominal behaviour of the laboratory, please update the [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) page or report the behaviour so that others may be notified and repairs may be scheduled.
+
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
