@@ -6,3 +6,4 @@ To temporarily resolve this problem, try the following:
 2. If issue persists, also try cycling all of the thrusters (also via the GUI).
 3. If issue persists, try power cycling the platform.
 4. If issue persists, try reseating the GPIO connections on both the Xavier and on the breadboard.
+5. If issue persists, the most likely problem is either the MOSFET or the breadboard itself - both have a history of failure. Try replacing the MOSFET, and if that fails, try using a new breadboard or a breadboard from another platform for troubleshooting.
