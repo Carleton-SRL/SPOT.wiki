@@ -8,7 +8,7 @@ Last updated: Feb 08, 2024 at 16:00:00
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in $+x$-direction in body frame |
+| RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal |
 | BLUE Platform | $\&#x1F7E2$ | Nominal |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
