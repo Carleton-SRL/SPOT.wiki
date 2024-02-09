@@ -220,6 +220,6 @@ You can also export the contents of the viewer to a vector graphic PDF; just ent
 
 ## Next Step
 
-You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
+You are now ready to [book an experiment timeslot](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Booking-Logistics).
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
