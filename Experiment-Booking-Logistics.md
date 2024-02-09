@@ -6,3 +6,9 @@ The logistics of booking laboratory time is very simple and requires two steps:
 2. Book a timeslot in the "Spacecraft Proximity Operations Testbed" Google Calendar
 
    If the laboratory is in a state that you can experiment with, then book off a timeslot in the "Spacecraft Proximity Operations Testbed" Google Calendar.
+
+## Next Step
+
+You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
