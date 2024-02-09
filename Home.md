@@ -1,5 +1,7 @@
 Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the root for all other pages on the wiki. If you are a student of the lab, please feel free to update the wiki if you find anything out of date.
 
+$\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) $\&#x2B50$
+
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
 * [Running a Simulation](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation)
@@ -20,7 +22,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
-* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP)) 
+* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP))
+* [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
+* [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
 
 ## Communications
 * [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
@@ -31,8 +35,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
 * [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
-* [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver)
-* [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
 
 ## Custom Device Drivers
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
@@ -71,9 +73,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ## Frequently Asked Questions
 * [Software Issue - Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
 * [Experiment Issue - PhaseSpace Turns on Briefly, then Turns Off](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-PhaseSpace-Turns-on-Briefly,-then-Turns-Off)
-* [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
-* [Experiment Issue - PhaseSpace not Responding to "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
+* [Experiment Issue - PhaseSpace does not turn on when clicking "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
+* [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
 * [Experiment Issue - LEDs on platform(s) not turning on or finicky connection](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-or-finicky-connection)
 * [Experiment Issue - It is difficult to remove the air tank from the platform](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-It-is-difficult-to-remove-the-air-tank-from-the-platform)
 * [Hardware Issue - Pucks not turning on](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-Pucks-not-turning-on)
