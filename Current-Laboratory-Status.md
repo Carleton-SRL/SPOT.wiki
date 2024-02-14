@@ -8,7 +8,7 @@ Last updated: Feb 09, 2024 at 14:02:56
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame |
+| RED Platform  | $\&#x1F7E1$ | Minor leak at tank adaptor; Docking port is currently in +x-direction in body frame |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal|
 | BLUE Platform | $\&#x1F534$ | Major electrical issues with the thruster protoboard. This platform is down until further notice. Expected to be back online around or after Feb 26, 2024.|
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
