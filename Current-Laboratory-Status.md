@@ -4,12 +4,12 @@
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
 <!-- $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ : this is a Note -->
 
-Last updated: Feb 15, 2024 at 15:43:03
+Last updated: Feb 19, 2024 at 17:33:03
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E1$ | Minor leak at tank adaptor, worsening with experimentation, although can still be used. Will be replaced with a new tank adaptor, schedule TBD. Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F7E2$ | Nominal|
+| BLACK Platform  | $\&#x1F7E1$ | Thruster was malfunctioning, potentially a fried MOSFET. To be confirmed.|
 | BLUE Platform | $\&#x1F534$ | Major electrical issues with the thruster protoboard. This platform is down until further notice. Expected to be back online around or after Feb 26, 2024.|
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal |
