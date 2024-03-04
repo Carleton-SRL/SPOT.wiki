@@ -4,13 +4,13 @@
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
 <!-- $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ : this is a Note -->
 
-Last updated: Feb 29, 2024 at 16:54:38
+Last updated: Mar 04, 2024 at 11:48:25
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F7E2$ | Nominal, although known thruster issues occurred recently (see [this open issue](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-One-or-More-Thrusters-are-Stuck-Open) for troubleshooting) |
-| BLUE Platform | $\&#x1F534$ | Major electrical issues with the thruster protoboard. This platform is down until further notice. Troubleshooting on Feb 29 showed that there is significant shorting on the breadboard. Awaiting new thruster PCBs, or potentially, further troubleshooting of current board. No set schedule.|
+| BLACK Platform  | $\&#x1F7E2$ | Nominal |
+| BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal |
 
