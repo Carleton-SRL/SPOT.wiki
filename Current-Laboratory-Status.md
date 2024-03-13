@@ -4,7 +4,7 @@
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
 <!-- $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ : this is a Note -->
 
-Last updated: Mar 04, 2024 at 11:48:25
+Last updated: Mar 13, 2024 at 12:22:11
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
@@ -12,7 +12,7 @@ Last updated: Mar 04, 2024 at 11:48:25
 | BLACK Platform  | $\&#x1F7E2$ | Nominal |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
-| Air Compressor | $\&#x1F7E2$ | Nominal |
+| Air Compressor | $\&#x1F7E1$ | Reported loud leaking at regulator on Mar 13, 2024. Will be checked out on Mar 15, 2024. In the meantime, be vigilant with use. If something seems wrong, turn the compressor off immediately. |
 
 $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$: As of Feb 07, 2024, the StreamData.exe file has been updated on GitHub. It is recommended that all projects be remade in the latest software version [SPOT 4.0.0-RC.4-Hotfix.1](https://github.com/Carleton-SRCL/SPOT/releases/tag/4.0.0-RC.4-Hotfix.1) to avoid incompatibilities.
 
