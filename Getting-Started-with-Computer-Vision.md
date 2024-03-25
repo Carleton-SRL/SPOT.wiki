@@ -4,10 +4,12 @@ Computer vision is a branch of artificial intelligence involving digital systems
 
 
 ## SETUP Procedure
+This guide will help install all required coding languages, IDEs, and libraries necessary for Computer Vision.
 * [Computer Vision Setup Procedure (Windows Users)](https://github.com/Carleton-SRCL/SPOT/wiki/Computer-Vision-Setup-Procedure-(Windows))
 * [Computer Vision Setup Procedure (MAC OS Users)](https://github.com/Carleton-SRCL/SPOT/wiki/Computer-Vision-Setup-Procedure-(MAC-OS))
 
 ## Developed Functions
+These are the developed computer vision functions.
 * [ArUco Marker Generation (MarkerGenerator.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ArUco-Marker-Generation)
 #### Single Camera
 * [Single Camera Calibration (CalibrationProcedure.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration)
