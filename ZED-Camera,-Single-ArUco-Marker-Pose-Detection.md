@@ -55,16 +55,16 @@
 
 **Inputs**
 - _R_calibration_data_direc_ = "R_calibration_matrix.npy"
-   - Directory of the saved camera calibration matrix for right feed from [Stereovision_calibration.py](#Stereovision_calibrationpy).
+   - Directory of the saved camera calibration matrix for right feed from [stereovision_calibration.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Calibration).
 
 - _L_calibration_data_direc_ = "L_calibration_matrix.npy"
-   - Directory of the saved camera calibration matrix for left feed from [Stereovision_calibration.py](#Stereovision_calibrationpy).
+   - Directory of the saved camera calibration matrix for left feed from [stereovision_calibration.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Calibration).
 
 - _R_distortion_data_direc_  = "R_distortion_matrix.npy"
-   - Directory of the saved camera distortion matrix for right feed from [Stereovision_calibration.py](#Stereovision_calibrationpy).
+   - Directory of the saved camera distortion matrix for right feed from [stereovision_calibration.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Calibration).
 
 - _L_distortion_data_direc_  = "L_distortion_matrix.npy"
-   - Directory of the saved camera distortion matrix for left feed from [Stereovision_calibration.py](#Stereovision_calibrationpy).
+   - Directory of the saved camera distortion matrix for left feed from [stereovision_calibration.py](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Calibration).
 
 - _DICT_USED_ = "DICT_4X4_50"
    - The dictionary used for ArUco marker generation.
