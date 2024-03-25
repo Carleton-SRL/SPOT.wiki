@@ -128,3 +128,5 @@
    - This could take about 30 min to an hour.
 
 **You have now installed all required libraries!**
+
+**[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
