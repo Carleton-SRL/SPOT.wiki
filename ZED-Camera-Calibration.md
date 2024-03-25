@@ -119,7 +119,7 @@
 
 **Inputs**
 - _size_of_chessboard_squares_mm_
-   - As in the previous [CalibrationProcedure.py](#CalibrationProcedurepy), the same calibration is required, but this time for a stereo camera.
+   - Similar to the previous [CalibrationProcedure.py](#CalibrationProcedurepy), the same calibration is required, but this time for a stereo camera.
    - This variable represents the width in mm of a single square on the checker board.
 
 <p align="center">
