@@ -15,7 +15,7 @@ These are the developed computer vision functions.
 * [Single Camera Calibration (CalibrationProcedure.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration)
 * [Single Camera, Single ArUco Marker Pose Detection (Live_Pose_Det.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection)
 #### Stereo Camera (Single ArUco Marker)
-* [ZED Camera Calibration (stereovision_calibration.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Computer-Vision-Setup-Procedure-(MAC-OS))
+* [ZED Camera Calibration (stereovision_calibration.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Calibration)
 * [ZED Camera, Single ArUco Marker Pose Detection (stereovision.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection)
 #### Stereo Camera (Multiple ArUco Markers)
 * [Optimized ZED Camera Calibration (CCS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Optimized-ZED-Camera-Calibration)
