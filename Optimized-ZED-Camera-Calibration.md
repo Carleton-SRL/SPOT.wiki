@@ -267,7 +267,7 @@
 - _squareSize_
    - This is the real world measured size of the squares on the checkerboard in mm.
 - _chessboardSize_
-   - Like in [CalibrationProcedure.py](#CalibrationProcedurepy), the size of the chessboard is required to determine number of squares on the printout. This is determined by counting the number of columns and rows of full squares (+1). A board with 13 columns and 8 rows of full squares would be input as (14,9) due to it having 13+1 columns and 8+1 rows.
+   - Like in [CalibrationProcedure.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration), the size of the chessboard is required to determine number of squares on the printout. This is determined by counting the number of columns and rows of full squares (+1). A board with 13 columns and 8 rows of full squares would be input as (14,9) due to it having 13+1 columns and 8+1 rows.
 
 <p align="center">
    <img src="https://github.com/Carleton-SRCL/SPOT/assets/150611284/3e965dcf-cfd2-432c-9347-1dc56eb0396e" width="300">
