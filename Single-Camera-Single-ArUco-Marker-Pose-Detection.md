@@ -231,10 +231,10 @@
    - This is the width of the output video feed in pixels.
 
 - _calibration_data_direc_
-   - The directory of the saved camera calibration matrix generated in [CalibrationProcedure.py](#CalibrationProcedurepy).
+   - The directory of the saved camera calibration matrix generated in [CalibrationProcedure.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration).
 
 - _distortion_data_direc_
-   - The directory of the saved camera distortion matrix generated in [CalibrationProcedure.py](#CalibrationProcedurepy).
+   - The directory of the saved camera distortion matrix generated in [CalibrationProcedure.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration).
 
 **Outputs**
 - The superimposed detected pose and marker outline are output to and visible on a live camera feed.
