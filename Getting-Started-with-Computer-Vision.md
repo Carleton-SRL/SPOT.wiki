@@ -18,6 +18,6 @@ Computer vision is a branch of artificial intelligence involving digital systems
 #### Stereo Camera (Multiple ArUco Markers)
 * [Optimized ZED Camera Calibration (CCS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Optimized-ZED-Camera-Calibration)
 * [ZED Camera, Multiple ArUco Marker Pose Detection (BFD_RPY_Stereo.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multi%E2%80%90ArUco-Marker-Pose-Detection)
-* [ZED Camera, Multiple ArUco Marker (with Varying Size ArUco) Pose Detection (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Split-ZED-Camera-Feed-for-Calibration)
+* [ZED Camera, Multiple ArUco Marker Pose Detection (with Varying ArUco Size) (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Split-ZED-Camera-Feed-for-Calibration)
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
