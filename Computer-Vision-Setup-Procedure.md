@@ -129,4 +129,4 @@
 
 **You have now installed all required libraries!**
 
-**[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
+**[Click here to go BACK to "Getting Started with Computer Vision"](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
