@@ -1,4 +1,3 @@
-## SETUP Procedure
 ### Mac Users
 *Must have OS version up to at least 10.15.7, otherwise cannot work on Mac.*
 
