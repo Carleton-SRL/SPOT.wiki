@@ -61,6 +61,6 @@
    - This is the directory where the split left calibration images will be saved.
 
 **Outputs**
-- A live feed where the left and right sides of the stereovision camera are split into 2 separate video feeds (stacked: right on top, left on bottom). If the **K** is pressed, the left and right images will be saved to the previously selected directories.
+- A live feed where the left and right sides of the stereovision camera are split into 2 separate video feeds (stacked: right on top, left on bottom). If **K** is pressed, the left and right images will be saved to the previously selected directories.
 
 **[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
