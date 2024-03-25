@@ -9,13 +9,13 @@ Computer vision is a branch of artificial intelligence involving digital systems
 
 ## Developed Functions
 * [ArUco Marker Generation (MarkerGenerator.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ArUco-Marker-Generation)
-### Single Camera
+#### Single Camera
 * [Single Camera Calibration (CalibrationProcedure.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Calibration)
 * [Single Camera, Single ArUco Marker Pose Detection (Live_Pose_Det.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection)
-### Stereo Camera (Single ArUco Marker)
+#### Stereo Camera (Single ArUco Marker)
 * [ZED Camera Calibration (stereovision_calibration.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Computer-Vision-Setup-Procedure-(MAC-OS))
 * [ZED Camera, Single ArUco Marker Pose Detection (stereovision.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Single-ArUco-Marker-Pose-Detection)
-### Stereo Camera (Multiple ArUco Markers)
+#### Stereo Camera (Multiple ArUco Markers)
 * [Optimized ZED Camera Calibration (CCS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Optimized-ZED-Camera-Calibration)
 * [Multiple ArUco Marker Pose Detection (BFD_RPY_Stereo.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multi%E2%80%90ArUco-Marker-Pose-Detection)
 * [Multiple ArUco Marker (with Varying Size ArUco) Pose Detection (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Split-ZED-Camera-Feed-for-Calibration)
