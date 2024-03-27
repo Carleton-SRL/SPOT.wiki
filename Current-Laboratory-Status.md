@@ -14,9 +14,9 @@ Last updated: Mar 27, 2024 at 17:57:26
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
 
-$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$: As of Feb 07, 2024, the StreamData.exe file has been updated on GitHub. It is recommended that all projects be remade in the latest software version [SPOT 4.0.0-RC.4-Hotfix.1](https://github.com/Carleton-SRCL/SPOT/releases/tag/4.0.0-RC.4-Hotfix.1) to avoid incompatibilities.
-
 $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$: The Jetson Orin board has been installed on RED and has replaced the Jetson TX2. See IP address and password on [this page](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login).
+
+$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$: As of Feb 07, 2024, the StreamData.exe file has been updated on GitHub. It is recommended that all projects be remade in the latest software version [SPOT 4.0.0-RC.4-Hotfix.1](https://github.com/Carleton-SRCL/SPOT/releases/tag/4.0.0-RC.4-Hotfix.1) to avoid incompatibilities.
 
 $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$: As a courtesy to fellow researchers, please refill air tanks at the end-of-day if someone else is scheduled to use the lab the following day.
 
