@@ -9,7 +9,7 @@ Last updated: Mar 14, 2024 at 16:25:13
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F7E2$ | Nominal |
+| BLACK Platform  | $\&#x1F534$ | No WiFi communication until the new dongle is installed; temporarily out of commission. |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
