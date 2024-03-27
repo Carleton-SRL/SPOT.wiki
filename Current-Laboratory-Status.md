@@ -4,12 +4,12 @@
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
 <!-- $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ : this is a Note -->
 
-Last updated: Mar 14, 2024 at 16:25:13
+Last updated: Mar 27, 2024 at 17:57:26
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F534$ | No WiFi communication until the new dongle is installed; temporarily out of commission. |
+| BLACK Platform  | $\&#x1F7E2$ | Nominal |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
