@@ -23,7 +23,7 @@ These are the developed computer vision functions.
 * [ZED Camera, Multiple ArUco Marker Pose Detection with Varying ArUco Size (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multiple-ArUco-Marker-Pose-Detection-with-Varying-ArUco-Size)
 
 #### Object Detection
-* [Object Detection (not yet added)]
+* [Object Detection (ObjectDetection.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ObjectDetection.py))
 
 #### Final Product
 * [Pose/Distance (ArUco) and Object Detection (not yet added)]
