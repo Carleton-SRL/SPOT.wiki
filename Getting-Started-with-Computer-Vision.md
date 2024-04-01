@@ -20,7 +20,7 @@ These are the developed computer vision functions.
 #### Stereo Camera (Multiple ArUco Markers)
 * [Optimized ZED Camera Calibration (CCS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Optimized-ZED-Camera-Calibration)
 * [ZED Camera, Multiple ArUco Marker Pose Detection (BFD_RPY_Stereo.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multiple-ArUco-Marker-Pose-Detection)
-* [ZED Camera, Multiple ArUco Marker Pose Detection (with Varying ArUco Size) (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multiple-ArUco-Marker-Pose-Detection-(with-Varying-ArUco-Size))
+* [ZED Camera, Multiple ArUco Marker Pose Detection with Varying ArUco Size (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multiple-ArUco-Marker-Pose-Detection-(with-Varying-ArUco-Size))
 
 #### Object Detection
 * [Object Detection (not yet added)]
