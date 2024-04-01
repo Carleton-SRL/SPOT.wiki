@@ -26,6 +26,6 @@ These are the developed computer vision functions.
 * [Object Detection (ObjectDetection.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ObjectDetection.py))
 
 #### Final Product
-* [Pose/Distance (ArUco) and Object Detection (not yet added)]
+* [Pose/Distance (ArUco) and Object Detection (FinalProduct.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Pose-and-Distance-(ArUco)-and-Object-Detection-(FinalProduct.py))
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
