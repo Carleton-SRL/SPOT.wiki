@@ -7,7 +7,7 @@ Last updated: Mar 27, 2024 at 17:57:26
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F7E2$ | Nominal |
+| BLACK Platform  | $\&#x1F534$ | Major electrical shorting problems causing this platform to randomly shut off. Do not use. |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
