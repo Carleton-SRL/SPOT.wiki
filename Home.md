@@ -44,6 +44,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 ## Advanced Software Guides
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details (WIP)]() 
+* [Running Simulations without the GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Running-Simulations-without-the-GUI)
 * [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
