@@ -26,7 +26,7 @@ These are the developed computer vision functions.
 #### Object Detection
 * [Adaptive Object Detection and Image Processing (ADPT_HA.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Adaptive-Object-Detection-and-Image-Processing)
 * [Obstacle Detection Finalized (ODC_SS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Detection-Finalized)
-* [Object Detection (SDM_AC.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(SDM_AC.py))
+* [Obstacle Distance Determination through Depth Mapping (SDM_AC.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Distance-Determination-through-Depth-Mapping)
 
 #### Final Product
 * [Pose/Distance (ArUco) and Object Detection (FinalProduct.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Pose-and-Distance-(ArUco)-and-Object-Detection-(FinalProduct.py))
