@@ -23,7 +23,7 @@ These are the developed computer vision functions.
 * [ZED Camera, Multiple ArUco Marker Pose Detection with Varying ArUco Size (MultisizeAruco_CVIS_PPL_Integration_v6.py)](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera,-Multiple-ArUco-Marker-Pose-Detection-with-Varying-ArUco-Size)
 
 #### Object Detection
-* [Object Detection (ADPT_HA.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ObjectDetection.py))
+* [Adaptive Object Detection and Image Processing (ADPT_HA.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ADPT_HA.py))
 * [Object Detection (MULTI_AR_VIS_BASE_WO.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(MULTI_AR_VIS_BASE_WO.py))
 * [Object Detection (ODC_SS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ODC_SS.py))
 * [Object Detection (SDM_AC.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(SDM_AC.py))
