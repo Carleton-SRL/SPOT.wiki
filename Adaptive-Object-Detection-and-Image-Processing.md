@@ -209,7 +209,7 @@
 - Parameters
    - Various parameters are required for the image processing operations, such as kernel size for Gaussian blur, block size and constant for adaptive thresholding, kernel sizes for morphological operations, and minimum contour area.
 - Bounding Boxes
-   - Pre-detected bounding boxes within the image from *ANOTHER OBJECT DETECTION FILE*. 
+   - Detected bounding boxes within the image generated previously. 
 - Boolean Flags
    - These indicate whether to show intermediate images during processing and whether to save generated images.
 
