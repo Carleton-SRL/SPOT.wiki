@@ -535,7 +535,7 @@ position_of_obstacle = run_code(img, show_images, show_final_images, save_images
 </details>
 
 **Purpose**
-- This pipeline detects obstacles in camera images, creating bounding boxes around them. It aims to locate obstacles and their sizes relative to the camera's viewpoint, allowing safe navigation for the chaser platform. Additionally, it filters out bounding boxes near ArUco markers to avoid detecting the target platform as an obstacle.
+- This final version of obstacle detection code detects obstacles in camera images, creating bounding boxes around them. It aims to locate obstacles and their sizes relative to the camera's viewpoint, allowing safe navigation for the chaser platform. Additionally, it filters out bounding boxes near ArUco markers to avoid detecting the target platform as an obstacle.
 
 **Inputs**
 - Image
