@@ -2,7 +2,7 @@
 
 <details>
   <summary>Click here for raw code</summary>
-  ```
+   ```
       import cv2
     import numpy as np
     from datetime import datetime
@@ -196,7 +196,7 @@
             return tuple(overlap_boxes)
         else:
             return tuple(boxes_copy)
-  ```
+   ```
 </details>
 
 **Purpose**
