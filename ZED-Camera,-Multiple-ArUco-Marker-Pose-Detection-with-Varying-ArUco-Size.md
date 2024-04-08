@@ -370,6 +370,7 @@
 </details>
 
 **Purpose**
+
 The purpose of this function is to detect and determine the pose of the platforms using ArUco markers in a stereo camera setup. It achieves this by utilizing the OpenCV library for computer vision tasks such as marker detection and pose estimation. The function also calculates the position and orientation of the platforms relative to the table reference frame, incorporating camera calibration data and marker dictionaries. Additionally, it includes functions for converting rotation matrices to Euler angles and vice versa, along with tools for processing marker data and displaying the results in real-time using a graphical user interface.
 
 **Inputs**
