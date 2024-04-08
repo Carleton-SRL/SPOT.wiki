@@ -25,7 +25,7 @@ These are the developed computer vision functions.
 
 #### Object Detection
 * [Adaptive Object Detection and Image Processing (ADPT_HA.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Adaptive-Object-Detection-and-Image-Processing)
-* [Object Detection (ODC_SS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(ODC_SS.py))
+* [Obstacle Detection Finalized (ODC_SS.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Detection-Finalized)
 * [Object Detection (SDM_AC.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Object-Detection-(SDM_AC.py))
 
 #### Final Product
