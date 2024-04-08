@@ -369,6 +369,9 @@
   ```
 </details>
 
+**Purpose**
+The purpose of this function is to detect and determine the pose of the platforms using ArUco markers in a stereo camera setup. It achieves this by utilizing the OpenCV library for computer vision tasks such as marker detection and pose estimation. The pipeline also calculates the global position and orientation of the detected markers relative to the table reference frame, incorporating camera calibration data and marker dictionaries. Additionally, it includes functions for converting rotation matrices to Euler angles and vice versa, along with tools for processing marker data and displaying the results in real-time using a graphical user interface.
+
 **Inputs**
 - _Left_calibration_matrix.npy_
    - The calibration procedure estimates the intrinsic parameters such as focal lengths and optical centers of the left camera. The resulting camera matrix is then used for undistorting images and mapping 3D points to 2D image coordinates.
