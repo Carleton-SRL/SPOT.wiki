@@ -3,7 +3,7 @@
 <details>
   <summary>Click here for raw code</summary>
  
- ```python
+  ```python
     import cv2
     import numpy as np
     from datetime import datetime
