@@ -29,6 +29,6 @@ These are the developed computer vision functions.
 * [Obstacle Distance Determination through Depth Mapping (SDM_AC.py)](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Distance-Determination-through-Depth-Mapping)
 
 ### Final Code
-Functions _MULTI_AR_VIS_BASE_WO.PY_, _ODC_SS.py_, _SDM_AC.py_, _ADPT_HA.py_ cooperatively generate the final Computer Vision output sent to the Path Planning subteam.
+Functions [_MULTI_AR_VIS_BASE_WO.PY_](https://github.com/Carleton-SRCL/SPOT/wiki/ZED-Camera-Finalized-ArUco-Pose-Estimation), [_ODC_SS.py_](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Detection-and-Image-Processing), [_SDM_AC.py_](https://github.com/Carleton-SRCL/SPOT/wiki/Obstacle-Distance-Determination-through-Depth-Mapping), [_ADPT_HA.py](https://github.com/Carleton-SRCL/SPOT/wiki/Adaptive-Object-Detection-and-Image-Processing)_ cooperatively generate the final Computer Vision output sent to the Path Planning subteam.
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
