@@ -74,8 +74,7 @@
         return np.array([x, y, z])
     
     
-    def DnD(MARKER_SIZE, marker_corners, marker_IDs, frame, cam_mat, dist_coef, rVec, tVec, roll_dict, pitch_dict, yaw_dict,
-            timestamp, data_combined):
+    def DnD(MARKER_SIZE, marker_corners, marker_IDs, frame, cam_mat, dist_coef, rVec, tVec, roll_dict, pitch_dict, yaw_dict, timestamp, data_combined):
         # Detect and Draw
         rVec, tVec, _ = aruco.estimatePoseSingleMarkers(marker_corners, MARKER_SIZE, cam_mat, dist_coef)
         total_markers = range(0, marker_IDs.size)
@@ -107,45 +106,16 @@
             yaw_dict[ids[0]] = math.degrees(yaw_marker)
     
             data_combined.append(
-                [ids[0], roll_dict[ids[0]], pitch_dict[ids[0]], yaw_dict[ids[0]], tVec[i][0][0], tVec[i][0][1],
-                 tVec[i][0][2], timestamp])
+                [ids[0], roll_dict[ids[0]], pitch_dict[ids[0]], yaw_dict[ids[0]], tVec[i][0][0], tVec[i][0][1], tVec[i][0][2], timestamp])
     
             # Calculating the distance
             distance = np.linalg.norm(tVec[i])
     
             # Draw the pose of the marker
             point = cv.drawFrameAxes(frame, cam_mat, dist_coef, rVec[i], tVec[i], 4, 4)
-            cv.putText(
-                frame,
-                f"id: {ids[0]} Dist ('z'): {round(distance, 2)}",
-                top_right,
-                cv.FONT_HERSHEY_PLAIN,
-                1.0,
-                (0, 0, 255),
-                2,
-                cv.LINE_AA,
-            )
-            cv.putText(
-                frame,
-                f"x:{round(tVec[i][0][0], 1)} y: {round(tVec[i][0][1], 1)} ",
-                bottom_right,
-                cv.FONT_HERSHEY_PLAIN,
-                1.0,
-                (0, 0, 255),
-                2,
-                cv.LINE_AA,
-            )
-            cv.putText(
-                frame,
-                "RPY: R=%4.0f  P=%4.0f  Y=%4.0f" % (math.degrees(roll_marker), math.degrees(pitch_marker),
-                                                    math.degrees(yaw_marker)),
-                top_left,
-                cv.FONT_HERSHEY_PLAIN,
-                1.0,
-                (0, 125, 0),
-                2,
-                cv.LINE_AA,
-            )
+            cv.putText(frame, f"id: {ids[0]} Dist ('z'): {round(distance, 2)}", top_right, cv.FONT_HERSHEY_PLAIN, 1.0, (0, 0, 255), 2, cv.LINE_AA,)
+            cv.putText(frame, f"x:{round(tVec[i][0][0], 1)} y: {round(tVec[i][0][1], 1)} ", bottom_right, cv.FONT_HERSHEY_PLAIN, 1.0, (0, 0, 255), 2, cv.LINE_AA,)
+            cv.putText(frame, "RPY: R=%4.0f  P=%4.0f  Y=%4.0f" % (math.degrees(roll_marker), math.degrees(pitch_marker), math.degrees(yaw_marker)), top_left, cv.FONT_HERSHEY_PLAIN, 1.0, (0, 125, 0), 2, cv.LINE_AA,)
             # print(ids, "  ", corners)
         return frame, roll_dict, pitch_dict, yaw_dict, data_combined
     
@@ -187,10 +157,8 @@
         frame_right = Fullframe[0:h, w_c:w]
         R_gray_frame = cv.cvtColor(frame_right, cv.COLOR_BGR2GRAY)
         L_gray_frame = cv.cvtColor(frame_left, cv.COLOR_BGR2GRAY)
-        L_marker_corners, L_marker_IDs, reject = aruco.detectMarkers(L_gray_frame, marker_dict,
-                                                                     parameters=aruco.DetectorParameters())
-        R_marker_corners, R_marker_IDs, reject = aruco.detectMarkers(R_gray_frame, marker_dict,
-                                                                     parameters=aruco.DetectorParameters())
+        L_marker_corners, L_marker_IDs, reject = aruco.detectMarkers(L_gray_frame, marker_dict, parameters=aruco.DetectorParameters())
+        R_marker_corners, R_marker_IDs, reject = aruco.detectMarkers(R_gray_frame, marker_dict, parameters=aruco.DetectorParameters())
     
         time_stamp = time.time() - start_time
     
@@ -208,22 +176,12 @@
     
         # frame for display
         if L_marker_corners:
-            L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, combined_data_L = DnD(MARKER_SIZE, L_marker_corners, L_marker_IDs,
-                                                                                frame_left, \
-                                                                                L_cam_mat, L_dist_coef, r_vectors,
-                                                                                t_vectors, \
-                                                                                roll_dict_L, pitch_dict_L, yaw_dict_L,
-                                                                                time_stamp, data_combined_L)
+            L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, combined_data_L = DnD(MARKER_SIZE, L_marker_corners, L_marker_IDs, frame_left, L_cam_mat, L_dist_coef, r_vectors, t_vectors, roll_dict_L, pitch_dict_L, yaw_dict_L, time_stamp, data_combined_L)
         else:
             L_img = frame_left
     
         if R_marker_corners:
-            R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, combined_data_R = DnD(MARKER_SIZE, R_marker_corners, R_marker_IDs,
-                                                                                frame_right \
-                                                                                , R_cam_mat, R_dist_coef, r_vectors,
-                                                                                t_vectors, \
-                                                                                roll_dict_R, pitch_dict_R, yaw_dict_R,
-                                                                                time_stamp, data_combined_R)
+            R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, combined_data_R = DnD(MARKER_SIZE, R_marker_corners, R_marker_IDs, frame_right, R_cam_mat, R_dist_coef, r_vectors, t_vectors, roll_dict_R, pitch_dict_R, yaw_dict_R, time_stamp, data_combined_R)
         else:
             R_img = frame_right
     
