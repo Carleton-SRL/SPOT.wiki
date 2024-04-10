@@ -200,8 +200,7 @@
             else:
                 print("Failed Detection")
     
-        print("Determination Completed.\n Right Camera Points Found: {} \n Left Camera Points Found: {} \n" \
-              .format(len(imgpointsR), len(imgpointsL)))
+        print("Determination Completed.\n Right Camera Points Found: {} \n Left Camera Points Found: {} \n".format(len(imgpointsR), len(imgpointsL)))
         cv.destroyAllWindows()
         frameSize = gray_img_L.shape[::-1]
         print("Single Feed Frame Size: {}".format(frameSize))
