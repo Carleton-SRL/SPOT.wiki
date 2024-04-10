@@ -68,8 +68,7 @@
         # Now enter full diagnostic section
         if FullDiagnostic == True:
             N = len(imgesL)
-            mean_error_alt = calc_rms_stereo(objpoints, imgpointsL, imgpointsR, CamMatL, DistMatL, \
-                                             CamMatR, DistMatR, RotMat, TranslVec, LimgNames, RimgNames)
+            mean_error_alt = calc_rms_stereo(objpoints, imgpointsL, imgpointsR, CamMatL, DistMatL, CamMatR, DistMatR, RotMat, TranslVec, LimgNames, RimgNames)
             print("Alternative Error Calculation: {}".format(mean_error_alt))
             # DisplayRectifiedImage(CamMatL, DistMatL, CamMatR, DistMatR, frameSize,RotMat, TranslVec)
             # DisparityMap()
