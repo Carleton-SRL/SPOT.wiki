@@ -595,9 +595,7 @@ def Intake_image_Adaptive_output_one_boxes(img, show_images, save_img_q):
 
     ####################################################################################################################
     # Adaptive thresholding and other operations to process the image in preparation for contour finding
-    processed_img = ADPT_HA.process_img_adaptive(cropped_image, kernol_size_blur,
-                                                blockSize_adaptive, C_adaptive, kernol_size_morph_open,
-                                                kernol_size_morph_close, min_contour_area, show_images, save_images)
+    processed_img = ADPT_HA.process_img_adaptive(cropped_image, kernol_size_blur, blockSize_adaptive, C_adaptive, kernol_size_morph_open, kernol_size_morph_close, min_contour_area, show_images, save_images)
 
     # processed_img = process_img(cropped_image, kernol_size_blur, threshold_after_blur, kernol_size_morph_open,
     #             kernol_size_morph_close)
@@ -807,8 +805,8 @@ def calibrate_image(img, calib_data_path):
 def run_code(img, show_images_q, show_final_images_q, save_img_q):
 
     # To interface with Adrian's codes
-    img_processed, adjusted_left_bx, original_dimensions = Intake_image_Adaptive_output_one_boxes(img,
-                                                                                    show_images_q, save_img_q)
+    img_processed, adjusted_left_bx, original_dimensions = Intake_image_Adaptive_output_one_boxes(img, show_images_q, save_img_q)
+    
     if adjusted_left_bx == 1:
         return np.nan, np.nan
     else:
@@ -858,9 +856,7 @@ def run_code(img, show_images_q, show_final_images_q, save_img_q):
             if bottom > 1205:
                 bottom = 1205
 
-            distance = SDM_AC.find_obstacle_depth(img_processed, left, top, right,
-                                                  bottom, False, False,
-                                                  False, False)
+            distance = SDM_AC.find_obstacle_depth(img_processed, left, top, right, bottom, False, False, False, False)
 
             if distance == 1000:
                 return (np.nan, np.nan)
@@ -972,7 +968,6 @@ position_of_obstacle = run_code(img, show_images, show_final_images, save_images
 #
 # # To interface with Adrian's codes
 # img_processed, adjusted_left_bx, original_dimensions = Intake_image_Adaptive_output_one_boxes(img)
-
 # adjusted_left_bx_packaged = [adjusted_left_bx]
 # print('adjusted_left_bx', adjusted_left_bx)
 # print('adjusted_left_bx', adjusted_left_bx_packaged)
@@ -994,8 +989,7 @@ position_of_obstacle = run_code(img, show_images, show_final_images, save_images
 #
 # print("Box is over the center:", is_box_over_center)
 #
-# distance = SDM_AC.find_obstacle_depth(img_processed, left, top, right,
-#                                       bottom, False, False, False)
+# distance = SDM_AC.find_obstacle_depth(img_processed, left, top, right, bottom, False, False, False)
 #
 # # print("Distance is:", distance)
 #
