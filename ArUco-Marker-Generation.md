@@ -102,7 +102,7 @@
 
 
 **Purpose**
-- This function generates usable ArUco markers that can be printed and therefore used by cameras for pose detection.
+- This function generates ArUco markers that can be printed and therefore used by cameras for pose detection.
 
 **Input Variables**
 - _aruco_dict_
