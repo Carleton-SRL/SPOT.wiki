@@ -21,7 +21,7 @@
     import math
     import time
     
-    calib_data_path = r"/Users/EightApplesJohnson/Desktop/Uni/Fourth Year/Fall/MAAE 4907/On table Cal"
+    calib_data_path = r"/On table Cal"
     L_cam_mat = np.load(calib_data_path + '/Left_calibration_matrix.npy')
     R_cam_mat = np.load(calib_data_path + '/Right_calibration_matrix.npy')
     L_dist_coef = np.load(calib_data_path + '/Left_distortion_coefficients.npy')
@@ -29,7 +29,7 @@
     r_vectors = np.load(calib_data_path + '/RotationVector.npy')
     t_vectors = np.load(calib_data_path + '/TranslationVector.npy')
     
-    # calib_data_path = r"/Users/EightApplesJohnson/Desktop/SterCal_CCS_files/Camera_model.npy"
+    # calib_data_path = r"/Camera_model.npy"
     # camera_model = np.load(calib_data_path)
     # L_cam_mat = camera_model["ML"]
     # R_cam_mat = camera_model["MR"]
