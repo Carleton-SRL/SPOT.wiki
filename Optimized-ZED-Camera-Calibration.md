@@ -245,11 +245,7 @@
             print("Criteria:")
             print(criteria_stereo)
         # objectPoints, imagePoints1, imagePoints2, cameraMatrix1, distCoeffs1, cameraMatrix2, distCoeffs2, imageSize
-        retRMS, ML_s, dL_s, MR_s, dR_s, RotMat, TranslVec, EssenM, FundM = cv.stereoCalibrate(objpoints, \
-                                                                                              imgPL, imgPR, CamMatL, distL,
-                                                                                              CamMatR, distR, frmSz, \
-                                                                                              criteria=criteria_stereo,
-                                                                                              flags=ster_flags)
+        retRMS, ML_s, dL_s, MR_s, dR_s, RotMat, TranslVec, EssenM, FundM = cv.stereoCalibrate(objpoints, imgPL, imgPR, CamMatL, distL, CamMatR, distR, frmSz, criteria=criteria_stereo, flags=ster_flags)
     
         return retRMS, ML_s, dL_s, MR_s, dR_s, RotMat, TranslVec, EssenM, FundM
     
