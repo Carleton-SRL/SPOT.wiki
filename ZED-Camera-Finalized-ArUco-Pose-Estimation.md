@@ -4,7 +4,7 @@
   <summary>Click here for raw code</summary>
 
   ```python
-        import cv2 as cv
+    import cv2 as cv
     from cv2 import aruco
     import numpy as np
     import math
@@ -119,33 +119,33 @@
     
         # Retrieve the data dictionary from the main dictionary
         marker_data = Local_marker_positions.get(marker_id, {"R_local": np.zeros(3), "Y_4": 0.0, "Face": 0})  # Calls Marker Position Vector from Dictionary
-        R_local = marker_data["R_local"]                            # Position of the Marker in the Local Coordinate System (Origin at the center of the target platform)
-        Y_4 = marker_data["Y_4"]                                    # Distance From Top Surface of the Target Platform to Centre of the ArUco Marker (in [cm])
+        R_local = marker_data["R_local"] # Position of the Marker in the Local Coordinate System (Origin at the center of the target platform)
+        Y_4 = marker_data["Y_4"] # Distance From Top Surface of the Target Platform to Centre of the ArUco Marker (in [cm])
         Face = marker_data["Face"]
     
         # Calculate rotation matrix based on the pitch angle
-        C_2_theta = calculate_rotation_matrix(pitch_marker)         # Euler angle (in this case Pitch) is given in [rad]
+        C_2_theta = calculate_rotation_matrix(pitch_marker) # Euler angle (in this case Pitch) is given in [rad]
     
         # Additional calculations
-        Y_2 = Y_4 - Y_0                                             # Distance From the Centre of the ZED Camera to the Centre of the ArUco Marker (in [cm])
-        Z_y = math.sqrt((distance * distance) - (Y_2 * Y_2))        # Projection of Marker Distance to ZED Camera From the Side View (y-z) to the Top View (x-z)
+        Y_2 = Y_4 - Y_0 # Distance From the Centre of the ZED Camera to the Centre of the ArUco Marker (in [cm])
+        Z_y = math.sqrt((distance * distance) - (Y_2 * Y_2)) # Projection of Marker Distance to ZED Camera From the Side View (y-z) to the Top View (x-z)
     
-        X_2 = tVec[0][0][0]                                         # Translation Distance in the X-direction of the Marker Relative to the Centre of the ZED Camera (in [cm])
-        Z_2 = math.sqrt((Z_y * Z_y) - (X_2 * X_2))                  # Projection of Marker Distance to ZED Camera From the Side View (y-z) to the Top View (x-z)
+        X_2 = tVec[0][0][0] # Translation Distance in the X-direction of the Marker Relative to the Centre of the ZED Camera (in [cm])
+        Z_2 = math.sqrt((Z_y * Z_y) - (X_2 * X_2)) # Projection of Marker Distance to ZED Camera From the Side View (y-z) to the Top View (x-z)
     
         if is_left_frame:
             X_1 = X_1_L
         else:
             X_1 = X_1_R
     
-        R_global = np.dot(C_2_theta, R_local)                       # Converts From Local Reference Frame to Global Reference Frame
-        X_3 = -R_global[0]                                          # Translation Distance in X-direction of the Marker Relative to the Centre of the Target Platform in the Global Frame (in [cm])
-        Z_3 = -R_global[2]                                          # Translation Distance in Z-direction of the Marker Relative to the Centre of the Target Platform in the Global Frame (in [cm])
+        R_global = np.dot(C_2_theta, R_local) # Converts From Local Reference Frame to Global Reference Frame
+        X_3 = -R_global[0] # Translation Distance in X-direction of the Marker Relative to the Centre of the Target Platform in the Global Frame (in [cm])
+        Z_3 = -R_global[2] # Translation Distance in Z-direction of the Marker Relative to the Centre of the Target Platform in the Global Frame (in [cm])
     
-        Z_abs = (Z_1 + Z_2 + Z_3)                                   # Displacement in the Z-direction of the Centre of the Target Platform Relative to the Centre of the Chaser Platform (in [cm])
-        X_abs = (X_1 + X_2 + X_3)                                   # Displacement in the X-direction of the Centre of the Target Platform Relative to the Centre of the Chaser Platform (in [cm])
+        Z_abs = (Z_1 + Z_2 + Z_3) # Displacement in the Z-direction of the Centre of the Target Platform Relative to the Centre of the Chaser Platform (in [cm])
+        X_abs = (X_1 + X_2 + X_3) # Displacement in the X-direction of the Centre of the Target Platform Relative to the Centre of the Chaser Platform (in [cm])
     
-        R_abs = math.sqrt((Z_abs * Z_abs) + (X_abs * X_abs))        # Distance Between the Centre of the Target Platform and the Centre of the Chaser Platform (in [cm])
+        R_abs = math.sqrt((Z_abs * Z_abs) + (X_abs * X_abs)) # Distance Between the Centre of the Target Platform and the Centre of the Chaser Platform (in [cm])
     
         # Get the Global Orientation of the Target Platform
         Yaw = pitch_deg
@@ -342,9 +342,7 @@
     
         # frame for display
         if L_marker_corners:
-            L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, rVec_L, tVec_L = DnD(marker_sizes, L_marker_corners, L_marker_IDs, frame_left, \
-                                                                                               L_cam_mat, L_dist_coef, r_vectors, t_vectors, \
-                                                                                               roll_dict_L, pitch_dict_L, yaw_dict_L)
+            L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, rVec_L, tVec_L = DnD(marker_sizes, L_marker_corners, L_marker_IDs, frame_left, L_cam_mat, L_dist_coef, r_vectors, t_vectors, roll_dict_L, pitch_dict_L, yaw_dict_L)
     
             # Calculate and Append the Calculated Centre to Centre Distance and Global Yaw Angle to the List for Left Frame
             for i, ids in enumerate(L_marker_IDs):
@@ -359,9 +357,7 @@
             L_img = frame_left
     
         if R_marker_corners:
-            R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, rVec_R, tVec_R = DnD(marker_sizes, R_marker_corners, R_marker_IDs, frame_right, \
-                                                                                               R_cam_mat, R_dist_coef, r_vectors, t_vectors, \
-                                                                                               roll_dict_R, pitch_dict_R, yaw_dict_R)
+            R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, rVec_R, tVec_R = DnD(marker_sizes, R_marker_corners, R_marker_IDs, frame_right, R_cam_mat, R_dist_coef, r_vectors, t_vectors, roll_dict_R, pitch_dict_R, yaw_dict_R)
     
             # Calculate and Append the Calculated Centre to Centre Distance and Global Yaw Angle to the List for Right Frame
             for i, ids in enumerate(R_marker_IDs):
