@@ -29,9 +29,9 @@
         squareSize = 18  # measured square size in world units (mm)
         chessboardSize = (14, 9)  # size of checker board used (number of squares in col and rows +1)
         Export = True
-        ExportDirectory = r'/Users/EightApplesJohnson/Desktop/Uni/Fourth Year/Fall/MAAE 4907/On table Cal'
-        ImageDirectoryR = r'/Users/EightApplesJohnson/Desktop/Uni/Fourth Year/Fall/MAAE 4907/On table Cal/ImagesRef/stereoright/*.png'  # directory to cal images
-        ImageDirectoryL = r'/Users/EightApplesJohnson/Desktop/Uni/Fourth Year/Fall/MAAE 4907/On table Cal/ImagesRef/stereoleft/*.png'
+        ExportDirectory = r'/On table Cal'
+        ImageDirectoryR = r'/*.png'  # directory to cal images
+        ImageDirectoryL = r'/*.png'
         FullDiagnostic = True  # Config T/F to run full error diagnositc, set to false to simply output the stereo calibration files
     
         # Full diagnostic Settings
