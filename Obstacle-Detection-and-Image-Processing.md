@@ -30,59 +30,33 @@ Once code is working well, these will be replaced by live video feed
 
 ensure only one image is uncommented out at once, otherwise it might not grab the image needed'''
 # worst case scenario
-#img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_55_09_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_11.jpg'
+# img_path = r'C:\image.jpg'
+# img_path = r'C:\image.jpg'
 
 
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20240322_15_38_35_Pro.jpg'
+# img_path = r'C:\image.jpg'
 
 # img Used for building this code that this code works
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_46_59_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_49_14_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_47_05_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_48_07_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_48_14_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_50_26_Pro.jpg'
-# img_path  =r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_48_17_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_50_34_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_50_57_Pro.jpg'
+# img_path = r'C:\image.jpg'
 
 # dosent work yet
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_50_52_Pro.jpg'
+# img_path = r'C:\image.jpg'
 
 
 # Testing measurments of distance estimation
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_1.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_5.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_6.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_8.jpg'  # DOSENT WORK
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_9.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_10.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_11.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_12.jpg'        #example where merging is bad
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\ryan measurments\Measure_13.jpg'  # example where merging is bad
+# img_path = r'C:\Measure_1.jpg'
+
 
 # lighting that works
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_52_46_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_54_21_Pro.jpg'
+# img_path = r'C:\WIN_20231212_17_52_46_Pro.jpg'
 
 # Lighting that dosent work (issue with the checking for simmilar size of boxes?)
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_52_50_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_54_14_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_52_51_Pro (2).jpg' #dosent work
-img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_52_47_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_54_25_Pro.jpg' #almost works
+# img_path = r'C:\WIN_20231212_17_52_50_Pro.jpg'
 
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_52_51_Pro.jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_53_10_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_53_14_Pro (3).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_54_30_Pro (2).jpg'   #merging is required
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_55_13_Pro (2).jpg'
+# img_path = r'C:\WIN_20231212_17_52_51_Pro.jpg'
 
 # lighting and half in frame
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_55_45_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_55_56_Pro (2).jpg'
-# img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17_56_11_Pro.jpg'
+# img_path = r'C:\WIN_20231212_17_55_45_Pro.jpg'
 
 
 ########################################################################################################################
@@ -120,10 +94,8 @@ img_path = r'C:\Users\shaes\Desktop\MAAE_4907\Img_For_Code_Build\WIN_20231212_17
 #
 # resize_factor = 34
 #
-# calib_data_path = (r"Big")
-# # calib_data_path = r'C:\Users\shaes\Desktop\MAAE_4907\Calib_Data\Big'
-# # calib_data_path = r'C:\Users\shaes\Desktop\MAAE_4907\Calib_Data\Big'
-# output_file_path = r'C:\Users\shaes\Desktop\MAAE_4907\Final report images'
+# calib_data_path = r'C:\CalibrationFolder'
+# output_file_path = r'C:\FinalImages'
 
 
 
@@ -154,9 +126,9 @@ similarity_threshold_percentage = 20
 resize_factor = 34
 
 calib_data_path = (r"Big")
-# calib_data_path = r'C:\Users\shaes\Desktop\MAAE_4907\Calib_Data\Big'
-# calib_data_path = r'C:\Users\shaes\Desktop\MAAE_4907\Calib_Data\Big'
-output_file_path = r'C:\Users\shaes\Desktop\MAAE_4907\Final report images'
+# calib_data_path = r'C:\CalibrationFolder'
+# calib_data_path = r'C:\CalibrationFolder'
+output_file_path = r'C:\OutputFolder'
 
 
 
