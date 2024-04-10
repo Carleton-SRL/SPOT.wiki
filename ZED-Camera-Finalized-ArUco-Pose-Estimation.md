@@ -472,10 +472,8 @@
     # frame_right = Fullframe[0:h, w_c:w]
     # R_gray_frame = cv.cvtColor(frame_right, cv.COLOR_BGR2GRAY)
     # L_gray_frame = cv.cvtColor(frame_left, cv.COLOR_BGR2GRAY)
-    # L_marker_corners, L_marker_IDs, reject = aruco.detectMarkers(L_gray_frame, marker_dict,
-    #                                                              parameters=aruco.DetectorParameters())
-    # R_marker_corners, R_marker_IDs, reject = aruco.detectMarkers(R_gray_frame, marker_dict,
-    #                                                              parameters=aruco.DetectorParameters())
+    # L_marker_corners, L_marker_IDs, reject = aruco.detectMarkers(L_gray_frame, marker_dict, parameters=aruco.DetectorParameters())
+    # R_marker_corners, R_marker_IDs, reject = aruco.detectMarkers(R_gray_frame, marker_dict, parameters=aruco.DetectorParameters())
     #
     # # Ensures that rVec and tVec are Defined Outside the Loop
     # rVec_L = None
@@ -499,10 +497,7 @@
     #
     # # frame for display
     # if L_marker_corners:
-    #     L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, rVec_L, tVec_L = DnD(marker_sizes, L_marker_corners, L_marker_IDs,
-    #                                                                        frame_left, \
-    #                                                                        L_cam_mat, L_dist_coef, r_vectors, t_vectors, \
-    #                                                                        roll_dict_L, pitch_dict_L, yaw_dict_L)
+    #     L_img, roll_dict_L, pitch_dict_L, yaw_dict_L, rVec_L, tVec_L = DnD(marker_sizes, L_marker_corners, L_marker_IDs, frame_left, L_cam_mat, L_dist_coef, r_vectors, t_vectors, roll_dict_L, pitch_dict_L, yaw_dict_L)
     #
     #     # Calculate and Append the Calculated Centre to Centre Distance and Global Yaw Angle to the List for Left Frame
     #     for i, ids in enumerate(L_marker_IDs):
@@ -518,10 +513,7 @@
     #     L_img = frame_left
     #
     # if R_marker_corners:
-    #     R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, rVec_R, tVec_R = DnD(marker_sizes, R_marker_corners, R_marker_IDs,
-    #                                                                        frame_right, \
-    #                                                                        R_cam_mat, R_dist_coef, r_vectors, t_vectors, \
-    #                                                                        roll_dict_R, pitch_dict_R, yaw_dict_R)
+    #     R_img, roll_dict_R, pitch_dict_R, yaw_dict_R, rVec_R, tVec_R = DnD(marker_sizes, R_marker_corners, R_marker_IDs, frame_right, R_cam_mat, R_dist_coef, r_vectors, t_vectors, roll_dict_R, pitch_dict_R, yaw_dict_R)
     #
     #     # Calculate and Append the Calculated Centre to Centre Distance and Global Yaw Angle to the List for Right Frame
     #     for i, ids in enumerate(R_marker_IDs):
