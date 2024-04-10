@@ -44,9 +44,7 @@
         resized_image = cv2.resize(image, dim, interpolation=cv2.INTER_AREA)
         return resized_image
     
-    def process_img_adaptive(img_to_process, kernol_size_blur, blockSize_adaptive, C_adaptive,
-                                kernol_size_morph_open, kernol_size_morph_close, min_contour_area,
-                             show_images_q, save_images_q):
+    def process_img_adaptive(img_to_process, kernol_size_blur, blockSize_adaptive, C_adaptive, kernol_size_morph_open, kernol_size_morph_close, min_contour_area, show_images_q, save_images_q):
     
         # B, G, R = cv2.split(img_to_process)
         # B = cv2.equalizeHist(B)
@@ -75,8 +73,7 @@
             save_image(img, "Gaussian Blur  (3)")
     
         # apply threshold
-        thresh = cv2.adaptiveThreshold(img, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
-                                       cv2.THRESH_BINARY_INV, blockSize_adaptive, C_adaptive)
+        thresh = cv2.adaptiveThreshold(img, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY_INV, blockSize_adaptive, C_adaptive)
     
         if show_images_q:
             cv2.imshow('Adaptive Threshold', resize_for_display(thresh, scale_percent))
