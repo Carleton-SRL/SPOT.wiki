@@ -19,12 +19,7 @@
     Dictionary type needs to match the ARUCO code size, adjust in both your command and variable DICT_USED below
     
     Sample Command:-
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\singlemarkers.jpg --type DICT_6X6_1000
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\Sc_notape_1.png --type DICT_4X4_50
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\yep.png --type DICT_4X4_50
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\Screenshot_binder.png --type DICT_4X4_50
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\DoubleBinder.png --type DICT_4X4_50
-    python Pose_Detection.py --image C:\Users\shaes\OneDrive\Desktop\MAAE_4907\WIN_20230920_09_53_15_Pro.mp4 --type DICT_4X4_50
+    python Pose_Detection.py --image C:\Directory\image.jpg --type DICT_6X6_1000
     
     python Live_Pose_Det.py --type DICT_4X4_50
     """
