@@ -15,7 +15,7 @@
         - Austin Dahlseide
     """
     
-    calib_data_path = r"C:\Users\shiny\OneDrive\Desktop\MAAE4907\ComputerVision\Calibdata\On_Table_Cal"
+    calib_data_path = r"C:\On_Table_Cal"
     L_cam_mat = np.load(calib_data_path + '/Left_calibration_matrix.npy')
     R_cam_mat = np.load(calib_data_path + '/Right_calibration_matrix.npy')
     L_dist_coef = np.load(calib_data_path + '/Left_distortion_coefficients.npy')
