@@ -25,7 +25,7 @@
       Method_Select = 2 # 1 == single, 2 == multiple
       Export = 1
       PltMarkers = 0
-      ExportDir = r'/Users/finni/Documents/PycharmProjects/CapstoneTest/Photos/MarkerExports'
+      ExportDir = r'/Directory'
       preDir = os.getcwd()
 
       if Method_Select == 1:
