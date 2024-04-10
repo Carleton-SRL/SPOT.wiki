@@ -9,7 +9,7 @@
     from datetime import datetime
     import os
     
-    output_file_path = r'C:\Users\shaes\Desktop\MAAE_4907\Final report images'
+    output_file_path = r'C:\images'
     scale_percent = 34
     
     def middleBoxCheck(boxes):
