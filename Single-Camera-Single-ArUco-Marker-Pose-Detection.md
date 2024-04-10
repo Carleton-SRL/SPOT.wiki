@@ -15,7 +15,7 @@
 
     r"""
     
-    (needs to be run inside) (venv) PS C:\users\shaes\PycharmProjects\PythonProject
+    (needs to be run inside) (venv) PS C:\Directory
     Dictionary type needs to match the ARUCO code size, adjust in both your command and variable DICT_USED below
     
     Sample Command:-
