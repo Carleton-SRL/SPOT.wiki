@@ -49,11 +49,7 @@
         ML_i, DL_i, MR_i, DR_i = InitialSingleCamCal(objpoints, imgpointsL, imgpointsR, frameSize, FullDiagnostic)
     
         # Complete Stereo Calibration using initial camera guesses
-        retRMS, CamMatL, DistMatL, CamMatR, DistMatR, RotMat, TranslVec, EssenM, FundM = StereoCal(objpoints, \
-                                                                                                   imgpointsL, imgpointsR,
-                                                                                                   ML_i, DL_i, MR_i, DR_i,
-                                                                                                   frameSize,
-                                                                                                   FullDiagnostic)
+        retRMS, CamMatL, DistMatL, CamMatR, DistMatR, RotMat, TranslVec, EssenM, FundM = StereoCal(objpoints, imgpointsL, imgpointsR, ML_i, DL_i, MR_i, DR_i, frameSize, FullDiagnostic)
     
         print("Returned RMS Error for Stero Cal: {}".format(retRMS))
     
