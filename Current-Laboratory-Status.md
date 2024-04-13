@@ -2,13 +2,13 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Apr 2, 2024 at 20:54:26
+Last updated: Apr 13, 2024 at 12:22:55
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
-| BLACK Platform  | $\&#x1F7E1$ | BLACK’s panels and docking port are on BLUE; This platform can be used, but beware of an intermittent power problem |
-| BLUE Platform | $\&#x1F7E1$ | BLUE’s panels are on BLACK; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
+| BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
+| BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
 
