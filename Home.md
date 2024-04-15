@@ -114,5 +114,6 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 ## Software Archive
 
 * [Click here to access all past versions of the SPOT software and any CAD files](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
+* [Click here to download the project files for the Capstone 2024-2024 experiment](https://www.dropbox.com/scl/fi/0et8e3hy3cm6zichuv9vv/Capstone-2023-2024-Project.zip?rlkey=dks2tk8mojmy6mbgrloushsx0&dl=0)
 
 
