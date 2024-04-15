@@ -2,11 +2,11 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Apr 13, 2024 at 12:22:55
+Last updated: Apr 15, 2024 at 16:39:55
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | $\&#x1F7E2$ | Nominal; Docking port is currently in +x-direction in body frame. |
+| RED Platform  | $\&#x1F7E2$ | Nominal; Arm is currently attached |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
