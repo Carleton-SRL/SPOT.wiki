@@ -1,10 +1,10 @@
 When you are ready to shut down for the day, follow these steps to put away the platforms:
 
-1. Prepare the block of wood or structure upon which you will store the platform. At the moment of writing this, there are three piece of wood that are used to hold the platforms.
+1. Prepare the platform stand upon which you will store the platform.
 
 2. From the GUI, navigate to the `Direct Hardware Controls` tab. Click `Pucks On` for whichever platform you want to remove from the table first. Only float one platform at a time.
 
-3. Once the platform is floating, grip it firmly from below and lift evenly. Carefully carry the platform over to the wooden block or structure. With the help of your lab partner, carefully deposit the platform onto the wood. Take extra care to not allow the pucks to touch the table or the wood.
+3. Once the platform is floating, grip it firmly from below and lift evenly. Carefully carry the platform over to the stand. With the help of your lab partner, carefully deposit the platform onto the stand. Take extra care to not allow the pucks to touch the table or the stand.
 
 4. Once the platform has been safely deposited, unscrew the pin that allows airflow into the thrusters and pucks. Turn counterclockwise (facing the pressure gauges) until you see the pressure readings decreasing.
 
