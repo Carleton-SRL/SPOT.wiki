@@ -1,6 +1,6 @@
 When you are ready to shut down for the day, follow these steps to put away the platforms:
 
-1. Prepare the platform stand upon which you will store the platform.
+1. Prepare the platform stand upon which you will store the platform. Note the proper orientation of the platform and platform stand so as to not squash the pucks and plumbing.
 
 2. From the GUI, navigate to the `Direct Hardware Controls` tab. Click `Pucks On` for whichever platform you want to remove from the table first. Only float one platform at a time.
 
