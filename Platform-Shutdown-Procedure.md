@@ -14,4 +14,10 @@ When you are ready to shut down for the day, follow these steps to put away the 
 
 6. Repeat this process for any other platforms on the table.
 
+----
+
+If this is the end of the day and you need to clean up, follow the [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures) procedure.
+
+----
+
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
