@@ -49,6 +49,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
 * [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
+* [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
