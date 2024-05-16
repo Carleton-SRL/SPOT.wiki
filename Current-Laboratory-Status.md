@@ -6,7 +6,7 @@ Last updated: Apr 20, 2024 at 10:28:28
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | $\&#x1F7E2$ | Nominal; Arm is attached but unplugged |
+| RED Platform  | $\&#x1F7E2$ | Nominal |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
