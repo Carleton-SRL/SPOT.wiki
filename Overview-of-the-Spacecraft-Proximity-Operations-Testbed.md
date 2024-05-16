@@ -30,7 +30,7 @@ The opening and closing of the thrusters is controlled by normally-closed soleno
 
 ## PhaseSpace X2E Motion Tracking System
 
-To determine the ground-truth position of the platforms during an experiment, an array of eight PhaseSpace motion capture cameras track the inertial position of light emitting diodes (LEDs), each with their own unique pulse frequency. The reported resolution of this camera system is 0.01 mm, and position measurements are made in x, y, and z directions. Both platforms have 4 LEDs, with one located at each corner of the platform’s top panel. Using these, the PhaseSpace software can derive the quaternions of the rigid body to provide a measurement of the attitude, as well as track the center of gravity positions of the spacecraft in inertial space. 
+To determine the ground-truth position of the platforms during an experiment, an array of ten PhaseSpace motion capture cameras track the inertial position of light emitting diodes (LEDs), each with their own unique pulse frequency. The reported resolution of this camera system is 0.01 mm, and position measurements are made in x, y, and z directions. Both platforms have 4 LEDs, with one located at each corner of the platform’s top panel. Using these, the PhaseSpace software can derive the quaternions of the rigid body to provide a measurement of the attitude, as well as track the center of gravity positions of the spacecraft in inertial space. 
 
 <img width="768" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/57c93e80-eb3d-44b9-80ea-669cc70bcb00">
 
