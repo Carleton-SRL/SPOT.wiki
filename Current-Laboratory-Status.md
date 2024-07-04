@@ -2,14 +2,14 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Apr 20, 2024 at 10:28:28
+Last updated: Jul 04, 2024 at 09:17:28
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
-| PhaseSpace | $\&#x1F7E2$ | Nominal |
+| PhaseSpace | $\&#x1F534$ | not currently working, issue will be diagnosed in the next few days |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
 
 
