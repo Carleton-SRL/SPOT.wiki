@@ -2,15 +2,15 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Jul 08, 2024 at 11:25:28
+Last updated: Jul 12, 2024 at 17:10:53
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | $\&#x1F7E2$ | Nominal |
+| RED Platform  | $\&#x1F7E1$ | LED battery connection faulty |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
 | BLUE Platform | $\&#x1F7E2$ | Nominal; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
-| Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
+| Air Compressor | $\&#x1F534$ | Leaking, o-ring needs to be replaced; A faulty part was replaced Mar 14, 2024 |
 
 
 
