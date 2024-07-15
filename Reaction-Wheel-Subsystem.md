@@ -1,12 +1,23 @@
-A reaction wheel was built for attitude control purposes. Due to the limited budget of the lab, a reaction wheel was designed and built in-house. 
+> [!WARNING]
+> Note that the reaction wheel is no longer in use.
 
-Note that the reaction wheel is no longer in use.
+A reaction wheel was built for attitude control purposes. Due to the limited budget of the lab, a reaction wheel was designed and built in-house. This page serves to document the performance of the reaction wheel that was previously used in the lab. The following table lists the parts that were machined or purchased to construct the reaction wheel.
 
----------
+<!-- ![Reaction wheel component list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rwa_Table_A7.png) -->
 
-The following table lists the parts that were machined or purchased to construct the reaction wheel.
-
-![Reaction wheel component list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rwa_Table_A7.png)
+| Name | Manufacturer (Supplier) | Part Number | Quantity |
+| --------------- | --------------- | --------------- | --------------- |
+| Wheel | SRCL & Machine Shop Staff | rwa_wheel.sldprt | 1 | 
+| Support Cylinder| SRCL & Machine Shop Staff | rwia_top_tube.sldprt | 1 | 
+| Base Plate| SRCL & Machine Shop Staff | rwia_bottom_plate.sldprt | 1 | 
+| Bearing Holder| SRCL & Machine Shop Staff | rwia_top_plate.sldprt | 1 | 
+| Motor to Wheel Adaptor | SRCL, 3D Printed | rwia_adaptor.sldprt | 5 | 
+| Thrust Bearing | NTN (General Bearing Service) | 51104 | 1 | 
+| Motor | Maxon Motors (Electromate) | 339260 | 1 | 
+| Gearbox | Maxon Motors (Electromate) | 143980 | 1 | 
+| Motor Controller| Maxon Motors (Electromate) | 466023 | 1 | 
+| Flexprint Adaptor | Molex | 52207-1133 | 1 |
+| Breakout Board | Adafruit | 1325 | 1 |
 
 Drawings of the machined parts are available in the Drawings and Solid Model folders located [here](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Reaction%20Wheel). Design Calculations are in the located [here](https://github.com/Carleton-SRCL/SPOT/tree/main/CAD_Files/Reaction%20Wheel/Design) and are summarized as follows:
 
