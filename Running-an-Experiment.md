@@ -60,7 +60,9 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 11. Once the cameras are ON and the code has been deployed, you are ready to start the experiment. Communicate with your lab partner regarding what you expect to happen, and ensure that all sides of the table are covered by someone. 
 
-**IN AN EMERGENCY, get control of the platforms FIRST. Once you are sure the platforms will not leave the table, you can have someone press the e-stop, and then you can stop the experiment.**
+
+> [!WARNING] 
+> **IN AN EMERGENCY, get control of the platforms FIRST. Once you are sure the platforms will not leave the table, you can have someone press the e-stop, and then you can stop the experiment.**
 
 12. To start an experiment, click on the "Start Experiment" button. As soon as you press the button, the internal clock for the experiment will start counting up. By default, the platforms should:
 
@@ -74,7 +76,8 @@ Once the cameras are connected, you will also notice a few other things. Below t
 
 13. Once the platforms have stopped floating, you can terminate the experiment by clicking on the "Stop Experiment" button. If the experiment has been successfully ended, the LEDs will turn off. 
 
-**IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW.**
+> [!TIP] 
+> **IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW.**
 
 14. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you can corrupt and lose the data. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
 
