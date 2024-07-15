@@ -1,4 +1,7 @@
-Before conducting an experiment, it is necessary to prepare the granite table and platforms. These steps MUST be completed prior to any experiment. Failure to do so could, at worst, result in damage to the platforms or the granite table.
+Before conducting an experiment, it is necessary to prepare the granite table and platforms. These steps MUST be completed prior to any experiment. 
+
+> [!CAUTION]
+> Failure to properly prepare the lab could, at worst, result in damage to the platforms or the granite table.
 
 ## Preparing the Table
 To remove the table cover, perform the steps outlined below or in this video: https://youtu.be/SlMJ5HH1QAo
@@ -7,14 +10,17 @@ To remove the table cover, perform the steps outlined below or in this video: ht
 
 2. With each person on one side of the table, fold the cover by following these figures:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold1-1.png)
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold2-1.png)
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold3-1.png)
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold4-1.png)
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold5-1.png)
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold6-1.png)
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold1-1.png">
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold2-1.png">
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold3-1.png">
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold4-1.png">
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold5-1.png">
+<img width="700" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fold6-1.png">
 
-Place the folded cover on a chair or a clean surface. It is CRITICAL to NOT contaminate the felt-side of the cover!
+Place the folded cover on a chair or a clean surface. 
+
+> [!WARNING]
+> It is CRITICAL to NOT contaminate the felt-side of the cover!
 
 ## Table Cleaning Procedures
 
@@ -24,27 +30,27 @@ If extra cleaning is required, spray isopropyl alcohol (location described here:
 
 ## Preparing the Platforms
 
-To prepare the platforms for experiments, they must be fully assembled and have their batteries charged. They must also have a filled air tank installed. Note that you may need to remove the face cover as the hole for the air tank is not longer wide enough for the latest air tanks. A demonstration video is available here: https://youtu.be/4xL3vRoF7FE
+To prepare the platforms for experiments, they must be fully assembled and have their batteries charged. They must also have a filled air tank installed. Note that you may need to remove the acrylic face cover to insert the air tank. A demonstration video is available here: https://youtu.be/4xL3vRoF7FE
 
 1. Unscrew the cap on the air tank and remove it by rotating it counter-clockwise:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_1.png)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_1.png">
 
 2. Once removed, line up the tank with the attachment located on the lowest deck of the platform. Rotate the tank clockwise to attach it:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_2.png)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_2.png">
 
 3. Rotate the platform so that you have access to the valve and can see the pressure gauges:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_3.png)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_3.png">
 
 4. You will now need to rotate the valve clockwise and looking at it to allow air to flow from the tank into the system:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_4.png)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_4.png">
 
 5. Assuming you have done so correctly, you should now see the pressure gauges increase:
 
-![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/inst_air_tank_5.png">
 
 The next step is to ensure their air bearings have been cleaned (as shown in this video demonstration - https://youtu.be/eQQ0q6dXufQ):
 
@@ -57,14 +63,17 @@ The next step is to ensure their air bearings have been cleaned (as shown in thi
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/32bf33a6-db12-4c43-be77-6f8d4f149dc9)
 
-8. Take a Kimwipe and liberally spray some alcohol on it. NOTE: isopropyl alcohol can damage the platform panels, so be careful.
+8. Take a Kimwipe and liberally spray some alcohol on it. 
+
+> [!WARNING]
+> Isopropyl alcohol can damage the platform panels, so be careful.
+
 9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for a few seconds (1-2 should suffice). 
 
-You must also confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One is connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. 
+Confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. 
 
-NOTE: When running an experiment, sometimes the LEDs do not turn on. If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
+## Next Step
 
-1. Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
-2. Sometimes the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
+Follow this guide to [run your experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment/_edit).
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
