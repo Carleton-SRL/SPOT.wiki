@@ -1,4 +1,4 @@
-There is an open issue where sometimes a thruster will be stuck open. This typically occurs when a platform is left on for some amount of time without cycling any GPIO pins. The going theory is that this is related to the circuitry on the the platform. At this time, the problem is mostly related to RED.
+There is an open issue where sometimes a thruster will be stuck open. This typically occurs when a platform is left on for some amount of time without cycling any GPIO pins. The going theory is that this is related to the circuitry on the platform. At this time, the problem is mostly related to RED.
 
 To temporarily resolve this problem, try the following:
 
