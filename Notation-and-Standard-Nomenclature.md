@@ -18,7 +18,11 @@ _Inertial and relative states of each platform_:
 * Chaser pose relative to target: $\mathbf{r}_{ct} = \mathbf{x}_c - \mathbf{x}_t $
 * Chaser pose relative to obstacle: $\mathbf{r}_{co} = \mathbf{x}_c - \mathbf{x}_o $
 
-_Reference Frames_:
-* Inertial reference frame unit vectors: $\vec{I}_x$, $\vec{I}_y$
-* Body-fixed reference frame unit vectors (general): $\vec{B_x}$, $\vec{B}_{y}$
-  * For each specific platform, the preceding subscript specifies the platform. For example, the chaser platform has a body-fixed reference frame unit vector $\vec{B}_{c,x}$ 
+_Reference Frames_ (using \mathcal{} command):
+* Inertial reference frame unit vectors: $\vec{\mathcal{I}}_x$, $\vec{\mathcal{I}}_y$
+* Body-fixed reference frame unit vectors (general): $\vec{\mathcal{B}}_x$, $\vec{\mathcal{B}}_y$
+   * For each specific platform, the superscript specifies the platform. 
+   * The chaser platform has body-fixed reference frame unit vectors $\vec{\mathcal{B}}_x^C$, $\vec{\mathcal{B}}_y^C$
+   * The target platform has body-fixed reference frame unit vectors $\vec{\mathcal{B}}_x^T$, $\vec{\mathcal{B}}_y^T$
+   * The obstacle platform has body-fixed reference frame unit vectors $\vec{\mathcal{B}}_x^O$, $\vec{\mathcal{B}}_y^O$
+  <!-- * For each specific platform, the preceding subscript specifies the platform. For example, the chaser platform has a body-fixed reference frame unit vector $\vec{B}_{c,x}$ -->
