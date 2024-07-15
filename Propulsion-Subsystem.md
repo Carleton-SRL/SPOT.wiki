@@ -7,11 +7,11 @@ The propulsion system passes compressed air through nozzles to generate thrust t
 
 The nozzle is attached to the output of the solenoid valve, using some spare tubing. The figure below shows the solenoid valve and nozzle assembly.
 
-![Solenoid valve and nozzle](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle.jpg)
+<img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle.jpg>
 
 It is desirable to have the solenoid valve very close to the nozzle, such that when the valve is closed, only a small amount of air remains in the lines that is expelled as residual thrust. The thrusters are mounted with hot glue to the underside of the bus deck. Small cutouts have been machined into the bus deck where the nozzles expel their exhaust, as shown below.
 
-![Air nozzle holes in the spacecraft structure.](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle_hole.JPG)
+<img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_nozzle_hole.JPG>
 
 The plumbing used to deliver the 80 psi air to the nozzles is discussed in [the Plumbing section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#plumbing). The electronics used to actuate the solenoid valves is discussed in the [Solenoid Valve Actuation section](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem/#solenoid-valve-actuation).
 
@@ -50,16 +50,16 @@ Air is released from the air tank through the tank adapter, and flows through st
 
 Many fittings are used. The following figure shows the air flow from the top of the bus deck, and the subsequent figure shows the air flow from the underside of the bus deck.
 
-![Air flow from the top of the bus deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_top_flow_annotated.jpg)
+<img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_top_flow_annotated.jpg>
 
-![Air flow from the bottom of the bus deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg)
+<img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg>
 
-![Thruster numbering](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png)
+<img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png>
 
 # Using PVC Fittings
 The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown below.
 
-![Barbed PVC fitting](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_barbed.jpg)
+<img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_barbed.jpg>
 
 The procedure for attaching the PVC tubing to a fitting is as follows:
 
@@ -67,9 +67,9 @@ The procedure for attaching the PVC tubing to a fitting is as follows:
 
 2. Cut a segment of tubing to the length required, using the wire cutters.
 
-3. Apply some PVC Sealent to the fitting, making sure to apply this to only the exterior of the fitting, as shown below. ![Glue on fitting](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_1.jpg)
+3. Apply some PVC Sealent to the fitting, making sure to apply this to only the exterior of the fitting, as shown below. <img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_1.jpg>
 
-4. Manually push the segment of tubing onto the fitting. Use pliers if necessary, as shown in the following two figures. ![Hose partially installed](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_2.jpg) ![Hose fully installed](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_3.jpg)
+4. Manually push the segment of tubing onto the fitting. Use pliers if necessary, as shown in the following two figures. <img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_2.jpg> <img width="400" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_fitting_3.jpg>
 
 5. Allow the glue to cure for 24 hours before supplying air.
 
@@ -92,9 +92,9 @@ To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have
 | Solderless Breadboard | | | Onboard
 
 
-![The board of MOSFETs used to control the solenoid valves](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg)
+<img width="600" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_transistor.jpg>
 
-![The board of MOSFETs used to control the solenoid valves model](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel-aug2023.png)
+<img width="600" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusterbreadboardmodel-aug2023.png>
 
 The digital signals from the on-board computer come to the transistor board through the signal cable on the right. The multicoloured wires run to the gate of each transistor (and pass through a current-limiting resistor first). When the on-board computer applies a +2.7 V signal to the gate (the ground of the computer sits at the same potential as the MOSFET source), the Gate-Source Threshold voltage (1.7 V) is passed, and the MOSFET allows current to flow with nearly zero resistance. Through this mechanism, the MOSFET acts as a switch that is activated by the on-board computer.
 
