@@ -1,12 +1,14 @@
-**EXTREME PRESSURE CAN CAUSE SERIOUS INJURY. Do not become complacent.** 
+> [!CAUTION]
+> **EXTREME PRESSURE CAN CAUSE SERIOUS INJURY. Do not become complacent.** 
 
 This Wiki article includes a video to supplement the instructions below. The video can be found here: https://youtu.be/2G6YD_iBmaA
-
-Disconnecting an air tank while the system is pressurized will cause injury.
 
 There are 4 places where air can escape, as seen on the diagram (A,B, C, and D):
 
 <img width="891" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/600ae0c9-43e8-47d0-b1d2-9fbd90169ab0">
+
+> [!CAUTION]
+> Disconnecting an air tank while the system is pressurized will cause injury.
 
 To fill up an empty air tank, follow these steps:
 
@@ -18,6 +20,8 @@ To fill up an empty air tank, follow these steps:
 6. After ~1 minute, you will hear air flowing through A. When you do, close A.
 7. Wait for the tank to fill (~7 minutes). Compressor will automatically shut off when filling is complete.
 8. Put on ear defenders and safety glasses.
+> [!CAUTION]
+> Failure to wear proper PPE can lead to serious injury.
 9. Purge moisture from the compressor. We want to drain the moisture while minimizing the pressure loss. Open B for **1 second only** then close B. 
 10. Open C for **1 second only** then close C.
 11. Open A and allow all air to drain from the system. Watch the pressure gauge on the compressor and the gauge at A. They should both decrease to 0.
