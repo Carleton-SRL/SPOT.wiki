@@ -1,4 +1,10 @@
-A reaction wheel was built for attitude control purposes. Due to the limited budget of the lab, a reaction wheel was designed and built in-house. The following table lists the parts that were machined or purchased to construct the reaction wheel.
+A reaction wheel was built for attitude control purposes. Due to the limited budget of the lab, a reaction wheel was designed and built in-house. 
+
+Note that the reaction wheel is no longer in use.
+
+---------
+
+The following table lists the parts that were machined or purchased to construct the reaction wheel.
 
 ![Reaction wheel component list](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/rwa_Table_A7.png)
 
