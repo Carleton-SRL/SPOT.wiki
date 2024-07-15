@@ -20,7 +20,7 @@ A 3.5 m $\times$ 2.4 m granite table serves as the base upon which the chaser an
 
 ## Chaser, Target, and Obstacle Spacecraft
 
-All three platforms are 0.3 m $\times$ 0.3 m $\times$ 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The battery and required electronics, the inertial measurement unit (IMU), and the on-board computer are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The chaser platform contains the vision system on its top level. The target and chaser platforms additionally support docking hardware, including a robotic manipulator and a docking interface.
+All three platforms are 0.3 m $\times$ 0.3 m $\times$ 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The battery and required electronics, the inertial measurement unit (IMU), and the on-board computer are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The chaser platform contains the vision system on its top level. The target and chaser platforms additionally support docking hardware, including a robotic manipulator and a docking interface. A set of solar panels can be placed on any of the platforms. A sun simulator may be used to generate high contrast lighting conditions from a single source.
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e33b2052-7483-4bbe-8a81-474fecc7cd18">
 
@@ -41,4 +41,4 @@ The robotic manipulator consists of a modified version of the pro-series robotic
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3696c41f-36ad-43ef-8afe-075f298cea59">
 
-<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb71d1e9-4eac-4d09-ab2c-6ccbeff01ad8">
+<!-- <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb71d1e9-4eac-4d09-ab2c-6ccbeff01ad8"> -->
