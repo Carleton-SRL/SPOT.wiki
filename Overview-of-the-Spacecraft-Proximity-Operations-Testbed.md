@@ -18,7 +18,7 @@ The platforms are capable of performing a multitude of different experiments suc
 
 A 3.5 m $\times$ 2.4 m granite table serves as the base upon which the chaser and target spacecraft float. The use of air bearings reduces the friction to a negligible level. Due to surface slope angles of 0.0026 and 0.0031 degrees along both the x and y directions, residual gravitational accelerations of 0.439 and 0.252 mm.s-2 perturb the dynamics of the floating platforms along the x and y directions respectively. These values were obtained by observing the free motion of the platforms and will change over time. Recalibration of the system is key to maintaining high levels of performance.
 
-## Chaser, Target, and Obstacle Spacecraft
+## Spacecraft Simulator Platforms
 
 All three platforms are 0.3 m $\times$ 0.3 m $\times$ 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The battery and required electronics, the inertial measurement unit (IMU), and the on-board computer are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The chaser platform contains the vision system on its top level. The target and chaser platforms additionally support docking hardware, including a robotic manipulator and a docking interface. A set of solar panels can be placed on any of the platforms. A sun simulator may be used to generate high contrast lighting conditions from a single source.
 
@@ -42,3 +42,12 @@ The robotic manipulator consists of a modified version of the pro-series robotic
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3696c41f-36ad-43ef-8afe-075f298cea59">
 
 <!-- <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/eb71d1e9-4eac-4d09-ab2c-6ccbeff01ad8"> -->
+
+## Vision Sensor Suite
+
+The vision sensor suite sits on the top level of the chaser platform. A ZED 2 stereo camera connected to the onboard vision computer—an NVIDIA Jetson TX2 or Orin development board—via USB is used alongside vision-based algorithms. The camera is equipped with a wide-angle 8-element all-glass dual lens
+with optically correct distortion. The field of view is 110◦ (H) × 70◦ (V) × 120◦ (D). Videos can be recorded at a maximum resolution of 2208 × 1242 pixels per lens at a rate of 15 frames-per-second (FPS).
+
+An ICI 9320P thermal camera provides infrared imaging capabilities to detect temperature variations and thermal signatures. This thermal camera enhances the platform’s ability to operate in low-visibility conditions and aids in target identification and tracking.
+
+In addition to the two aforementioned camera sensors, the vision sensor suite also includes a Garmin LIDAR-Lite v3 Laser Rangefinder. This sensor is a high-performance, compact LIDAR (Light Detection and Ranging) that provides precise distance measurements. It operates with a range of up to 40 m and a resolution of 1 cm, and can thus provide reliable distance data for real-time path planning and collision avoidance.
