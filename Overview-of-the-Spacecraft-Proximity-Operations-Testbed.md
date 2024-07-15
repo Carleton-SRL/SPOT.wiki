@@ -1,6 +1,6 @@
 # Experimental Test Bed
 
-The facility at Carleton University has three main components: a large gravity offset table and three spacecraft simulator platforms (chaser, target, and obstacle). The platforms utilize compressed air and air bearings to create a near-frictionless environment. These platforms are self-contained and completely autonomous during any experiments. An off-board computer is used to upload the guidance, navigation, and control (GN&C) software, initiate experiments, transmit data from the motion capture cameras to the platforms, and download the experimental data at the end of each test.
+The facility at Carleton University has three main components: a large gravity offset table and three spacecraft simulator platforms (chaser, target, and obstacle). The platforms utilize compressed air and air bearings to create a near-frictionless environment. These platforms are self-contained and completely autonomous during any experiments. An off-board computer is used to upload the guidance, navigation, and control (GNC) software, initiate experiments, transmit data from the motion capture cameras to the platforms, and download the experimental data at the end of each test.
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-SPOT.jpg">
 
@@ -8,21 +8,22 @@ The facility at Carleton University has three main components: a large gravity o
 
 The platforms each have an NVIDIA Jetson Xavier NX Development board from [Seeed Studio](https://www.seeedstudio.com/reComputer-J2021-p-5438.html). The board features a six-core NVIDIA Carmel ARM v8.2 64-bit CPU, a 384-core NVIDIA Volta GPU with 48 Tensor Cores, and 8GB of 128-bit LPDDR4x RAM, enabling it to deliver up to 21 tera operations per second (TOPS) of compute performance. It also supports a range of standard interfaces for connecting peripherals, including Ethernet, USB, HDMI, and more. 
 
-The GN&C software is first designed in MATLAB-Simulink, where simulations can be performed prior to running an experiment. Following the simulations, the Simulink diagram is exported to an executable on-board the Xavier boards. Once the main diagram has been designed, the experiment can be initiated via GUI. Any instrumentation on the platform is integrated into the GN&C software using custom Simulink driver blocks.
-
-<img width="1138" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/f86f749d-481e-4964-933c-4b588be90b01">
+The GNC software is first designed in MATLAB-Simulink, where simulations can be performed prior to running an experiment. Following the simulations, the Simulink diagram is exported to an executable on-board the Xavier boards. Once the main diagram has been designed, the experiment can be initiated via GUI. Any instrumentation on the platform is integrated into the GNC software using custom Simulink driver blocks.
 
 The platforms are capable of performing a multitude of different experiments such as formation flying manoeuvres, stabilization of non-cooperative targets, robotic manipulation tasks, and vision-based tracking. Several experiments have already been performed using the experimental testbed, including an experimental validation for tethered capture of a spinning space debris, iterative learning control of spacecraft proximity operations based on confidence level, and the optimal deployment of a robotic manipulator. 
 
+<img width="1138" alt="image" src="https://github.com/user-attachments/assets/f897d19c-2458-4e2b-8e5f-515c4eb43730">
+
 ## Floating Surface
 
-A 3.5 m by 2.4 m granite table serves as the base upon which the chaser and target spacecraft float. The use of air bearings reduces the friction to a negligible level. Due to surface slope angles of 0.0026 and 0.0031 degrees along both the x and y directions, residual gravitational accelerations of 0.439 and 0.252 mm.s-2 perturb the dynamics of the floating platforms along the x and y directions respectively. These values were obtained by observing the free motion of the platforms and will change over time. Recalibration of the system is key to maintaining high levels of performance.
+A 3.5 m $\times$ 2.4 m granite table serves as the base upon which the chaser and target spacecraft float. The use of air bearings reduces the friction to a negligible level. Due to surface slope angles of 0.0026 and 0.0031 degrees along both the x and y directions, residual gravitational accelerations of 0.439 and 0.252 mm.s-2 perturb the dynamics of the floating platforms along the x and y directions respectively. These values were obtained by observing the free motion of the platforms and will change over time. Recalibration of the system is key to maintaining high levels of performance.
 
 ## Chaser, Target, and Obstacle Spacecraft
 
-All three platforms are 0.3 by 0.3 by 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The chaser platform contains the vision system on the top level, while the battery and required electronics, and the on-board computer, are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The target spacecraft is identical to the chaser, but does not include a reaction wheel or a vision system.
+All three platforms are 0.3 m $\times$ 0.3 m $\times$ 0.3 m in terms of their height, width, and depth. The platforms consist of three easily-removable levels as shown below. The battery and required electronics, the inertial measurement unit (IMU), and the on-board computer are housed on the center level. All propulsion-related hardware, including the high-pressure compressed air tank, is located on the bottom and sub-levels. The chaser platform contains the vision system on its top level. The target and chaser platforms additionally support docking hardware, including a robotic manipulator and a docking interface.
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e33b2052-7483-4bbe-8a81-474fecc7cd18">
+
 
 The propulsion system is responsible for the translation and attitude control of the platforms. Air is delivered to the eight thrusters located below the lower deck and is passed through nozzles to produce thrust. Air pressure through the nozzles is 80 psig, which allows the thruster to produce a peak thrust of 1 N. However, the actual thrust from each thruster is greatly diminished by the pressure loss through the piping, resulting in a thrust closer to 0.25 N (or less). 
 
