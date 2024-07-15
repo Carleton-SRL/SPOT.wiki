@@ -7,7 +7,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 
 ## General Information 
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
-* Notation and Mathematical Conventions (WIP)
+* [Notation and Standard Nomenclature](https://github.com/Carleton-SRCL/SPOT/wiki/Notation-and-Standard-Nomenclature)
 * Reference Frame Definitions (WIP)
 
 ## Getting Started
