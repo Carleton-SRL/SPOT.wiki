@@ -9,6 +9,6 @@ The logistics of booking laboratory time is very simple and requires two steps:
 
 ## Next Step
 
-You are now ready to [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
+The next step, once you get into the lab, is [set-up the laboratory](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) and [perform an experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment).
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
