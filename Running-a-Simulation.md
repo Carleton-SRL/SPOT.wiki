@@ -155,7 +155,7 @@ In this sub-app, you can set the drop, initial, and home states for the three pl
 
 * `Home`: This is the location that the platforms will try to get to during Phase #4 and Phase #5 of the experiment; in other words, once the experiment phase is complete, where are the platforms going to go before shutting down.
 
-You can also set the drop states for the arm attachment. There is no equivalent for the initial and home states for the arm - they are "hardcoded" into the diagram. Lastly, by click any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
+You can also set the drop states for the arm attachment. There is no equivalent for the initial and home states for the arm - they are "hardcoded" into the diagram. Lastly, by clicking any of the `Show ...` buttons, you can visualize the initial conditions you have selected:
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d3334a08-1421-41da-97a8-176afce8f495)
 
@@ -178,7 +178,10 @@ Finally, the users can tune the default control gains and thruster parameters in
 
 <img width="296" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/05673c38-7786-4451-a998-93dcf44c33e6">
 
-The current gains are somewhat tuned for 100 Hz experiments and a thruster PWM frequency of 5 Hz, so **remember that if you change the sampling rate or PWM frequency you MUST also update gains**. This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
+> [!WARNING]
+> The current gains are somewhat tuned for 100 Hz experiments and a thruster PWM frequency of 5 Hz, so **remember that if you change the sampling rate or PWM frequency you MUST also update gains**. 
+
+This panel also contains the nominal thruster force values - changing these values changes how much force is assumed to be coming from a single thruster.
 
 ### Setup \& Run Simulations
 
@@ -220,6 +223,6 @@ You can also export the contents of the viewer to a vector graphic PDF; just ent
 
 ## Next Step
 
-You are now ready to [book an experiment timeslot](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Booking-Logistics).
+If you have satisfactory simulation results, you are now ready to [book an experiment timeslot](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Booking-Logistics).
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
