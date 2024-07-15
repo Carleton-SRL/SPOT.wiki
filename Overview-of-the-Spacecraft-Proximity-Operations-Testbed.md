@@ -1,6 +1,6 @@
 # Experimental Test Bed
 
-The facility at Carleton University has three main components: a large gravity offset table and three spacecraft simulator platforms (chaser, target, and obstacle). The platforms utilize compressed air and air bearings to create a near-frictionless environment. These platforms are self-contained and completely autonomous during any experiments. An off-board computer is used to upload the guidance, navigation, and control (GNC) software, initiate experiments, transmit data from the motion capture cameras to the platforms, and download the experimental data at the end of each test.
+The facility at Carleton University has the following main components: a large gravity offset table and three spacecraft simulator platforms (chaser, target, and obstacle). The platforms utilize compressed air and air bearings to create a near-frictionless environment. These platforms are self-contained and completely autonomous during any experiments. An off-board computer is used to upload the guidance, navigation, and control (GNC) software, initiate experiments, transmit data from the motion capture cameras to the platforms, and download the experimental data at the end of each test.
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-SPOT.jpg">
 
