@@ -1,12 +1,15 @@
-The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. **The software will only work on MATLAB 2023a**. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
+> [!WARNING]
+> **The software will only work on MATLAB 2023a**. 
+
+The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2023a. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
 
 1. Navigate to the SPOT releases page (https://github.com/Carleton-SRCL/SPOT/releases), and find the latest release. You can click on the hyperlink locating on the release page to navigate to a Dropbox link, where you can download the latest stable release:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/642fb962-c077-4cb1-aed6-bccc56a55f03)
+<img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/642fb962-c077-4cb1-aed6-bccc56a55f03">
 
 Once you follow the link, you'll need to click on the **Download** button as shown:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2b835160-8949-4a0f-be6a-9883bfefcc92)
+<img width="400" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/2b835160-8949-4a0f-be6a-9883bfefcc92">
 
 2. Once downloaded, unzip the folder:
 
