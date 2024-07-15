@@ -28,13 +28,18 @@ Each of the platforms has the same controls:
 
 `Open Remote SSH Command Shell`: This button establishes a remote connection via SSH to the target platform. From this terminal, you can send any Linux commands you normally would if you were directly controlling the Jetsons.
 
-There is also an `Extras` panel, which contains a button to `Refresh Software on Platforms`. This button completely wipes the MATLAB_ws directory from the computers. If things are running SLOW, you can use this to clean things up. THIS WILL CLEAR ALL EXPERIMENT DATA ON THE PLATFORMS, so make sure you have made a backup!
+There is also an `Extras` panel, which contains a button to `Refresh Software on Platforms`. This button completely wipes the MATLAB_ws directory from the computers. If things are running SLOW, you can use this to clean things up. 
 
-5. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON. Also ensure you have a fundamental understanding of how the [emergency stop system works](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures). Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
+> [!CAUTION]
+> THIS WILL CLEAR ALL EXPERIMENT DATA ON THE PLATFORMS, so make sure you have made a backup!
+
+5. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON. Also ensure you have read and understood the [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures) prior to using the platforms and air compressor. Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
 
 6. Once the platforms have been prepared, ensure that **all active platforms have air flowing through the bearings**, i.e. that "Pucks ON" has been clicked.
 
-7. Carefully place the active platforms on their approximate initial positions as defined in the GUI. **If you do not position the platforms near their initial locations, they will attempt to get there during Phase #2 of the experiment. If their initial location is far enough from their drop location, depending on your gains there may be an overshoot and the platforms could potentially fall of the table. Be vigilant!**
+7. Carefully place the active platforms on their approximate initial positions as defined in the GUI. 
+> [!WARNING]
+> **If you do not position the platforms near their initial locations, they will attempt to get there during Phase #2 of the experiment. If their initial location is far enough from their drop location, depending on your gains there may be an overshoot and the platforms could potentially fall of the table. Be vigilant!**
 
 8. After placing one platform, ensure that you have clicked Pucks OFF in the GUI, so that the platform sits down on the table and does not move. Once the first platform is in position, you may place the second platform, then the third (if required).
 
@@ -58,6 +63,11 @@ You will also see a terminal open up and it will display the following informati
 
 Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data for any reason, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
 
+> [!NOTE]
+> When running an experiment, sometimes the LEDs on a platform do not turn on. If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
+> * Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
+> * More frequently, the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
+
 11. Once the cameras are ON and the code has been deployed, you are ready to start the experiment. Communicate with your lab partner regarding what you expect to happen, and ensure that all sides of the table are covered by someone. 
 
 
@@ -79,14 +89,21 @@ Once the cameras are connected, you will also notice a few other things. Below t
 > [!TIP] 
 > **IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW.**
 
-14. Once the LEDs are OFF, **only now can you save the experiment data**. If you try to save the data too early, you can corrupt and lose the data. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
+14. Once the LEDs are OFF, **only now can you save the experiment data**. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
+> [!CAUTION]
+> If you try to save the data too early, you can corrupt and lose the data. 
 
-Congratulations! You've completed your first experiment! You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though! Download [this](https://www.dropbox.com/scl/fi/3yugn8mg5y4g1z8gngahu/Sample_SPOT_Data_RC4.zip?rlkey=4k00pl1akbpqc8e3pw9hn0dhi&dl=0) folder for a sample post-processing script - this folder contains saved data for the default experiment and was conducted on September 8th, 2023. When you run the script, you will see 9 plots showing the position and attitude tracking performance for all platforms. You will also notice that the comparison between simulation and experiment - while good - is far from perfect. This is a **good time to point out that when you run a simulation and it works, you may then run an experiment and observe differences. Sometimes, these differences can be substantial for any number of reasons.**
+Congratulations! You've completed your first experiment! 
 
-If you run an experiment and it does not behave like the simulation, do check the `Frequently Asked Questions` section of this Wiki (located on the `Home` page). You may find that your issue is known and has a workaround or an explanation.
+## Next Steps
 
-If this is the end of the day and you need to clean up, follow the [shutdown procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure) and [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures).
+You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though! Download [this](https://www.dropbox.com/scl/fi/3yugn8mg5y4g1z8gngahu/Sample_SPOT_Data_RC4.zip?rlkey=4k00pl1akbpqc8e3pw9hn0dhi&dl=0) folder for a sample post-processing script - this folder contains saved data for the default experiment and was conducted on September 8th, 2023. When you run the script, you will see 9 plots showing the position and attitude tracking performance for all platforms. You will also notice that the comparison between simulation and experiment - while good - is far from perfect. This is a **good time to point out that when you run a simulation and it works, you may then run an experiment and observe differences. Sometimes, these differences can be substantial for any number of reasons.**
 
-If you noticed off-nominal behaviour of the laboratory, please update the [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) page or report the behaviour so that others may be notified and repairs may be scheduled.
+If you run an experiment and it does not behave like the simulation, do check the `Frequently Asked Questions` section of this Wiki (located on the [HOME](https://github.com/Carleton-SRCL/SPOT/wiki) page). You may find that your issue is known and has a workaround or an explanation.
+
+If this is the end of the day and you need to clean up, follow the [shutdown procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Platform-Shutdown-Procedure) and [end of day cleanup](https://github.com/Carleton-SRCL/SPOT/wiki/End-of-Day-Procedures). As a courtesy to fellow researchers, please refill air tanks at the end-of-day if someone else is scheduled to use the lab the following day - only do so if you have been properly trained to use the air compressor.
+
+> [!IMPORTANT] 
+> If you noticed off-nominal behaviour of the laboratory, please update the [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) page or report the behaviour so that others may be notified and repairs may be scheduled.
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
