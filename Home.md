@@ -8,7 +8,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 ## General Information 
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Notation and Standard Nomenclature](https://github.com/Carleton-SRCL/SPOT/wiki/Notation-and-Standard-Nomenclature)
-* Reference Frame Definitions (WIP)
+* [Reference Frame Definitions](https://github.com/Carleton-SRCL/SPOT/wiki/Reference-Frame-Definitions)
 
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
@@ -59,6 +59,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
+* [Docking Specifications](https://github.com/Carleton-SRCL/SPOT/wiki/Docking-Specifications)
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
 * [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
 * [Power Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem)
