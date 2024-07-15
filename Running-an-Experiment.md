@@ -64,7 +64,7 @@ You will also see a terminal open up and it will display the following informati
 Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data for any reason, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
 
 > [!NOTE]
-> When running an experiment, sometimes the LEDs on a platform do not turn on. If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
+> When running an experiment, sometimes [the LEDs on a platform do not turn on](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-or-finicky-connection). If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
 > * Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
 > * More frequently, the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
 
