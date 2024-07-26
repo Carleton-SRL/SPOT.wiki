@@ -31,8 +31,6 @@ The competition features two categories: real-time solutions and post-processed 
 
 ### Theory
 
-<details>
-
 Design plant for state observer
 
 $$\dot x = A_o x + B_o u, \qquad y = C_o x$$
@@ -76,8 +74,6 @@ $$\rho_0 = - L \cdot y_0.$$
 The error dynamics obey
 
 $$\dot \varepsilon = (A_{22} - L \cdot A_{12}) \cdot \varepsilon, \qquad \varepsilon = r - \hat r$$
-
-</details>
 
 ### Initial results (2024-07-26)
 
