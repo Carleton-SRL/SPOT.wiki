@@ -13,23 +13,25 @@ The competition features two categories: real-time solutions and post-processed 
 
 ## Measurements
 
-It is assumed that PhaseSpace measurements are the primary source of position and rotation information for $x$, $y$, and $\theta$.  
-
-Methods which can incorporate additional measurements (e.g., lidar, stereo vision) will also be considered, provided that 
-1. they are capable of producing estimates without the additional measurements, and 
-1. the additional measurements consistently improve estimate accuracy. 
+| | |
+--- | ---
+![phaseSpace](https://github.com/user-attachments/assets/695cafe6-6243-48b3-9d5a-2f9c059d3a8d) | It is assumed that PhaseSpace measurements are the primary source of position and rotation information for $x$, $y$, and $\theta$.  
+![arUco](https://docs.opencv.org/4.x/markers.jpg) | Methods which can incorporate additional measurements (e.g., lidar, stereo vision) will also be considered, provided that <br> 1. they are capable of producing estimates without the additional measurements, and <br> 2. the additional measurements consistently improve estimate accuracy. 
 
 # Candidate methods
 
-## Reduced-order observer (Adam V.)
+## Reduced-order observer
 
 | | |
 | --- | --- |
+**contributor(s)** | Adam V.
 **category** | real-time
 **measurements** | PhaseSpace
 **status** | working
 
 ### Theory
+
+<details>
 
 Design plant for state observer
 
@@ -131,6 +133,8 @@ $$\rho_0 = - L \cdot y_0.$$
 The error dynamics obey
 
 $$\dot \varepsilon = (A_{22} - L \cdot A_{12}) \cdot \varepsilon, \qquad \varepsilon = r - \hat r$$
+
+</details>
 
 ### Initial results (2024-07-26)
 
