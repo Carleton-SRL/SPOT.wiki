@@ -35,37 +35,30 @@ The competition features two categories: real-time solutions and post-processed 
 
 Design plant for state observer
 
-$$ 
-\dot x = A_o x + B_o u, \qquad y = C_o x
-$$
+$$\dot x = A_o x + B_o u, \qquad y = C_o x$$
 
-$$
-A_o = \begin{bmatrix}
+$$A_o = \begin{bmatrix}
 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0
 \end{bmatrix}, \qquad B_o = \begin{bmatrix}
 0 \\\\ 1 \\\\ 0
 \end{bmatrix}, \qquad C_o = \begin{bmatrix}
 1 & 0 & 0
-\end{bmatrix}.
-$$
+\end{bmatrix}.$$
 
 Observability demonstrated since
 
-$$
-\begin{bmatrix}
+$$\begin{bmatrix}
 C_o \\\\ C_o A_o \\\\ C_o A_o^2
 \end{bmatrix}
 = \begin{bmatrix}
 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1
-\end{bmatrix}
-$$
+\end{bmatrix}$$
 
 has full rank.
 
 For the reduced-order state observer, we introduce $r = [ x_2 \\; x_3 ]^\mathsf{T}$ as the vector of states which are not measured and rewrite the state equation as
 
-$$
-\dot x = \begin{bmatrix}
+$$\dot x = \begin{bmatrix}
 \dot x_1 \\\\ \dot r
 \end{bmatrix} = \begin{bmatrix}
 A_{11} & A_{12} \\\\ A_{21} & A_{22}
@@ -73,13 +66,11 @@ A_{11} & A_{12} \\\\ A_{21} & A_{22}
 x_1 \\\\ r
 \end{bmatrix} + \begin{bmatrix}
 B_1 \\\\ B_2
-\end{bmatrix} \cdot u
-$$
+\end{bmatrix} \cdot u$$
 
 where, in our application,
 
-$$
-A_{11} = 0, \quad A_{12} = \begin{bmatrix}
+$$A_{11} = 0, \quad A_{12} = \begin{bmatrix}
 1 & 0
 \end{bmatrix}, \quad A_{21} = \begin{bmatrix}
 0 \\\\ 0
@@ -87,44 +78,35 @@ A_{11} = 0, \quad A_{12} = \begin{bmatrix}
 0 & 1 \\\\ 0 & 0
 \end{bmatrix}, \quad B_1 = 0, \quad B_2 = \begin{bmatrix}
 1 & 0
-\end{bmatrix},
-$$
+\end{bmatrix},$$
 
 The dynamics of the reduced-order observer are described by the following equations
 
-$$
-\dot \rho = (A_{22} - L \cdot A_{12}) \rho + (B_2 - L \cdot B_1) u + [ ( A_{22} - L \cdot A_{12} ) \cdot L + A_{21} - L \cdot A_{11} ] y
-$$
+$$\dot \rho = (A_{22} - L \cdot A_{12}) \rho + (B_2 - L \cdot B_1) u + [ ( A_{22} - L \cdot A_{12} ) \cdot L + A_{21} - L \cdot A_{11} ] y$$
 
-$$
-\hat r = \rho + L \cdot y
-$$
+$$\hat r = \rho + L \cdot y$$
 
 where we have introduced the observer state vector $\rho$.
 
 In our application, the first equation reduces to
 
-$$
-\dot \rho = \begin{bmatrix}
+$$\dot \rho = \begin{bmatrix}
 -L_1 & 1 \\\\ -L_2 & 0
 \end{bmatrix} \cdot \rho + \begin{bmatrix}
 1 & -L_1^2 + L_2 \\\\ 0 & -L_1 L_2 
 \end{bmatrix} \cdot \begin{bmatrix}
 u \\\\ y
-\end{bmatrix}
-$$
+\end{bmatrix}$$
 
 while the second can be stated as
 
-$$
-\hat r = \begin{bmatrix}
+$$\hat r = \begin{bmatrix}
 1 & 0 \\\\ 0 & 1
 \end{bmatrix} \cdot \rho + \begin{bmatrix}
 0 & L_1 \\\\ 0 & L_2 
 \end{bmatrix} \cdot \begin{bmatrix}
 u \\\\ y
-\end{bmatrix}.
-$$
+\end{bmatrix}.$$
 
 The observer can be initialized with a first estimate of zero using the initialization
 
