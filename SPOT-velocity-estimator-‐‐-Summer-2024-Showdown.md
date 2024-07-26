@@ -4,29 +4,133 @@ This wiki page aims to help SRCL converge on a common technique for obtaining ve
 
 ## Competition categories
 
-The competition features two distinct categories: real-time solutions and post-processed solutions.
+The competition features two categories: real-time solutions and post-processed solutions.
 
-### Real-time solutions
-
-![Simulink logo (Wikipedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Simulink_Logo_%28non-wordmark%29.png/240px-Simulink_Logo_%28non-wordmark%29.png)
-
-These solutions must run onboard a SPOT platform and will only produce velocity estimates based on _past_ data.
-
-### Post-processed solutions
-
-![MATLAB logo (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/268px-Matlab_Logo.png)
-
-These solutions can use the additional computational power and functionality of a MATLAB analysis environment and can produce velocity estimates based on an entire experimental run.
+| | |
+| --- | --- |
+| ![Simulink logo (Wikipedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Simulink_Logo_%28non-wordmark%29.png/240px-Simulink_Logo_%28non-wordmark%29.png) | **Real-time solutions** <br> <br> These solutions must run onboard a SPOT platform and will only produce velocity estimates based on _past_ data. |
+| ![MATLAB logo (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/268px-Matlab_Logo.png) | **Post-processed solutions** <br> <br> These solutions can use the additional computational power and functionality of a MATLAB analysis environment and can produce velocity estimates based on an entire experimental run.|
 
 ## Measurements
 
 It is assumed that PhaseSpace measurements are the primary source of position and rotation information for $x$, $y$, and $\theta$.  
 
-Methods which can incorporate additional measurements (e.g., lidar, stereo vision) will also be considered, provided that (a) they are capable of producing estimates without the additional measurements, and (b) the additional measurements consistently improve estimate accuracy. 
+Methods which can incorporate additional measurements (e.g., lidar, stereo vision) will also be considered, provided that 
+1. they are capable of producing estimates without the additional measurements, and 
+1. the additional measurements consistently improve estimate accuracy. 
 
 # Candidate methods
 
 ## Reduced-order observer (Adam V.)
+
+| | |
+| --- | --- |
+**category** | real-time
+**measurements** | PhaseSpace
+**status** | working
+
+### Theory
+
+Design plant for state observer
+
+$$ 
+\dot x = A_o x + B_o u, \qquad y = C_o x
+$$
+
+$$
+A_o = \begin{bmatrix}
+0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0
+\end{bmatrix}, \qquad B_o = \begin{bmatrix}
+0 \\\\ 1 \\\\ 0
+\end{bmatrix}, \qquad C_o = \begin{bmatrix}
+1 & 0 & 0
+\end{bmatrix}.
+$$
+
+Observability demonstrated since
+
+$$
+\begin{bmatrix}
+C_o \\\\ C_o A_o \\\\ C_o A_o^2
+\end{bmatrix}
+= \begin{bmatrix}
+1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1
+\end{bmatrix}
+$$
+
+has full rank.
+
+For the reduced-order state observer, we introduce $r = [ x_2 \\; x_3 ]^\mathsf{T}$ as the vector of states which are not measured and rewrite the state equation as
+
+$$
+\dot x = \begin{bmatrix}
+\dot x_1 \\\\ \dot r
+\end{bmatrix} = \begin{bmatrix}
+A_{11} & A_{12} \\\\ A_{21} & A_{22}
+\end{bmatrix} \cdot \begin{bmatrix}
+x_1 \\\\ r
+\end{bmatrix} + \begin{bmatrix}
+B_1 \\\\ B_2
+\end{bmatrix} \cdot u
+$$
+
+where, in our application,
+
+$$
+A_{11} = 0, \quad A_{12} = \begin{bmatrix}
+1 & 0
+\end{bmatrix}, \quad A_{21} = \begin{bmatrix}
+0 \\\\ 0
+\end{bmatrix}, \quad A_{22} = \begin{bmatrix}
+0 & 1 \\\\ 0 & 0
+\end{bmatrix}, \quad B_1 = 0, \quad B_2 = \begin{bmatrix}
+1 & 0
+\end{bmatrix},
+$$
+
+The dynamics of the reduced-order observer are described by the following equations
+
+$$
+\dot \rho = (A_{22} - L \cdot A_{12}) \rho + (B_2 - L \cdot B_1) u + [ ( A_{22} - L \cdot A_{12} ) \cdot L + A_{21} - L \cdot A_{11} ] y
+$$
+
+$$
+\hat r = \rho + L \cdot y
+$$
+
+where we have introduced the observer state vector $\rho$.
+
+In our application, the first equation reduces to
+
+$$
+\dot \rho = \begin{bmatrix}
+-L_1 & 1 \\\\ -L_2 & 0
+\end{bmatrix} \cdot \rho + \begin{bmatrix}
+1 & -L_1^2 + L_2 \\\\ 0 & -L_1 L_2 
+\end{bmatrix} \cdot \begin{bmatrix}
+u \\\\ y
+\end{bmatrix}
+$$
+
+while the second can be stated as
+
+$$
+\hat r = \begin{bmatrix}
+1 & 0 \\\\ 0 & 1
+\end{bmatrix} \cdot \rho + \begin{bmatrix}
+0 & L_1 \\\\ 0 & L_2 
+\end{bmatrix} \cdot \begin{bmatrix}
+u \\\\ y
+\end{bmatrix}.
+$$
+
+The observer can be initialized with a first estimate of zero using the initialization
+
+$$\rho_0 = - L \cdot y_0.$$
+
+The error dynamics obey
+
+$$\dot \varepsilon = (A_{22} - L \cdot A_{12}) \cdot \varepsilon, \qquad \varepsilon = r - \hat r$$
 
 
 
