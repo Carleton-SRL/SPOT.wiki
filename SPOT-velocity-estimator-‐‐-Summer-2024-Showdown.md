@@ -8,9 +8,13 @@ The competition features two distinct categories: real-time solutions and post-p
 
 ### Real-time solutions
 
+![Simulink logo (Wikipedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Simulink_Logo_%28non-wordmark%29.png/240px-Simulink_Logo_%28non-wordmark%29.png)
+
 These solutions must run onboard a SPOT platform and will only produce velocity estimates based on _past_ data.
 
 ### Post-processed solutions
+
+![MATLAB logo (Wikimedia Commons)](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/268px-Matlab_Logo.png)
 
 These solutions can use the additional computational power and functionality of a MATLAB analysis environment and can produce velocity estimates based on an entire experimental run.
 
