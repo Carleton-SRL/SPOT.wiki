@@ -132,7 +132,7 @@ The error dynamics obey
 
 $$\dot \varepsilon = (A_{22} - L \cdot A_{12}) \cdot \varepsilon, \qquad \varepsilon = r - \hat r$$
 
+### Initial results (2024-07-26)
 
-
-
+![reducedOrder_2024-07-26](https://github.com/user-attachments/assets/b5956dc8-43fc-4c37-8333-7ddb47a7714a)
 
