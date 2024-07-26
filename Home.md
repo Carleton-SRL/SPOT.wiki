@@ -74,6 +74,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 
 ## Other
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
+* [SPOT velocity estimator -- Summer 2024 Showdown](https://github.com/Carleton-SRCL/SPOT/wiki/SPOT-velocity-estimator-%E2%80%90%E2%80%90-Summer-2024-Showdown)
 
 ## How to Use GitHub
 * [About Branches & Forks](https://github.com/Carleton-SRCL/SPOT/wiki/About-Branches-&-Forks)
