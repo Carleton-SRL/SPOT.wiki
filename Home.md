@@ -91,7 +91,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 * [Experiment Issue - PhaseSpace does not turn on when clicking "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
 * [Experiment Issue - Unstable Platforms](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Unstable-Platforms)
-* [Experiment Issue - LEDs on platform(s) not turning on or finicky connection](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-or-finicky-connection)
+* [Experiment Issue - LEDs on platform(s) not turning on or finicky connection](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-(or-finicky-connection))
 * [Experiment Issue - It is difficult to remove the air tank from the platform](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-It-is-difficult-to-remove-the-air-tank-from-the-platform)
 * [Hardware Issue - Pucks not turning on](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-Pucks-not-turning-on)
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
