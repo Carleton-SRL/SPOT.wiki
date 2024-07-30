@@ -7,7 +7,7 @@ Distance | Average Depth Error      | Std Dev Depth Error     |
 | 1 m | < 5mm | 2.5 mm |
 | 9 m | < 14 mm | 15.5 mm |
 
-The LiDAR also has a RGB camera (field of view is 70&deg; x 45&deg;, +/- 3&deg;) that operates at 30 fps, outputting 1920 x 1080 pixel images.
+The LiDAR also has a RGB camera (field of view is 70&deg; x 45&deg;, +/- 3&deg;) that operates at 30 fps, outputting 1920 x 1080 pixel images. Download the LiDAR datasheet [here](https://www.intelrealsense.com/download/7691/).
 
 <img width="400" src="https://github.com/user-attachments/assets/cdc9cae3-4421-4172-96c2-c1d4a9e53fe6">
 
