@@ -24,14 +24,15 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 * [Compressor Instructions](https://github.com/Carleton-SRCL/SPOT/wiki/Air-Compressor-Instructions)
 * [Spacecraft Assembly/Disassembly Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/Spacecraft-Assembly-Disassembly-Procedure)
 * [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
+* [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
+* [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 
 ## Commercial Lab Components
 * [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
-* [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
-* [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP))
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
 * [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
+* [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
 
 ## Communications
 * [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
