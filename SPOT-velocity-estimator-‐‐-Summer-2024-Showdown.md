@@ -26,7 +26,7 @@ The competition features two categories: real-time solutions and post-processed 
 | --- | --- |
 **contributor(s)** | Adam V.
 **category** | real-time
-**measurements** | PhaseSpace
+**inputs** | PhaseSpace measurements <br> commanded forces & torques
 **status** | working
 
 ### Theory
