@@ -21,6 +21,9 @@ and download the [Intel.RealSense.Viewer.exe](https://github.com/IntelRealSense/
 3. Run the executable file.
 4. Add the L515 camera as the source and you may toggle various capabilities of the camera using this menu.
 
+<img width="900" src="https://github.com/user-attachments/assets/9004abe8-0f69-4c44-ad98-97584917beae">
+
+
 ## Developing Software using the LiDAR
 
 Future students will complete software development using the LiDAR, and this page will be updated accordingly. Sample code and wrappers can be found on [the Intel Getting Started page](https://www.intelrealsense.com/get-started-depth-camera/).
