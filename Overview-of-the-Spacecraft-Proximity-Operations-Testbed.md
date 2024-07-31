@@ -38,7 +38,7 @@ To determine the ground-truth position of the platforms during an experiment, an
 
 ## Robotic Manipulator \& Gripper
 
-The robotic manipulator consists of a modified version of the pro-series robotic arms available from CrustCrawler. Some modifications to the arm were required to ensure compatibility with the spacecraft, as well as to improve the overall rigidity of the linkages. The completed manipulator consists of two linkages, followed by the electromagnetic gripper. The gripper component is attached to the distal link of the robotic manipulator. Once the gripper is inserted into the dock, the electromagnet on the target spacecraft is turned on, which ensure a rigid capture. Thus, this capture mechanism is active in the sense that it requires the chaser be functional and cooperative. Each joint is actuated using a Dynamixel MX-64, which are "smart" actuators. In this case, a smart actuator refers to the fact that each joint actuator has a built-in PID controller and corresponding sensors, in addition to the motor itself.
+The robotic manipulator consists of a modified version of the pro-series robotic arms available from CrustCrawler. Some modifications to the arm were required to ensure compatibility with the spacecraft, as well as to improve the overall rigidity of the linkages. The completed manipulator consists of two linkages, followed by the electromagnetic gripper. The gripper component is attached to the distal link of the robotic manipulator. Once the gripper is inserted into the dock, the electromagnet on the target spacecraft is turned on, which ensures a rigid capture. Each joint is actuated using a Dynamixel MX-64, which are "smart" actuators. In this case, a smart actuator refers to the fact that each joint actuator has a built-in PID controller and corresponding sensors, in addition to the motor itself.
 
 <img width="800" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3696c41f-36ad-43ef-8afe-075f298cea59">
 
@@ -46,9 +46,10 @@ The robotic manipulator consists of a modified version of the pro-series robotic
 
 ## Vision Sensor Suite
 
-The vision sensor suite sits on the top level of the chaser platform. A ZED 2 stereo camera connected to the onboard vision computer—an NVIDIA Jetson TX2 or Orin development board—via USB is used alongside vision-based algorithms. The camera is equipped with a wide-angle 8-element all-glass dual lens
-with optically correct distortion. The field of view is 110◦ (H) × 70◦ (V) × 120◦ (D). Videos can be recorded at a maximum resolution of 2208 × 1242 pixels per lens at a rate of 15 frames-per-second (FPS).
+The vision sensor suite is located on the top level of the chaser platform. A ZED 2 stereo camera connected to the onboard vision computer—an NVIDIA Jetson TX2 or Orin development board—via USB is used alongside vision-based algorithms. The camera is equipped with a wide-angle 8-element all-glass dual lens with optically correct distortion. The field of view is 110◦ (H) × 70◦ (V) × 120◦ (D). Videos can be recorded at a maximum resolution of 2208 × 1242 pixels per lens at a rate of 15 frames-per-second (FPS).
 
 An ICI 9320P thermal camera provides infrared imaging capabilities to detect temperature variations and thermal signatures. This thermal camera enhances the platform’s ability to operate in low-visibility conditions and aids in target identification and tracking.
 
 In addition to the two aforementioned camera sensors, the vision sensor suite also includes a Garmin LIDAR-Lite v3 Laser Rangefinder. This sensor is a high-performance, compact LIDAR (Light Detection and Ranging) that provides precise distance measurements. It operates with a range of up to 40 m and a resolution of 1 cm, and can thus provide reliable distance data for real-time path planning and collision avoidance.
+
+Finally, an Intel LiDAR camera L515 will be installed on the chaser platform beginning in the Fall 2024 semester. The LiDAR provides depth measurements over an operating range of 9 m to 0.25 m with reported depth errors ranging from <14 cm to <5 cm, depending on the distance. The LiDAR is also equipped with an RGB camera and IMU.
