@@ -2,13 +2,13 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Jul 30, 2024 at 16:52:53
+Last updated: Aug 03, 2024 at 11:25:53
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | $\&#x1F7E2$ | Nominal |
 | BLACK Platform  | $\&#x1F7E2$ | Nominal; Beware of an intermittent power problem |
-| BLUE Platform | $\&#x1F7E1$ | Minor leak; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
+| BLUE Platform | $\&#x1F7E1$ | Minor leak; One of the LEDs is not working, likely a cut wire---BLUE can still be tracked using PhaseSpace, so experiments can still be conducted; Repairs to be scheduled; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard. |
 | PhaseSpace | $\&#x1F7E2$ | Nominal |
 | Air Compressor | $\&#x1F7E2$ | Nominal; A faulty part was replaced Mar 14, 2024 |
 
