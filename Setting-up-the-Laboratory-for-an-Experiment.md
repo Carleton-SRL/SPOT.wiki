@@ -74,6 +74,6 @@ Confirm that the LED battery pack (Microdriver) has been attached to the platfor
 
 ## Next Step
 
-Follow this guide to [run your experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment/_edit).
+Follow this guide to [run your experiment](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment/).
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
