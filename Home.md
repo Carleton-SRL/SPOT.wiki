@@ -110,7 +110,7 @@ $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wik
 * (Obsolete) Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 * Forking the SPOT Repository: https://youtu.be/Vu77edOiv6o
 * Charging a Platform: https://youtu.be/wDpUcpgEBgA
-* Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
+* (Obsolete) Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
 * Filling an Air Tank: https://youtu.be/2G6YD_iBmaA
 * Installing an Air Tank: https://youtu.be/4xL3vRoF7FE
 * Removing the Table Cover: https://youtu.be/SlMJ5HH1QAo
