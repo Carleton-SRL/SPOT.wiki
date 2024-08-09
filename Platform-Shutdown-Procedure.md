@@ -10,7 +10,7 @@ When you are ready to shut down for the day, follow these steps to put away the 
 > Take extra care to not allow the pucks to touch the table or the stand as this will damage the pucks.
 
 > [!CAUTION]
-> Ensure that all pucks and external tubing are not in a comprised position when placed onto the platform stand. Failure to do so may, in a worst case scenario, cause significant plumbing leaks.
+> Ensure that all pucks and external tubing are not damaged when placed onto the platform stand (_i.e._, pucks are not touching the stand, tubing is not being squished). Failure to do so may, in a worst case scenario, cause significant plumbing leaks or require the replacement of expensive components.
 
 4. Once the platform has been safely deposited, unscrew the pin that allows airflow into the thrusters and pucks. Turn counterclockwise (facing the pressure gauges) until you see the pressure readings decreasing.
 
