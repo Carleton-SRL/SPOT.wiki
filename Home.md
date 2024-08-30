@@ -1,6 +1,7 @@
 Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the root for all other pages on the wiki. If you are a student of the lab, please feel free to update the wiki if you find anything out of date.
 
-$\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) $\&#x2B50$
+<!-- $\&#x2B50$ [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) $\&#x2B50$ -->
+:star: [Current Laboratory Status](https://github.com/Carleton-SRCL/SPOT/wiki/Current-Laboratory-Status) :star:
 
 -----
 
