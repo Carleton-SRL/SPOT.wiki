@@ -99,6 +99,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Hardware Issue - MX-64 Actuators not sending Encoder Data](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Problem---MX-64-Actuators-are-not-Sending-Encoder-Data)
 * [Hardware Issue - Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 * [Hardware Issue - One or More Thrusters are Stuck Open](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-One-or-More-Thrusters-are-Stuck-Open)
+* [Hardware Issue - Can ping, but cannot connect, to platform](https://github.com/Carleton-SRCL/SPOT/wiki/Can-ping,-but-cannot-connect,-to-platform)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## SRCL Shared Photos + YouTube Channel
