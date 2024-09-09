@@ -1,6 +1,6 @@
 ### Calibration 
 1. Collect calibration wand from under the table & plug BLUE battery pack into it
-  - IMPORTANT: the BLUE battery pack is the one _labeled_ BLUE, which is not necessarily the one on the BLUE platform.
+> IMPORTANT: the BLUE battery pack is the one _labeled_ BLUE, which is not necessarily the one on the BLUE platform.
 2. Launch MasterClient
 3. Click Tools -> Calibration -> Capture
 4. Move wand through the measurement volume for ~60 s
