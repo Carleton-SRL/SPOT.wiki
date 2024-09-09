@@ -1,10 +1,11 @@
 ### Calibration 
 1. Collect calibration wand from under the table & plug BLUE battery pack into it
+  - IMPORTANT: the BLUE battery pack is the one _labeled_ BLUE, which is not necessarily the one on the BLUE platform.
 2. Launch MasterClient
 3. Click Tools -> Calibration -> Capture
 4. Move wand through the measurement volume for ~60 s
 5. Deselect capture. Choose "Exhaustive" then click Calibrate.
-6. If any errors, click Clear and then repeat from Step 3.
+6. If any errors, click Reset and then repeat from Step 3.
 7. If successful, click "Save". 
 
 Align the system next
