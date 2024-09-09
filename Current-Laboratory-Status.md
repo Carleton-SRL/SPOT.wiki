@@ -8,7 +8,7 @@ Last updated: Sep 09, 2024 at 14:22:53
 | ------------- | ------------- | ------------- |
 | RED Platform  | :green_circle: | Nominal; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
-| BLUE Platform | :yellow_circle: | Minor leak; One of the LEDs is not working, likely a cut wire---BLUE can still be tracked using PhaseSpace, so experiments can still be conducted; Repairs to be scheduled; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
+| BLUE Platform | :yellow_circle: | Minor leak; A thruster solenoid needs to be re-glued; One of the LEDs is not working, likely a cut wire---BLUE can still be tracked using PhaseSpace, so experiments can still be conducted; Repairs to be scheduled; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
 | Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
 
