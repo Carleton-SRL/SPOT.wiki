@@ -26,16 +26,18 @@ The following Figure shows the main components how they are installed on the avi
 
 A control panel was designed that has a main power switch, as well as status LEDs. An Arduino Mini microcontroller is installed on the control panel and provides some basic functionality to the platform. It acts as a battery monitoring computer. It does this by measuring the voltage across a voltage divider on the 24 V battery line, such that the battery voltage is scaled to a range readable by the Arduino Mini. When the battery voltage drops below 23.8 V, a yellow light on the control panel is illuminated, signaling to the operator that the battery needs to be charged shortly. A charging port is incorporated into the control panel, such that no disassembly is required to charge the battery. If the operator does not charge the battery as it continues to drain, the Arduino Mini will trigger the emergency stop and repeatedly flash the low battery LED when the battery voltage drops below 23.3 V. This is for safety, as when the battery voltage drops too far, the battery circuitry cuts power suddenly. By triggering the [emergency stop](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System), all non-critical components are safely stopped. A schematic of the power system is shown in the Figure below.
 
-![Power diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg)
+<!-- ![Power diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_electrical_drawing_KH.jpg) -->
 
-An updated version of the power system is given below with the following changes:
-* includes specifics on the circuitry for the Control Panel
-* corrects direction of MOSFET from previous version
-* updated with Jetson Xavier NX as main computer, with relevant GPIOs highlighted (as of Jan 2024)
-* updated GPIO resistors to represent current configuration (1k Ohm instead of 10k Ohm)
-* modified 22k Ohm pulldown resistor for thruster GPIOs to span GND instead of the e-stop MOSFET drain
+<!--An updated version of the power system is given below with the following changes:-->
+<!--* includes specifics on the circuitry for the Control Panel-->
+<!--* corrects direction of MOSFET from previous version-->
+<!--* updated with Jetson Xavier NX as main computer, with relevant GPIOs highlighted (as of Jan 2024)-->
+<!--* updated GPIO resistors to represent current configuration (1k Ohm instead of 10k Ohm)-->
+<!--* modified 22k Ohm pulldown resistor for thruster GPIOs to span GND instead of the e-stop MOSFET drain-->
 
-![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson-Jan2024.png)
+<!-- ![Power diagram updated](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-electricaldiagram-Jetson-Jan2024.png) -->
+![diagram-20240912](https://github.com/user-attachments/assets/bdc3abce-2c6b-4698-a9d3-10b7df0b3639)
+
 
 The power subsystem is significantly overdesigned, due to the overall platform design changing so rapidly after the power subsystem was purchased. This is convenient for the operator, as the batteries last a very long time between charges. Also, there is a lot of additional capacity for future components to be added. 
 
@@ -44,6 +46,14 @@ The power subsystem is significantly overdesigned, due to the overall platform d
 The GPIO pins that actuate the thrusters are specified in the "pwm_scripy.py" file. These are the pins specified in the most recent (Jan 2024) electrical diagram using the Jetson Xavier as the main computer.
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/89787972/bfa62ffa-1111-4644-8c14-1bbbba897bbf)
+
+## IMU Pins
+
+The IMU is connected to the Jetson Xavier by the following wires -> GPIO pins:
+* RED --> pin 2 (5.0V)
+* BLACK --> pin 6 (GND)
+* YELLOW --> pin 28 (I2C_GP2_CLK)
+* ORANGE --> pin 27 (I2C_GP2_DAT)
 
 ## Magnet
 
