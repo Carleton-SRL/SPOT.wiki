@@ -2,6 +2,9 @@ At the end of the day, there are a number of procedures to follow to keep the la
 
 ## Packing up the Table
 
+> [!IMPORTANT]
+> The table barriers must be **lowered** before the table cover can be placed back onto the table. Place the bolt and nuts back where you found them in the "Table" drawer so that the next researcher can easily locate them.
+
 The table cover must be placed back onto the table to prevent dust build-up and damage. You do not need to wipe down the table using isopropyl alcohol, simply place the folded table cover in the center of the table as shown in the images below (or as shown in the video guide - https://youtu.be/SlMJ5HH1QAo):
 
 <img width="500" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/end_of_day_2.png">
