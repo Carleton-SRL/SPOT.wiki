@@ -33,7 +33,7 @@ There is also an `Extras` panel, which contains a button to `Refresh Software on
 > [!CAUTION]
 > THIS WILL CLEAR ALL EXPERIMENT DATA ON THE PLATFORMS, so make sure you have made a backup!
 
-5. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON. Also ensure you have read and understood the [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures) prior to using the platforms and air compressor. Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
+5. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, lift the table barriers into place, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON. Also ensure you have read and understood the [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures) prior to using the platforms and air compressor. Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
 
 6. Once the platforms have been prepared, ensure that **all active platforms have air flowing through the bearings**, i.e. that "Pucks ON" has been clicked.
 
