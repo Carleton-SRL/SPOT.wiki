@@ -24,9 +24,14 @@ Place the folded cover on a chair or a clean surface.
 
 ## Table Cleaning Procedures
 
+> [!IMPORTANT]
+> Clean the table with the barrier lowered so that dust may be effectively wiped off the surface.
+
 Once the cover is removed, the granite surface needs to be cleaned. To clean the granite surface, gently wipe it with the blue shop-towels that are present in the lab. Wipe the surface in such a way that any debris on the table gets wiped on the edge of the table. Be careful not to push any particles into the table that could scratch the table. This process is also outlined in this video: https://youtu.be/vPrkG5OoGfo
 
 If extra cleaning is required, spray isopropyl alcohol (location described here: https://youtu.be/FV0SlslyTb4) onto the table liberally and wipe with a blue shop-towel (located in one of the drawers in the lab).  The isopropyl alcohol is located in the yellow "Flammable Items" cabinet located outside the SRCL lab, near the red Gas Gun lab. It is usually unlocked, but if not the key for the cabinet is hanging on the wall in the SRCL.
+
+Once the table is cleaned, the table barriers may be lifted into place and secured at each corner using a bolt and nut.
 
 ## Preparing the Platforms
 
