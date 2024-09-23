@@ -1,3 +1,7 @@
+> [!WARNING]
+> **The software will only work on MATLAB 2024b**. 
+> **This guide is intended for SPOT 4.1 Pre-Release.1 and will not apply for any previous versions**.
+
 Assuming you have successfully performed a simulation and the system behaves as expected, you are now ready to try an experiment. This page will describe the procedure that must be generally followed to conduct an experiment using SPOT.
 
 1. Turn on the platforms that you plan to use in the experiment. This is done using the power panel on each platform:
