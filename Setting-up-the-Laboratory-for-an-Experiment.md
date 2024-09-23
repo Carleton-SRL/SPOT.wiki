@@ -31,7 +31,9 @@ Once the cover is removed, the granite surface needs to be cleaned. To clean the
 
 If extra cleaning is required, spray isopropyl alcohol (location described here: https://youtu.be/FV0SlslyTb4) onto the table liberally and wipe with a blue shop-towel (located in one of the drawers in the lab).  The isopropyl alcohol is located in the yellow "Flammable Items" cabinet located outside the SRCL lab, near the red Gas Gun lab. It is usually unlocked, but if not the key for the cabinet is hanging on the wall in the SRCL.
 
-Once the table is cleaned, the table barriers may be lifted into place and secured at each corner using a bolt and nut. The bolts and nuts for this purpose may be found in the "Table" drawer.
+Once the table is cleaned, the table barriers may be lifted into place and secured at each corner using a bolt and nut. The bolts and nuts for this purpose may be found in the "Table" drawer:
+
+![image](https://github.com/user-attachments/assets/79573e3b-b0b0-4542-af3d-67d6fe44ee67)
 
 ## Preparing the Platforms
 
