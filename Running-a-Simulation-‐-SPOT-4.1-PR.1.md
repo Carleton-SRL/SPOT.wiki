@@ -1,3 +1,7 @@
+> [!WARNING]
+> **The software will only work on MATLAB 2024b**. 
+> **This guide is intended for SPOT 4.1 Pre-Release.1 and will not apply for any previous versions**.
+
 ## Introduction
 
 Assuming you have successfully completed the [initial software setup](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-Software-Setup-%E2%80%90-SPOT-4.1-PR.1) on your Windows 10 or 11 PC, let's get set up to run a simulation. Simulations for SPOT are performed in MATLAB-Simulink, using [fixed step solver](https://www.mathworks.com/help/simulink/ug/fixed-step-solvers-in-simulink.html). Note that simulations using [variable step solvers](https://www.mathworks.com/help/simulink/ug/compare-solvers.html) are **supported**; you can switch between solvers via the `GUI` or using the `Simulink Simulation Options`.
