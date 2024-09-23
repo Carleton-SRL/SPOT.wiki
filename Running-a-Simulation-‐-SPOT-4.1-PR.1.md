@@ -8,7 +8,7 @@ If you are looking for a more detailed guide on the SPOT Simulink template, plea
 
 To get started, open up an instance of MATLAB 2024b and navigate to your SPOT working folder. It should look something like this:
 
-<img width="330" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4ff3f77e-fc46-4780-8496-9b1b2080c6d0">
+![image](https://github.com/user-attachments/assets/5867085f-3d11-48c1-856f-9015e733bd2e)
 
 To create a new project, run the [Setup_Experiment.m](https://github.com/Carleton-SRCL/SPOT/blob/main/Setup_Experiment.m) script. This will open a prompt in which you can enter the name of your project (**SPACES ARE NOT ALLOWED IN THE NAME**). For this case, we will call the project "GitHubDemonstration".
 
