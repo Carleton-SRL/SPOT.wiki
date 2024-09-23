@@ -12,7 +12,7 @@ To get started, open up an instance of MATLAB 2024b and navigate to your SPOT wo
 
 To create a new project, run the [Setup_Experiment.m](https://github.com/Carleton-SRCL/SPOT/blob/main/Setup_Experiment.m) script. This will open a prompt in which you can enter the name of your project (**SPACES ARE NOT ALLOWED IN THE NAME**). For this case, we will call the project "GitHubDemonstration".
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/3338fc45-8023-4ab8-b947-208edf4014c3)
+![image](https://github.com/user-attachments/assets/1764179f-e10c-4144-b55b-3bf431e2fe22)
 
 Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script does a couple of important things: it starts the GUI, sets up some custom parameters for the robotic arm, sets up some PWM and thruster constants, and shows commented out code that would allow a user to circumvent using the GUI. You can add any additional variables for your unique simulations in this script. The default code is shown below:
 
