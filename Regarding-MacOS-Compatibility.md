@@ -17,6 +17,9 @@ The SPOT software should be compatible on MacOS for general **computation and si
 # Official Recommendation
 For the time being, using MacOS is not recommended. Even if the software runs on MacOS, the fact that it does not compile means you will need to switch to a Windows or Linux machine at some point, and thus you may as well develop on a Windows machine from day one.
 
+> [!WARNING]
+> **These steps intended for SPOT 4.0 and will not necessarily apply for any future versions. This entry will also not be regularly updated as our stance on MacOS use is that it should not be used.**
+
 If you absolutely MUST run simulations using MacOS, some changes are required. You will need to be an intermediate MATLAB user to comfortably make these changes:
 
 1) HardwareBoard lines in GUI_v4_XX_Main.mlapp
