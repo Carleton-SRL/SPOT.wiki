@@ -16,3 +16,18 @@ The SPOT software should be compatible on MacOS for general **computation and si
 
 # Official Recommendation
 For the time being, using MacOS is not recommended. Even if the software runs on MacOS, the fact that it does not compile means you will need to switch to a Windows or Linux machine at some point, and thus you may as well develop on a Windows machine from day one.
+
+If you absolutely MUST run simulations using MacOS, some changes are required. You will need to be an intermediate MATLAB user to comfortably make these changes:
+
+1) HardwareBoard lines in GUI_v4_XX_Main.mlapp
+2) In the project *.slx file, blocks corresponding to experiment logic and the NVIDIA interface.
+
+Specifically, comment these lines in the GUI:
+`setParam(activeConfigObj,'HardwareBoard','None');`
+`setParam(activeConfigObj,'HardwareBoard','NVIDIA Jetson');`
+
+In the Simulink diagram, comment out these Simulink blocks:
+* Check Connection
+* PhaseSpace Camera Code > Use Hardware to Obtain States
+* Send Data to TX2
+* Thruster Control Code > UDP Send
