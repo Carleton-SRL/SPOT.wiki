@@ -59,6 +59,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
 * [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
 
+## Computer Vision Guides
+* [ArUco Marker Generation](https://github.com/Carleton-SRCL/SPOT/wiki/ArUco-Marker-Generation)
+
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
 * [Docking Specifications](https://github.com/Carleton-SRCL/SPOT/wiki/Docking-Specifications)
