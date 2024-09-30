@@ -61,6 +61,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Computer Vision Guides
 * [ArUco Marker Generation](https://github.com/Carleton-SRCL/SPOT/wiki/ArUco-Marker-Generation)
+* [Adaptive Object Detection and Image Processing](https://github.com/Carleton-SRCL/SPOT/wiki/Adaptive-Object-Detection-and-Image-Processing)
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
