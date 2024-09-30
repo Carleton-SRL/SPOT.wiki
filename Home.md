@@ -76,7 +76,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Pre-Release Software Guides
 * [First Time Software Setup - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-Software-Setup-%E2%80%90-SPOT-4.1-PR.1-Hotfix.1)
-* [Running a Simulation - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation-%E2%80%90-SPOT-4.1-PR.1)
+* [Running a Simulation - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation-%E2%80%90-SPOT-4.1-PR.1-Hotfix.1)
 * [Running an Experiment - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment-%E2%80%90-SPOT-4.1-PR.1-Hotfix.1)
 
 ## Other
