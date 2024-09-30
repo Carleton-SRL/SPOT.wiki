@@ -49,7 +49,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
 
-## Advanced Software Guides
+## Advanced Guides
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details (WIP)]() 
 * [Running Simulations without the GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Running-Simulations-without-the-GUI)
@@ -58,10 +58,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
 * [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
 * [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
-
-## Computer Vision Guides
-* [ArUco Marker Generation](https://github.com/Carleton-SRCL/SPOT/wiki/ArUco-Marker-Generation)
-* [Adaptive Object Detection and Image Processing](https://github.com/Carleton-SRCL/SPOT/wiki/Adaptive-Object-Detection-and-Image-Processing)
+* [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
