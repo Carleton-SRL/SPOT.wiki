@@ -116,10 +116,10 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Wiki Video Links
 
-* (Obsolete) Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
+* (**NEEDS TO BE UPDATED**) Running a Simulation & Experiment: https://youtu.be/N2YYbz6UxEw
 * Forking the SPOT Repository: https://youtu.be/Vu77edOiv6o
 * Charging a Platform: https://youtu.be/wDpUcpgEBgA
-* (Obsolete) Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
+* (**NEEDS TO BE UPDATED**) Charging a LED Battery Pack: https://youtu.be/_GZzT4T4Xq8
 * Filling an Air Tank: https://youtu.be/2G6YD_iBmaA
 * Installing an Air Tank: https://youtu.be/4xL3vRoF7FE
 * Removing the Table Cover: https://youtu.be/SlMJ5HH1QAo
@@ -130,9 +130,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * Installing the Robotic Arm: https://youtu.be/ZjW5lB-b85M
 * Removing the Robotic Arm: https://youtu.be/DBf80lnoqBc
 * Caution when Using the Robotic Arm: https://youtu.be/HPy-Iqhq7rs
-* (Obsolete) Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
+* (**NEEDS TO BE UPDATED**) Saving Experiment Data: https://youtu.be/ntCqurUpT-ko
 * Exporting Videos with QC Viewer: https://youtu.be/H8Ht0rh1U1E
-* (Obsolete) Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
+* (**NEEDS TO BE UPDATED**) Connecting to a Raspberry Pi Remotely: https://youtu.be/qx_tlaEQd2g
 
 ## Software Archive
 
