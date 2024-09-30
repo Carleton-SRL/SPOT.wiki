@@ -26,7 +26,9 @@ If you absolutely MUST run simulations using MacOS, some changes are required. Y
 2) In the project *.slx file, blocks corresponding to experiment logic and the NVIDIA interface.
 
 Specifically, comment these lines in the GUI:
+
 `setParam(activeConfigObj,'HardwareBoard','None');`
+
 `setParam(activeConfigObj,'HardwareBoard','NVIDIA Jetson');`
 
 In the Simulink diagram, comment out these Simulink blocks:
