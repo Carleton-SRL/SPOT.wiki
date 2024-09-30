@@ -1,6 +1,6 @@
 > [!WARNING]
 > **The software will only work on MATLAB 2024b**. 
-> **This guide is intended for SPOT 4.1 Pre-Release.1 and will not apply for any previous versions**.
+> **This guide is intended for SPOT 4.1 Pre-Release.1 Hotfix.1 and will not apply for any previous versions**.
 
 The SPOT software can be downloaded and used on any Window 10/11 machine running MATLAB 2024b. Setup is straightforward. You have two options for downloading the software. For most people, downloading the software from the release page is ideal:
 
@@ -9,7 +9,7 @@ The SPOT software can be downloaded and used on any Window 10/11 machine running
 
 ***
 
-![image](https://github.com/user-attachments/assets/76e15529-4175-4a3d-82f9-cc8f905c49df)
+![image](https://github.com/user-attachments/assets/3305f4ef-37cf-462a-829f-04df50451e90)
 
 
 ***
