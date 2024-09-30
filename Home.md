@@ -96,6 +96,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Frequently Asked Questions
 * [Software Issue - Debugging the SPOT GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Debugging-the-SPOT-GUI)
+* [Software Issue - Custom Library Error]()
 * [Experiment Issue - PhaseSpace Turns on Briefly, then Turns Off](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-PhaseSpace-Turns-on-Briefly,-then-Turns-Off)
 * [Experiment Issue - PhaseSpace does not turn on when clicking "Start Experiment"](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---PhaseSpace-Not-Responding-to-%22Start-Experiment%22)
 * [Experiment Issue - Experiment not Starting but LEDs are ON](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue---Experiment-not-Starting-but-LEDs-are-ON)
