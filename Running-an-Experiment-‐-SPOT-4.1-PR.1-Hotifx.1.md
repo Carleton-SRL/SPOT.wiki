@@ -57,11 +57,11 @@ Inside this panel, you have a button called `Build Code`. When you are ready to 
 
 10. Assuming the code has built properly, the next step is to enable the PhaseSpace cameras. The toggle to do so is located right below the `Build Code` button. Set the toggle for PhaseSpace Cameras to `On`. You should see the cameras light up, and after a few seconds the LEDs on the platforms should illuminate. You should also see the LED on the GUI illuminate:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d92b595-4318-469d-83ad-78cddcdea102)
+![image](https://github.com/user-attachments/assets/5c15d526-e86b-4439-b2e7-45202560d979)
 
 You will also see a terminal open up and it will display the following information if the cameras are working correctly:
 
-![image](https://github.com/user-attachments/assets/5c15d526-e86b-4439-b2e7-45202560d979)
+![image](https://github.com/user-attachments/assets/3f73b410-ad62-4b6c-a15b-f930a10e1c18)
 
 Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. By default, this is turned `Off`. If you want to enable real-time data, just toggle the `Enable Real-Time Telemetry` switch to `On`. 
 
