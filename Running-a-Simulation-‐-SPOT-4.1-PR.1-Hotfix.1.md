@@ -296,13 +296,13 @@ This data can now be quickly analyzed using using the Data Inspector.
 
 The `Data Inspector` tab is intended to be used for quick data checking. The inspector accepts data stored in `structs` or `timeseries`; loading data of other types will not work. Here is the overview of the tab:
 
-![image](https://github.com/user-attachments/assets/9905467a-23c2-4733-9e8a-3fc215ba586f)
+![image](https://github.com/user-attachments/assets/865b0c0e-4ad2-482a-bf7e-3f4b45f1bfaa)
 
 In this tab, you can load up to two files at the same time (usually one for simulation data and one for experimental data). Once a data file has been loaded, the dropdown boxes for the x-axis and y-axis will be populated with the parameter names. Usually the x-axis is time, but you can select whichever parameter you want. Users can also change the labels for the x and y axis using the text boxes above the corresponding dropdown menus.
 
 ![image](https://github.com/user-attachments/assets/e435f9ac-7c06-43ad-8191-39e8d25f84f8)
 
-If you have noisy data, you can also check the `Filter Dataset #1` to filter the Y-axis data using a Butterworth low-pass filter. Overplotting is only available for the second dataset - changing the data for dataset #1 will wipe the previous contents of the figure, but changing the Y-data for dataset #2 will add that data to your figure. Clicking the `Clear Figure` button wipes the content of the figure. You can also export the contents of the viewer to a vector graphic PDF by clicking on `Export to PDF`. The PDF is saved to your working directory. Lastly, to the right of the figure you can `Set Figure Ranges`; use this if you want to specify a custom viewing window:
+If you have noisy data, you can also check the `Filter Dataset #1` to filter the Y-axis data using a Butterworth low-pass filter. Overplotting can be enabled by checking the `Allow Overplot` checkbox. Clicking the `Clear Figure` button wipes the content of the figure. You can also export the contents of the viewer to a vector graphic PDF by clicking on `Export to PDF`. The PDF is saved to your working directory. Lastly, to the right of the figure you can `Set Figure Ranges`; use this if you want to specify a custom viewing window:
 
 ![image](https://github.com/user-attachments/assets/9dd851b1-556e-4ca6-a545-9a7b5c356979)
 
