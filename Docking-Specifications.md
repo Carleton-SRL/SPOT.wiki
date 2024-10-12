@@ -1,6 +1,11 @@
 
 # Docking Interface Measurements
 
+> [!IMPORTANT]
+> The docking port on the chaser can be mounted along the +x or +y axis.
+> - By default, the docking port is along the +y body axis of the chaser (shown in the below images).
+> - If you are experimenting using an **onboard vision system**, the docking port must be along the **+x body axis** of the chaser.
+
 Male and female docking interfaces can be attached onto the chaser and target platforms, respectively. Rough measurements of the positions of the docking interfaces are provided (in cm) below:
 <!-- ![Measurements](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/Structure-Measurements.png) -->
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/3f193c8c-dc6d-48f0-aefb-298c06684b50">
