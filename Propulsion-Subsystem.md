@@ -83,10 +83,10 @@ To actuate the solendoid valves, MOSFET power transistors are used. MOSFETs have
 
 | Name | Manufacturer (Supplier) | Part Number | Use |
 | --------------- | --------------- | --------------- | --------|
-| MOSFET (N-channel) | Nexperia USA Inc. (Digikey) | 568-7512-5-ND <br /> 1727-5893-ND | Onboard
-| Push Terminals | TE Connectivity (Digikey) | A104596-ND <br /> A104586-ND | Onboard 
-| Signal Cable F | Tensility (Digikey) | 839-1103-ND (obsolete) <br /> 839-1075-ND (obsolete) | Onboard
-| Signal Cable M | Tensility (Digikey) | 839-1054-ND (obsolete) <br /> 839-1075-ND (obsolete)| Onboard
+| MOSFET (N-channel) | Nexperia USA Inc. (Digikey) | 568-7512-5-ND <br /> [1727-5893-ND](https://www.digikey.ca/en/products/detail/nexperia-usa-inc/PSMN022-30PL-127/2606361?s=N4IgTCBcDaIIwHYwILQFYAcBOAzCgcgCIgC6AvkA) | Onboard
+| Push Terminals | TE Connectivity (Digikey) | [A104596-ND](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/2-1986712-0/3189899?s=N4IgTCBcDaIIIEYAMAWArATgGwFoByAIiALoC%2BQA) <br /> [A104586-ND](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/1-1986712-0/3189889?s=N4IgTCBcDaIIIEYAMAWArADgGwFoByAIiALoC%2BQA) | Onboard 
+| Signal Cable F | Tensility (Digikey) | [839-1103-ND](https://www.digikey.ca/en/products/detail/tensility-international-corp/10-00552/2625324?s=N4IgTCBcDaIBwGYCcBaAjGgDAlA5AIiALoC%2BQA) (obsolete) <br /> [839-1075-ND](https://www.digikey.ca/en/products/detail/tensility-international-corp/10-00446/2625296?s=N4IgTCBcDaIBwGYCcBaAjABgOwFYUDkAREAXQF8g) (obsolete) | Onboard
+| Signal Cable M | Tensility (Digikey) | [839-1054-ND](https://www.digikey.ca/en/products/detail/tensility-international-corp/10-00425/2625275?s=N4IgTCBcDaIBwGYCcBaAjABgKwBYUDkAREAXQF8g) (obsolete) <br /> [839-1075-ND](https://www.digikey.ca/en/products/detail/tensility-international-corp/10-00446/2625296?s=N4IgTCBcDaIBwGYCcBaAjABgOwFYUDkARAAhAF0BfIA) (obsolete)| Onboard
 | Current limiting resistors | | | Using 1kΩ
 | Pulldown resistors | | | Using 22 kΩ
 | Solderless Breadboard | | | Onboard
