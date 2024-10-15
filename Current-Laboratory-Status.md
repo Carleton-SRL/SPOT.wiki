@@ -31,11 +31,10 @@ Last updated: Oct 12, 2024 at 12:44:32
 <!-- > [!CAUTION]-->
 <!-- > Negative potential consequences of an action.-->
 
-> [!IMPORTANT]
-> The Jetson Orin board has been installed on RED and has replaced the Jetson TX2. See IP address and password on [this page](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login).
+
 
 > [!WARNING]
-> As of Feb 07, 2024, the StreamData.exe file has been updated on GitHub. It is recommended that all projects be remade in the latest software version [SPOT 4.0.0-RC.4-Hotfix.1](https://github.com/Carleton-SRCL/SPOT/releases/tag/4.0.0-RC.4-Hotfix.1) to avoid incompatibilities.
+> All projects must be made in "SPOT 4.0.0-RC.4-Hotfix.1" or later to be compatible with the Jetson Xavier computers. Note, the newest version of the software is "SPOT 4.1.0 Pre-Release.2". See [the release page](https://github.com/Carleton-SRCL/SPOT/releases) for more information and MATLAB version requirements.
 
 > [!NOTE]
 > As a courtesy to fellow researchers, please refill air tanks at the end-of-day if someone else is scheduled to use the lab the following day.
