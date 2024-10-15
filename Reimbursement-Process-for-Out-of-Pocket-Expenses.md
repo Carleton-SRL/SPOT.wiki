@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is only for graduate students of the SRCL. If you are a capstone student, you receive funding from alternative sources (e.g., KEFC, Future Funder, department, etc.) and must contact your lead engineer or TA on the approved methods of ordering components/materials (usually a spreadsheet sent to a dedicated TA or MAE office member).
+
 The following outlines the process for getting reimbursement from Carleton University for out of pocket expenses incurred in the course of working in/on the lab. The example included in this page was for components purchased to construct the BLUE platform. Your expense might differ in some ways, but the underlying process should remain the same.
 
 ## Making an SAP Concur Travel and Expense Reimbursement Account 
