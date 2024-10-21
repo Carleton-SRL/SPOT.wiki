@@ -2,7 +2,7 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Oct 21, 2024 at 11:20:06
+Last updated: Oct 21, 2024 at 11:45:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
@@ -11,6 +11,7 @@ Last updated: Oct 21, 2024 at 11:20:06
 | BLUE Platform | :yellow_circle: | Major leak; A thruster solenoid needs to be re-glued; Repairs to be scheduled imminently; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
 | Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
+| Orin Develpment Station| :red_circle: | Corrupted OS causing boot issues; Will be resolved by flashing a new OS on Oct 22, 2024 |
 
 
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
