@@ -8,7 +8,7 @@ Last updated: Oct 21, 2024 at 11:45:06
 | ------------- | ------------- | ------------- |
 | RED Platform  | :yellow_circle: | IMU non-functional; Otherwise nominal; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
-| BLUE Platform | :yellow_circle: | Major leak; A thruster solenoid needs to be re-glued; Repairs to be scheduled imminently; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
+| BLUE Platform | :red_circle: | Out of commission; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
 | Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
 | Orin Develpment Station| :red_circle: | Corrupted OS causing boot issues; Will be resolved by flashing a new OS on Oct 22, 2024 |
