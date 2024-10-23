@@ -91,3 +91,5 @@ A standard nomenclature to be used across all lab publications is found below.\\
 
 ```
 </details>
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
