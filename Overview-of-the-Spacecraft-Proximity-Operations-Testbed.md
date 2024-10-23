@@ -53,3 +53,5 @@ An ICI 9320P thermal camera provides infrared imaging capabilities to detect tem
 In addition to the two aforementioned camera sensors, the vision sensor suite also includes a Garmin LIDAR-Lite v3 Laser Rangefinder. This sensor is a high-performance, compact LIDAR (Light Detection and Ranging) that provides precise distance measurements. It operates with a range of up to 40 m and a resolution of 1 cm, and can thus provide reliable distance data for real-time path planning and collision avoidance.
 
 Finally, an Intel LiDAR camera L515 will be installed on the chaser platform beginning in the Fall 2024 semester. The LiDAR provides depth measurements over an operating range of 9 m to 0.25 m with reported depth errors ranging from <14 cm to <5 cm, depending on the distance. The LiDAR is also equipped with an RGB camera and IMU.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
