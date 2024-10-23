@@ -28,5 +28,5 @@ Installing the drivers can be done entirely through the terminal:
 
 9. Wi-fi should now be available on the Orin. If not, try restarting the computer one more time.
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
