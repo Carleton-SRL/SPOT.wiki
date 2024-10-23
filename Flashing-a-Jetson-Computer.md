@@ -1,5 +1,5 @@
 # Overview
-The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (for guidance and control) and the Jetson Orin (for computer vision tasks). It is sometimes necessary to do flash one or more of the Jetson computers so as to have a clean installation. This can resolve any number of problems, include accidental installation of conflicting software or the accidental deletion of critical OS files. Other then damage to the hardware itself, there is very little that flashing the computers can't repair. To flash the computers, you will need the following:
+The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (for guidance and control) and the Jetson Orin (for computer vision tasks). It is sometimes necessary to flash one or more of the Jetson computers so as to have a clean installation. This can resolve any number of problems, include accidental installation of conflicting software or the accidental deletion of critical OS files. Other then damage to the hardware itself, there is very little that flashing the computers can't repair. To flash the computers, you will need the following:
 
 - 1x Female-to-Female Jumper Cable;
 - 1x Ethernet Cable;
