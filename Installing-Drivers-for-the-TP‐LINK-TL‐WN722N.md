@@ -22,7 +22,7 @@ Installing the drivers can be done entirely through the terminal:
 
 6. Install the driver by typing `sudo apt install rtl8188eus-dkms` in the terminal. It may take several minutes to install.
 
-7. Restart the computer. On boot, confirm the driver is installed by typing `ls /usr/lib/modules/$(uname -r)/updates/dkms` in the terminal. You should a `.ko` file.
+7. Restart the computer. On boot, confirm the driver is installed by typing `ls /usr/lib/modules/$(uname -r)/updates/dkms` in the terminal. You should see a `.ko` file.
 
 8. Lastly, simply load the driver by typing `sudo modprobe [driver]`, when you replace `[driver]` with the filename that precedes the `.ko` from the previous step. For example, if the previous step output `8188eu.ko`, then the command to type in the terminal to load the driver would be `sudo modprobe 8188eu`
 
