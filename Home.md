@@ -60,6 +60,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
 * [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Installing Drivers for the TP-LINK TL-WN722N](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Drivers-for-the-TP%E2%80%90LINK-TL%E2%80%90WN722N)
+* [Flashing a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Flashing-a-Jetson-Computer)
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
