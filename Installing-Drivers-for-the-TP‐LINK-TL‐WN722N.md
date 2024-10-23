@@ -4,7 +4,7 @@ By default, the Jetson computers (both the Orin and Xavier boards) do not come w
 
 By default, the NVIDIA Jetson Xavier NX computers (used for guidance and control on all three platforms) comes with Ubuntu 20.04 and [JetPack 5.1.4](https://developer.nvidia.com/embedded/jetpack-sdk-514). The NVIDIA Jetson Orin computers (used for vision algorithms) can now (as of 2024) be updated to Ubuntu 22.04 and [JetPack 6.1](https://developer.nvidia.com/embedded/jetpack-sdk-61).
 
-For some unknown reason as of writing this article, the drivers required by the Wi-Fi adapter are not included NVIDIAs default Orin OS installation. So, manual installation of the drivers is required.
+For some unknown reason as of writing this article, the drivers required by the Wi-Fi adapter are not included in NVIDIAs default Orin OS installation. So, manual installation of the drivers is required.
 
 # Installation Steps
 
