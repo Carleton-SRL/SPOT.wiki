@@ -90,5 +90,6 @@ The following steps can be used to flash either board:
 
 You have now successfully flashed your Jetson computer!
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
 
