@@ -112,6 +112,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Hardware Issue - Can ping, but cannot connect, to platform](https://github.com/Carleton-SRCL/SPOT/wiki/Can-ping,-but-cannot-connect,-to-platform)
 * [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 * [Hardware Issue - Jetson won't boot after removing dependencies/libraries]
+* [Hardware Issue - The Intel RealSense L515 is Not Working on the Jetson Orin](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-The-Intel-RealSense-L515-is-Not-Working-on-the-Jetson-Orin)
 
 ## SRCL Shared Photos + YouTube Channel
 
