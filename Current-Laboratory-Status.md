@@ -2,13 +2,13 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Oct 22, 2024 at 15:27:06
+Last updated: Oct 31, 2024 at 16:36:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | :yellow_circle: | IMU non-functional; Otherwise nominal; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
-| BLUE Platform | :red_circle: | Out of commission; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
+| BLUE Platform | :yellow_circle: | Plumbing has been fixed; Potential issue with pucks not activating with the GUI, will be resolved on Nov 04 at the latest; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
 | Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
 | Orin Development Station| :red_circle: | Debugging internet adaptor driver issue, should be resolved Oct 23, 2024; Orin running Ubuntu 22.04, Jetpack 6.1 |
