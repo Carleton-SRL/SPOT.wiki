@@ -14,10 +14,6 @@ Most of the IP addresses are well labelled in the image below, but for full clar
 | spot-vision-spare | `spot-vis-spare@192.168.1.115` | `srcl2023`  | The spare Xavier computer currently being used as the development |
 | QC Cameras | `192.168.1.3` || The DVR for the security cameras located around the lab | 
 
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/89787972/9df35b5f-1db3-4fa8-9f3f-984dfcea65f4)
-
-
 # Router Login
 
 To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
