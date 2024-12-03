@@ -6,7 +6,7 @@ Last updated: Nov 07, 2024 at 17:51:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | :yellow_circle: | IMU non-functional; Otherwise nominal; PhaseSpace Driver: BLUE, 1262. |
+| RED Platform  | :red_circle: | IMU non-functional; PhaseSpace LEDs damaged and must be repaired; PhaseSpace driver is currently broken and needs to be replaced; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
 | BLUE Platform | :red_circle: | Significant leak discovered near regulator; Recommended to be used as a stationary obstacle only (unscrew tank while sitting on table); No more repairs will be done since we will be replacing the plumbing design with a prototype copper/steel plumbing over the coming weeks; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
