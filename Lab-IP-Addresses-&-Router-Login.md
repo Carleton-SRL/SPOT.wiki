@@ -11,7 +11,7 @@ Most of the IP addresses are well labelled in the image below, but for full clar
 | spot-black | `spot-black@192.168.1.111` | `srcl2023` | The new Xavier board for the BLACK platform |
 | spot-blue | `spot-blue@192.168.1.112` | `srcl2023`  | The new Xavier board for the BLUE platform |  
 | spot-vision | `spot-vision@192.168.1.115` | `srcl2023`  | The Orin computer used for vision |
-| spot-vision-spare | `spot-vis-spare@192.168.1.115` | `srcl2023`  | The spare Xavier computer currently being used as the development |
+| spot-spare-red | `spot-spare-red@192.168.1.115` | `srcl2023`  | The spare Xavier computer currently being used as the development board |
 | QC Cameras | `192.168.1.3` || The DVR for the security cameras located around the lab | 
 
 # Router Login
