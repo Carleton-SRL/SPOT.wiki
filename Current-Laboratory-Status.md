@@ -2,13 +2,13 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: Nov 07, 2024 at 17:51:06
+Last updated: Dec 10, 2024 at 15:24:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
 | RED Platform  | :red_circle: | IMU non-functional; PhaseSpace LEDs damaged and must be repaired; PhaseSpace driver is currently broken and needs to be replaced; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
-| BLUE Platform | :red_circle: | Significant leak discovered near regulator; Recommended to be used as a stationary obstacle only (unscrew tank while sitting on table); No more repairs will be done since we will be replacing the plumbing design with a prototype copper/steel plumbing over the coming weeks; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
+| BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing over the coming weeks; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
 | Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
 | Vision Development Station| :green_circle: | Can be used with the "spare" Xavier (running Ubuntu 2X.XX) or the Orin (running Ubuntu 2X.XX, Jetpack X.X) |
