@@ -24,26 +24,29 @@ Then, simply adjust the corners.
 Demonstration video available here: https://youtu.be/wDpUcpgEBgA
 
 All three platforms can be charged at the same time. To charge a platform:
-1. Plug in the platform charger to the timed wall adapter (usually, the chargers are already plugged in, so this step can be skipped).
+
+1. Ensure that the platform is turned *OFF*.
+
+2. Plug in the platform charger to the timed wall adapter (usually, the chargers are already plugged in, so this step can be skipped).
 
 <img width="500" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_1.png"> 
 
-2. Next, **ENSURE THAT YOU UNPLUG THE XAVIER AND THE TX2 (OR ORIN) FROM THE BATTERY.** To do so, unplug the barrel jack connector to each computer.
+3. Next, **ENSURE THAT YOU UNPLUG THE XAVIER AND THE TX2 (OR ORIN) FROM THE BATTERY.** To do so, unplug the barrel jack connector to each computer.
 
 > [!CAUTION]
 > Skipping this step can break the onboard computers.
 
 <img width="500" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_2.png">
 
-3. At this point, it is safe to plug in the charging cable to the platform, in this case the RED platform. The charging port is through the power panel of each platform.
+4. At this point, it is safe to plug in the charging cable to the platform, in this case the RED platform. The charging port is through the power panel of each platform.
 
 <img width="500" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_3.png">
 
-4. Press the button on the side of the timed wall adapter to turn on the power to the charger. Now, you should see that the charging brick LED turns red, meaning that the platform is charging. If the light didn't turn red, then push the charging cable more firmly into the platform power panel.
+5. Press the button on the side of the timed wall adapter to turn on the power to the charger. Now, you should see that the charging brick LED turns red, meaning that the platform is charging. If the light didn't turn red, then push the charging cable more firmly into the platform power panel.
 
 <img width="500" alt="image" src="https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/charging_4.png">
 
-5. Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day at 5AM, so there is little risk of causing damage by leaving the platform connected overnight.
+6. Once a platform is fully charged, this LED will turn green. The wall adapter will shut off the next day at 5AM, so there is little risk of causing damage by leaving the platform connected overnight.
 
 ## Packing up Cleaning Supplies
 
