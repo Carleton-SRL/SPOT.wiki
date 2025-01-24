@@ -6,7 +6,7 @@ Last updated: Dec 10, 2024 at 15:24:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | :green_circle: : | Nominal; RED PhaseSpace driver is currently broken and needs to be replaced; IMU non-functional; PhaseSpace Driver: BLUE, 1262. |
+| RED Platform  | :green_circle: | Nominal; RED PhaseSpace driver is currently broken and needs to be replaced; IMU non-functional; PhaseSpace Driver: BLUE, 1262. |
 | BLACK Platform  | :green_circle: | Nominal; Beware of an intermittent power problem; PhaseSpace Driver: BLACK, 1315. |
 | BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing over the coming weeks; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
