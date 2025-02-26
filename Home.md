@@ -27,11 +27,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Measuring the Mass Properties](https://github.com/Carleton-SRCL/SPOT/wiki/Measuring-the-Mass-Properties)
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
-
-## Commercial Lab Components
-* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP))
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
-* [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
 
 ## Communications
 * [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
@@ -43,11 +39,17 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
 
-## Computer Vision
+## Computer Vision Guides
+### Computer Vision (Getting Started)
 * [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Getting Started with the Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
+
+### Computer Vision (Stereo Camera)
 * [First Time ZED2 Camera Setup](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-ZED2-Camera-Setup)
 * [Recording ZED2 Camera Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED2-Camera-Footage)
+
+### Computer Vision (LiDAR)
+* [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
 
 ## NVIDIA Jetson Advanced Guides
 * [Flashing a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Flashing-a-Jetson-Computer)
@@ -63,6 +65,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
 * [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
 * [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
+* [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP))
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
