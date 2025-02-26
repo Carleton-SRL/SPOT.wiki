@@ -28,6 +28,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
+* [How to Submit a GitHub Issue](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## Communications
 * [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
@@ -115,7 +116,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Hardware Issue - Troubleshooting the Dynamixel MX-64 Actuator](https://github.com/Carleton-SRCL/SPOT/wiki/Troubleshooting-The-MX-64-Actuator)
 * [Hardware Issue - One or More Thrusters are Stuck Open](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-One-or-More-Thrusters-are-Stuck-Open)
 * [Hardware Issue - Can ping, but cannot connect, to platform](https://github.com/Carleton-SRCL/SPOT/wiki/Can-ping,-but-cannot-connect,-to-platform)
-* [Question: How do I Submit an Issue?](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 * [Hardware Issue - Jetson won't boot after removing dependencies/libraries]
 * [Hardware Issue - The Intel RealSense L515 is Not Working on the Jetson Orin](https://github.com/Carleton-SRCL/SPOT/wiki/Hardware-Issue-%E2%80%90-The-Intel-RealSense-L515-is-Not-Working-on-the-Jetson-Orin)
 
