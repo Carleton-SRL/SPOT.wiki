@@ -29,38 +29,39 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 
 ## Commercial Lab Components
-* [Getting Started with the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
 * [Collecting Raw PhaseSpace Data (C++)](https://github.com/Carleton-SRCL/SPOT/wiki/Collecting-Raw-PhaseSpace-Data-for-the-Platforms-(CPP))
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
-* [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
 * [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
 
 ## Communications
-* [Sending Data to the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
-* [Sending Data from the Jetson TX2](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
-* [Remoting into the Xavier Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
+* [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
+* [Sending Data from a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
+* [Remoting into the a Jetson Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
 * [Copying Files between Windows and Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-between-Windows-and-Linux)
 * [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
 * [Assigning an IP Address to a New Device](https://github.com/Carleton-SRCL/SPOT/wiki/Assigning-an-IP-Address-to-a-New-Device)
 * [Setting up SSH Key for Passwordless File Transfers](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-Up-SSH-Key-for-Passwordless-File-Transfer)
 
-## Custom Device Drivers
-* [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
-* [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
+## Computer Vision
+* [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
+* [Getting Started with the Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
+* [Recording ZED Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED-Footage)
+
+## NVIDIA Jetson Advanced Guides
+* [Flashing a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Flashing-a-Jetson-Computer)
+* [Installing Drivers for the TP-LINK TL-WN722N](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Drivers-for-the-TP%E2%80%90LINK-TL%E2%80%90WN722N)
+* [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
+* [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
 
 ## Advanced Guides
 * [Simulink Diagram Details](https://github.com/Carleton-SRCL/SPOT/wiki/Simulink-Diagram-Details)
 * [Graphical User Interface Details (WIP)]() 
 * [Running Simulations without the GUI](https://github.com/Carleton-SRCL/SPOT/wiki/Running-Simulations-without-the-GUI)
-* [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Dynamixel Actuators Code Overview](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview)
-* [PCA9685 Code Overview (Hardware PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/PCA9685-Code-Overview-(Hardware-PWM))
-* [Using Jetson.GPIO for PWM (Software PWM)](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM)
 * [Download the PhaseSpace X2E SDK/API](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-X2E-SDK-API)
-* [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
-* [Installing Drivers for the TP-LINK TL-WN722N](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Drivers-for-the-TP%E2%80%90LINK-TL%E2%80%90WN722N)
-* [Flashing a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Flashing-a-Jetson-Computer)
+* [Creating a Custom Device Driver Block (Source)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Source))
+* [Creating a Custom Device Driver Block (Sink)](https://github.com/Carleton-SRCL/SPOT/wiki/Creating-a-Custom-Device-Driver-Block-(Sink))
 
 ## Hardware Guides
 * [Structure Details](https://github.com/Carleton-SRCL/SPOT/wiki/Structure-Details)
