@@ -47,7 +47,7 @@ python3.8 -m venv .venv
 ```
 
 - Download the last working version of Frank’s CNN code here if you don’t have a copy here: [https://www.dropbox.com/scl/fi/i6b40xisvwf7xs8oxql32/FCNN_Release.zip?rlkey=415kz0x4yyld8cqe369fm2qkz&st=4y0ht05p&dl=0](https://www.dropbox.com/scl/fi/i6b40xisvwf7xs8oxql32/FCNN_Release.zip?rlkey=415kz0x4yyld8cqe369fm2qkz&st=4y0ht05p&dl=0)
-- Extract the entire folder and place it in the working directory you created. You are now ready to set up `TensorFlow` !
+- Extract the entire folder and place it in the working directory you created. You are now ready to set up TensorFlow!
 
 ## Installing TensorFlow
 
