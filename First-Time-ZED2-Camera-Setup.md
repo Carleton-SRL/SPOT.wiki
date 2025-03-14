@@ -54,7 +54,7 @@ Bus 001 Device 002: ID 2109:2822 VIA Labs, Inc. USB2.0 Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
 
-- In this case we are looking for a device with the name `STEREOLABS ZED camera` , which we can indeed see in the list above. Sometimes, you may not see such a name, and you may only see the ID. As long as the `ID 2b03:f582` is present, then you can proceed. Before moving on we need to confirm a few things. First, let’s check that `CUDA` is properly installed on the Jetson computer. To do so, run the command `nvcc --version` ; if `CUDA` is installed you will see something like this:
+- In this case we are looking for a device with the name `STEREOLABS ZED camera` , which we can indeed see in the list above. Before moving on we need to confirm a few things. First, let’s check that `CUDA` is properly installed on the Jetson computer. To do so, run the command `nvcc --version` ; if `CUDA` is installed you will see something like this:
 
 ```bash
 nvcc: NVIDIA (R) Cuda compiler driver
@@ -118,6 +118,6 @@ chmod +x ZED_SDK_Tegra_L4T36.4_v4.2.5.zstd.run
     - Do not install samples unless you need to, as it can take a long time depending on your internet connection;
     - Install the dependencies;
     - Install the Python API;
-        - When asked which Python executable to use, if you keep the default of `python3` this will install the ZED SDK to the global Python executable. If you want to install it in a virtual environment, [you need to follow this guide TO THE LETTER](https://www.stereolabs.com/docs/app-development/python/virtual_env).
+        - When asked which Python executable to use, if you keep the default of `python3` this will install the ZED SDK to the global Python executable. There are more steps below to install it into a virtual environment.
     - Do NOT run the ZED Diagnostics unless you have a lot of time to spare;
 - Once everything is installed, reboot the Jetson to ensure everything is set correctly. You can then proceed to [recording footage with the camera](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED2-Camera-Footage).
