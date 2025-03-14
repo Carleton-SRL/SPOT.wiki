@@ -6,11 +6,7 @@ With the camera SDK installed, we can run a quick Python script to confirm it is
 export LC_ALL="C"
 ```
 
-It is now up to you how you want to edit and run your Python code. My recommendation is a remove Visual Studio Code connection from the Ground Station computer. But, you can also edit the code using the terminal and `nano` . For testing purposes, we will go through the terminal. 
-
-From the home directory, navigate to `cd Documents`, and create a new directory using `mkdir ZED_Example`. Navigate to this directory via `cd ZED_Example` .
-
-Inside this new directory, we will create a virtual environment so as to not cause problems with other code on the Orin. This is done using the following command:
+It is now up to you how you want to edit and run your Python code. My recommendation is a remove Visual Studio Code connection from the Ground Station computer. But, you can also edit the code using the terminal and `nano` . For testing purposes, we will go through the terminal. From the home directory, navigate to `cd Documents`, and create a new directory using `mkdir ZED_Example`. Navigate to this directory via `cd ZED_Example` . Inside this new directory, we will create a virtual environment so as to not cause problems with other code on the Orin. This is done using the following command:
 
 ```bash
 python3.8 -m venv .venv
