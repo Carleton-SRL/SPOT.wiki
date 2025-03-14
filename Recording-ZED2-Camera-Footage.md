@@ -6,7 +6,36 @@ With the camera SDK installed, we can run a quick Python script to confirm it is
 export LC_ALL="C"
 ```
 
-It is now up to you how you want to edit and run your Python code. My recommendation is a remote Visual Studio Code connection from the Ground Station computer. But, you can also edit the code using the terminal and `nano` . For testing purposes, we will go through the terminal. From the home directory, navigate to `cd Documents`, and create a new directory using `mkdir ZED_Example`. Navigate to this directory via `cd ZED_Example` , then create a new Python script by typing `nano Sample_ZED.py` . Inside this file you will place the following code:
+It is now up to you how you want to edit and run your Python code. My recommendation is a remove Visual Studio Code connection from the Ground Station computer. But, you can also edit the code using the terminal and `nano` . For testing purposes, we will go through the terminal. 
+
+From the home directory, navigate to `cd Documents`, and create a new directory using `mkdir ZED_Example`. Navigate to this directory via `cd ZED_Example` .
+
+Inside this new directory, we will create a virtual environment so as to not cause problems with other code on the Orin. This is done using the following command:
+
+```bash
+python3.8 -m venv .venv
+```
+
+Note the use of `python3.8` ; consider this a requirement, as it will ensure the default examples work. If you want a newer version of Python, you are on your own! Enter the new environment using:
+
+```bash
+source ./.venv/bin/activate
+```
+
+We need to install some libraries for most ZED applications. These are:
+
+```bash
+pip3 install opencv-python
+pip3 install matplotlib
+```
+
+We also need to install the ZED API in this environment using the command:
+
+```python
+python3 /usr/local/zed/get_python_api.py 
+```
+
+Then create a new Python script by typing `nano Sample_ZED.py` . Inside this file you will place the following code:
 
 ```python
 import os
@@ -52,7 +81,7 @@ def main():
                 zed.retrieve_image(image_left, sl.VIEW.LEFT)
                 zed.retrieve_image(image_right, sl.VIEW.RIGHT)
                 
-                # Extract the data for use
+                # Extract data
                 left_frame = image_left.get_data()
                 right_frame = image_right.get_data()
                 
