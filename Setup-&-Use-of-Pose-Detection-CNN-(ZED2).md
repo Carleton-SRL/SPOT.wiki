@@ -43,6 +43,7 @@ For any neural network applications, you will need to make use of `Tensorflow`. 
 ```bash
 cd Documents
 mkdir ZED_CNN_Example
+cd ZED_CNN_Example
 python3.8 -m venv .venv
 ```
 
