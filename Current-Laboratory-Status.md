@@ -6,12 +6,12 @@ Last updated: Feb 25, 2024 at 17:21:06
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | :red_circle: | Electrical issues causing thrusters to be inoperational, issue currently being investigated; IMU non-functional; PhaseSpace Driver: BLUE, 1262. |
-| BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: BLACK, 1315. |
-| BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Unlabeled, 14D0. |
-| PhaseSpace | :green_circle: | Nominal; Last calibrated: Sep 09, 2024 |
-| Air Compressor | :green_circle: | Nominal; A faulty part was replaced Mar 14, 2024 |
-| Vision Development Station| :green_circle: | Can be used with the "spare" Xavier (running Ubuntu 2X.XX) or the Orin (running Ubuntu 2X.XX, Jetpack X.X) |
+| RED Platform  | :green_circle: : | Nominal; PhaseSpace Driver: 1545. |
+| BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0. |
+| BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement |
+| PhaseSpace | :green_circle: | Nominal; Last calibrated: Mar 14, 2025 |
+| Air Compressor | :green_circle: | Nominal |
+| Vision Development Station| :green_circle: | Nominal; |
 
 
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
