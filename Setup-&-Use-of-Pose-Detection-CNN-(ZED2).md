@@ -71,6 +71,7 @@ python3 -m pip install --upgrade pip
 pip3 install -U testresources setuptools==65.5.0
 pip3 install -U numpy==1.22 future==0.18.2 mock==3.0.5 keras_preprocessing==1.1.2 keras_applications==1.0.8 gast==0.4.0 protobuf pybind11 cython pkgconfig packaging h5py==3.7.0
 pip3 install opencv-python
+pip3 install matplotlib
 
 ```
 
