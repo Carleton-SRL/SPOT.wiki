@@ -35,12 +35,8 @@ Codename:	focal
 
 ## Environment Preparation
 
-For any neural network applications, you will need to make use of `Tensorflow`. The Jetson’s have special versions of this library, so you can’t install just any version. For the assumed configuration listed above, the following procedure can be used (see this link for the original steps from NVIDIA: [https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html](https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html))
+For any neural network applications, you will need to make use of `Tensorflow`. The Jetson’s have special versions of this library, so you can’t install just any version. For the assumed configuration listed above, the following procedure can be used (see this link for the original steps from NVIDIA: [https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html](https://docs.nvidia.com/deeplearning/frameworks/install-tf-jetson-platform/index.html)). This process requires you to set up a virtual environment. Failure to do so may result in broader problems with the Jetson Orin computer.
 
-<aside>
-💡 This process requires you to set up a virtual environment. Failure to do so may result in broader problems with the Jetson Orin computer.
-
-</aside>
 
 - First, ensure you are in your working directory created in the previous guide. If you want to start from a fresh folder, create and navigate to this folder. I suggest:
 
@@ -84,11 +80,8 @@ pip3 install --extra-index-url https://developer.download.nvidia.com/compute/red
 
 ```
 
-<aside>
+While the code above will work for the JetPack version listed in the compatibility section, you will need to modify the installation command if you deviate from these assumptions in any way. Refer to the offical NVIDIA guide to understand how to change the command.
 
-💡 While the code above will work for the JetPack version listed in the compatibility section, you will need to modify the installation command if you deviate from these assumptions in any way. Refer to the offical NVIDIA guide to understand how to change the command.
-
-</aside>
 
 ## Running the CNN
 
