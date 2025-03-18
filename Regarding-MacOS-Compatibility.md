@@ -34,5 +34,10 @@ Specifically, comment these lines in the GUI:
 In the Simulink diagram, comment out these Simulink blocks:
 * Check Connection
 * PhaseSpace Camera Code > Use Hardware to Obtain States
-* Send Data to TX2
+* Send Data to TX2 (Orin)
 * Thruster Control Code > UDP Send
+
+In SPOT 4.1.0, it is also necessary to comment out:
+* Debugger
+* Gyro./Accel. Code
+
