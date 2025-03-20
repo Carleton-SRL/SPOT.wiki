@@ -48,7 +48,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ### Computer Vision (Stereo Camera)
 * [First Time ZED2 Camera Setup](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-ZED2-Camera-Setup)
 * [Recording ZED2 Camera Footage](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED2-Camera-Footage)
-* [Setup & Use of pose Detection CNN (ZED2)](https://github.com/Carleton-SRCL/SPOT/wiki/Setup-&-Use-of-Pose-Detection-CNN-(ZED2))
+* [Setup & Use of Pose Detection CNN (ZED2)](https://github.com/Carleton-SRCL/SPOT/wiki/Setup-&-Use-of-Pose-Detection-CNN-(ZED2))
 
 ### Computer Vision (LiDAR)
 * [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
