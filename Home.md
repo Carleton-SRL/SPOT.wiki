@@ -31,8 +31,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [How to Submit a GitHub Issue](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
 
 ## Communications
-* [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
-* [Sending Data from a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
 * [Remoting into the a Jetson Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
 * [Copying Files between Windows and Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-between-Windows-and-Linux)
@@ -44,6 +42,8 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ### Computer Vision (Getting Started)
 * [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Getting Started with the Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
+* [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
+* [Sending Data from a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
 
 ### Computer Vision (Stereo Camera)
 * [First Time ZED2 Camera Setup](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-ZED2-Camera-Setup)
