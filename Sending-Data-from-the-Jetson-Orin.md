@@ -43,3 +43,7 @@ On the Orin computer, adding the code to send the data is quite straightforward.
 To add more data to send, simply add another 'f' to the data structure, and then add the data (ensuring it is a float) to the end of the struct.pack() function call. Be sure to also update the UDP receive and byte unpacking code in the Simulink diagram. The sample Python script and a corresponding Simulink diagram to receive the data can be downloaded here:
 
 [Download Here](https://www.dropbox.com/scl/fi/ibzm96uu17w3c1ng9wcvu/simple_UDP_example.zip?rlkey=0vjank1b8pifhjtglhrn2ce74&st=kob8uxuv&dl=0)
+
+This code sample does not require a virtual environment, so you can simply place this script somewhere on the Jetson. Then, from the terminal (either through SSH or directly from the Jetson desktop), navigate to the folder with the script. Then run:
+
+`python3 simple_UDP_send.py`
