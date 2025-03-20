@@ -9,6 +9,8 @@ In the `UDP Send` block, there are (4) parameters to set:
 * Data Size: In this example we will be receiving (4) data points, so this parameter can be set to `4`.
 * Sample Time: Set this to match your diagram rate -- so when using the main SPOT sofware for example, this would be the `baseRate`. In this example we will set it to 0.05 seconds.
 
+![image](https://github.com/user-attachments/assets/cd98c749-46e7-447f-aec0-417103e4be20)
+
 Optionally, in this example the singles are then converted to doubles using the Simulink `Cast to Double` block. This may not be required depending on your use case.
 
 ## Jetson Orin
