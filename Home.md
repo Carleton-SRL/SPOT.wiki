@@ -43,7 +43,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Getting Started with Computer Vision](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)
 * [Getting Started with the Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/NVIDIA-Jetson-Overview)
 * [Sending Data to a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Communicating-with-the-Jetson-TX2-Module)
-* [Sending Data from a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-TX2)
+* [Sending Data from the Jetson Orin to Simulink](https://github.com/Carleton-SRCL/SPOT/wiki/Sending-Data-from-the-Jetson-Orin)
 
 ### Computer Vision (Stereo Camera)
 * [First Time ZED2 Camera Setup](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-ZED2-Camera-Setup)
