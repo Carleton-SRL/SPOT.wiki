@@ -22,7 +22,7 @@ The components used are listed in the Table below.
 
 | Name | Manufacturer (Supplier) | Part Number | Quantity |
 | --------------- | --------------- | --------------- | --------------- |
-| Air Tank | First Strike (ansgear.com) | [First Strike Hero 2 (88/4500)](https://ansgear.com/first-strike-hero-2-carbon-fiber-air-tank-88-4500-choose-your-regulator/) | 1 |
+| Air Tank (88/4500) | First Strike (ansgear.com) <br /> HK Army | [First Strike Hero 2 (88/4500)](https://ansgear.com/first-strike-hero-2-carbon-fiber-air-tank-88-4500-choose-your-regulator/) <br /> [Alpha Air - 88ci/4500psi HP8 Air System - Shadow](https://www.hkarmy.com/products/alpha-air-88ci-4500psi-hp8-air-system-shadow) | 1 |
 | Air Tank Adapter | ansgear.com | [EMPIREUFABLACK](https://ansgear.com/empire-ufa-universal-fill-adapter-black/) | 1 | 
 | Steel Tubing to M 1/8" NPT | MMC | [52215K439](https://www.mcmaster.com/52215K439/) | 1 | 
 | 1/4” Steel Tubing | MMC | [89895K411](https://www.mcmaster.com/89895K411/) | 2" |
