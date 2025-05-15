@@ -1,3 +1,21 @@
+There are really two ways to accomplish this -- one is to simply use the terminal, and the other is to use Python and the associated ZED2 API. 
+
+## Using the Jetson Terminal
+
+The terminal approach is far simpler but limited in terms of what you configure. To record a video through the terminal, ensure that `ffmpeg `is installed using the following terminal command:
+
+`sudo apt install ffmpeg`
+
+Also ensure that this package is installed:
+
+`sudo apt install v4l2-ctl`
+
+Then, in the terminal window, all you need to do is:
+
+`ffmpeg -f v4l2 -video_size 1280x720 -framerate 15 -i /dev/video0 output.mp4`
+
+Note that you need to ensure that the ZED2 camera is assigned to /dev/video0 -- you can check this using the command `v4l2-ctl --list-devices`. You can set the file name by changing `output` to anything you desire. 
+
 ## Sample ZED Python Script
 
 With the camera SDK installed, we can run a quick Python script to confirm it is working as expected. Before we can begin, you need to set the following on the Jetson. In the terminal, type:
