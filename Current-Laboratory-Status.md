@@ -6,7 +6,7 @@ Last updated: Mar 14, 2025 at 15:07
 
 | Component  | Status | Notes |
 | ------------- | ------------- | ------------- |
-| RED Platform  | :green_circle: | Nominal; PhaseSpace Driver: 1545. |
+| RED Platform  | :red_circle: | Out of service; Thruster board PCB causes issues when 2+ thrusters are fired at once. PhaseSpace Driver: 1545. |
 | BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0. |
 | BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement |
 | PhaseSpace | :green_circle: | Nominal; Last calibrated: Mar 14, 2025 |
