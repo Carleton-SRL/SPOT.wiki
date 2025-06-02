@@ -14,7 +14,11 @@ Then, in the terminal window, all you need to do is:
 
 `ffmpeg -f v4l2 -video_size 1280x720 -framerate 15 -i /dev/video0 output.mp4`
 
-Note that you need to ensure that the ZED2 camera is assigned to /dev/video0 -- you can check this using the command `v4l2-ctl --list-devices`. You can set the file name by changing `output` to anything you desire. 
+Note that you need to ensure that the ZED2 camera is `/dev/video0` -- you can check this using the command `v4l2-ctl --list-devices`, per the screenshot below. In this screenshot, the ZED2 is in fact assigned to `video8`, so to save the output your command would be `/dev/video8`.
+
+![image](https://github.com/user-attachments/assets/66677927-1ee2-4cce-969c-11a508cafb7e)
+
+You can set the file name by changing `output` to anything you desire. 
 
 ## Sample ZED Python Script
 
