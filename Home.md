@@ -53,6 +53,9 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 ### Computer Vision (LiDAR)
 * [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
 
+### Computer Vision (Laser Range Finder)
+* [Getting Started with the Garmin Lidar-Lite v3](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-Garmin-Lidar%E2%80%90Lite-v3)
+
 ## NVIDIA Jetson Advanced Guides
 * [Flashing a Jetson Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Flashing-a-Jetson-Computer)
 * [Installing Drivers for the TP-LINK TL-WN722N](https://github.com/Carleton-SRCL/SPOT/wiki/Installing-Drivers-for-the-TP%E2%80%90LINK-TL%E2%80%90WN722N)
