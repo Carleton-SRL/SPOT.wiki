@@ -1,19 +1,19 @@
 THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. The Python code is:
 
-import os
-import fcntl
-import time
-import struct
-import socket
-import math
+    import os
+    import fcntl
+    import time
+    import struct
+    import socket
+    import math
 
-# Set up I2C
-f = os.open('/dev/i2c-7', os.O_RDWR)
-fcntl.ioctl(f, 0x0703, 0x62)
+    # Set up I2C
+    f = os.open('/dev/i2c-7', os.O_RDWR)
+    fcntl.ioctl(f, 0x0703, 0x62)
 
-# Set up UDP socket
-#sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-#server_address = ('127.0.0.1', 25000)
+    # Set up UDP socket
+    #sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    #server_address = ('127.0.0.1', 25000)
 
     try:
         while True:
