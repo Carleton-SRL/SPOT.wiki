@@ -21,7 +21,7 @@ The Python code is:
     try:
         while True:
             os.write(f, b'\x00\x04')
-            time.sleep(0.0002)
+            time.sleep(0.005)
             os.write(f, b'\x8f')
             dist = struct.unpack('>H', os.read(f, 2))[0]
 
@@ -42,7 +42,7 @@ The Python code is:
             sock.sendto(data, server_address_black)
             sock.sendto(data, server_address_blue)
 
-            time.sleep(0.0008)
+            time.sleep(0.005)
     except KeyboardInterrupt:
         print("\nStopped")
     finally:
