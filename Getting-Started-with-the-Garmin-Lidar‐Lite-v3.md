@@ -1,4 +1,8 @@
-THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. The Python code is:
+THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
+
+# Alex's code
+
+The Python code is:
 
     import os
     import fcntl
@@ -41,6 +45,18 @@ THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually prett
     finally:
         os.close(f)
         sock.close()
+
+## Constants used in Alex's code
+
+constant | description
+-- | -- 
+`/dev/i2c-7` | I2C bus 7 
+`Ox0703` | flag to set the I2C device address
+`0x62` | the default I2C address for the Lidar-Lite
+`\x00\x04` | writes `0x04` to register `0x00` <br> ("Take distance measurement with receiver bias correction")
+`\x8f` | the read register (two bytes!) for the laser rangefinder measurement
+`>H` | a big-endian unsigned short integer
+
 
 Note: I will need to expand on this code and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
 
