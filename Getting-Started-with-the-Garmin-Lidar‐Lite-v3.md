@@ -65,6 +65,32 @@ constant | description
 `\x8f` | the read register (two bytes!) for the laser rangefinder measurement
 `>H` | a big-endian unsigned short integer
 
+## ChatGPT code
+
+    import time
+    from smbus2 import SMBus
+    
+    # Use the correct I2C bus (check with `i2cdetect -l` or `i2cdetect -y <bus_num>`)
+    I2C_BUS = 1  # Example: /dev/i2c-1
+    DEVICE_ADDR = 0x62
+    
+    with SMBus(I2C_BUS) as bus:
+        # Step 1: Write 0x04 to register 0x00
+        bus.write_byte_data(DEVICE_ADDR, 0x00, 0x04)
+    
+        # Step 2: Poll register 0x01 until bit 0 goes low
+        while True:
+            status = bus.read_byte_data(DEVICE_ADDR, 0x01)
+            if (status & 0x01) == 0:
+                break
+            time.sleep(0.01)
+    
+        # Step 3: Read two bytes from register 0x8f
+        data = bus.read_i2c_block_data(DEVICE_ADDR, 0x8f, 2)
+        result = (data[0] << 8) | data[1]
+    
+        print(f"Read value: {result:#06x}")
+
 # Spec sheet
 
 ## Source
