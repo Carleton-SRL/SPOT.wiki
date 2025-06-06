@@ -50,7 +50,9 @@ The Python code is:
         sock.close()
 
 > [!NOTE]
-> We will need to expand on this code and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
+> We will need to expand on this code [1] and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
+>
+> [1] For example, we are currently using `time.sleep()` to wait for a measurement; in contrast, the spec recommends reading register `0x01` until bit 0 (LSB) goes low.
 
 ## Constants used in Alex's code
 
