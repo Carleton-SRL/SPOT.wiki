@@ -43,3 +43,79 @@ THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually prett
         sock.close()
 
 Note: I will need to expand on this code and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
+
+# Spec sheet
+
+## Source
+
+Revision A <br> Sep 2016 <br> 190-02088-00
+
+link: https://static.garmin.com/pumac/LIDAR_Lite_v3_Operation_Manual_and_Technical_Specifications.pdf
+
+## Harness
+
+According to the spec sheet, the LIDAR Lite has 6 pins:
+
+pin | function
+-- | --
+1 | 5 Vdc
+2 | power enable (internal pull-up)
+3 | mode control
+4 | I2C SCL (clock)
+5 | I2C SDA (data)
+6 | Ground
+
+Basic functionality is possible with four pins (power | ground | clock | data).  In addition:
+- Pin 2 can be driven low to shut off power to the device; and
+- Pin 3 can be driven low to trigger a PWM measurement mode
+
+After discussion with Steve, it was decided that 
+- Pin 2 should be driven low by default and driven high when measurements are desired; and
+- Pin 3 should be driven high by default.
+
+## Relevant specifications
+
+### Performance
+
+Specification | Measurement
+-- | --
+range | 40 m
+resolution | &plusmn; 1 cm
+accuracy < 5 m | &plusmn; 2.5 cm
+update rate | 270 Hz (typical)
+
+> [!NOTE]
+> range and update rate assume a 70% reflective target.
+
+> [!WARNING] 
+> A nonlinearity is present below 1 m.
+
+### Laser
+
+Specification | Measurement
+-- | --
+beam diameter at laser aperture | 12 &times; 2 mm
+divergence | 8 mrad (~0.5&deg;)
+
+> [!NOTE]
+> Less than 1 m, the beam diameter is about the size of the aperture (lens).
+> 
+> For distances greater than 1m, you can estimate the beam diameter as distance / 100.
+
+## Operational information
+
+> [!NOTE]
+> A measurement of 1.00 cm indicates an invalid measurement.
+
+### I2C
+
+The device has a 7-bit address with a default value of `0x62`; this corresponds to I2C addresses of `0xC4` (write) and `0xC5` (read).  
+
+The simplest method of obtaining measurements is as follows:
+1. write `0x04` to register `0x00`.
+   - "Take distance measurement with receiver bias correction"
+1. read register `0x01` until bit 0 (LSB) goes low.
+1. read two bytes from `0x8f` to obtain the 16-bit measured distance in centimetres.
+
+
+
