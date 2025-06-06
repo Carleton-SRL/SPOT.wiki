@@ -11,10 +11,6 @@ THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually prett
     f = os.open('/dev/i2c-7', os.O_RDWR)
     fcntl.ioctl(f, 0x0703, 0x62)
 
-    # Set up UDP socket
-    #sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-    #server_address = ('127.0.0.1', 25000)
-
     try:
         while True:
             os.write(f, b'\x00\x04')
