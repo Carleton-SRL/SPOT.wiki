@@ -1,4 +1,5 @@
-THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
+> [!IMPORTANT]
+> THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
 
 # Alex's code
 
@@ -46,6 +47,9 @@ The Python code is:
         os.close(f)
         sock.close()
 
+> [!NOTE]
+> We will need to expand on this code and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
+
 ## Constants used in Alex's code
 
 constant | description
@@ -56,9 +60,6 @@ constant | description
 `\x00\x04` | writes `0x04` to register `0x00` <br> ("Take distance measurement with receiver bias correction")
 `\x8f` | the read register (two bytes!) for the laser rangefinder measurement
 `>H` | a big-endian unsigned short integer
-
-
-Note: I will need to expand on this code and include a way to pass the data around, and we need to develop an integrated circuit for the Lidar-Lite.
 
 # Spec sheet
 
