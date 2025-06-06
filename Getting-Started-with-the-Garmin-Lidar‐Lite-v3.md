@@ -1,5 +1,7 @@
 > [!IMPORTANT]
-> THIS ENTRY IS A WIP!! Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
+> THIS ENTRY IS A WIP!! 
+
+Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
 
 # Alex's code
 
