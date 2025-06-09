@@ -4,14 +4,15 @@
 
 Last updated: June 6, 2025 at 07:55
 
-| Component  | Status | Notes |
-| ------------- | ------------- | ------------- |
-| RED Platform  | :green_circle: |Nominal; PhaseSpace Driver: 1545. |
-| BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0. |
-| BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement |
-| PhaseSpace | :green_circle: | Nominal; Last calibrated: Mar 14, 2025 |
-| Air Compressor | :green_circle: | Nominal |
-| Vision Development Station| :green_circle: | Nominal; |
+Component  | Status | Notes
+-- | -- | --
+RED Platform  | :green_circle: |Nominal; PhaseSpace Driver: 1545.
+BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
+BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement
+ARM | :yellow_circle: | LEDs have been dismounted as only two PhaseSpace Drivers are available (currently used on RED and BLACK)
+PhaseSpace | :green_circle: | Nominal; Last calibrated: Mar 14, 2025
+Air Compressor | :green_circle: | Nominal
+Vision Development Station| :green_circle: | Nominal;
 
 
 <!-- $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ : this is a Warning -->
