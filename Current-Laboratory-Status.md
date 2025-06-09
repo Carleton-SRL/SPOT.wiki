@@ -9,7 +9,7 @@ Component  | Status | Notes
 RED Platform  | :green_circle: |Nominal; PhaseSpace Driver: 1545.
 BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement
-ARM | :yellow_circle: | LEDs have been dismounted as only two PhaseSpace Drivers are available (currently used on RED and BLACK)
+ARM | :yellow_circle: | LEDs have been dismounted as only two PhaseSpace Drivers are available (currently used on RED and BLACK); LEDs currently stored in the bag-o-PhaseSpace supplies in the MISCELLANEOUS drawer
 PhaseSpace | :green_circle: | Nominal; Last calibrated: Mar 14, 2025
 Air Compressor | :green_circle: | Nominal
 Vision Development Station| :green_circle: | Nominal;
