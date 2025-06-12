@@ -1,0 +1,84 @@
+
+# 🐍 Setting Up the Python Environment for L515 LiDAR
+
+To get started with the Intel RealSense **LiDAR L515** for computer vision applications, follow the steps below to install Python and the required libraries.
+
+---
+
+## 📦 Required Python Version & IDE
+
+- Install any **Python 3.8.0 or above**
+- Use any suitable IDE (e.g., **VS Code**, **PyCharm**, or **Spyder**)
+
+---
+
+## 🔧 Required Python Libraries
+
+The **L515** requires the following Python libraries (versions recommended):
+
+- `pyrealsense2` – **version:** `2.54.2.5684`
+- `numpy` – *any version*
+- `open3d` – **version:** `0.18.0`
+- `opencv-python` – *any version*
+
+You may also find the following standard modules useful:
+`time`, `math`, `threading`, `sys`, `pickle`, `os`, `socket`, `struct`, `copy`
+
+---
+
+## 🐍 Installing Python
+
+1. Visit [https://www.python.org/downloads/](https://www.python.org/downloads/)
+2. Download **Python 3.8+**
+3. Run the installer
+4. ✅ **IMPORTANT**: Check the box **“Add Python to PATH”**
+5. Click **“Install Now”**
+
+---
+
+## 💻 Installing Required Libraries
+
+### Open Command Prompt
+
+- Press `Win + R`, type `cmd`, and hit **Enter**
+- Or open your IDE's terminal window
+
+### Verify Python Installation
+```bash
+python --version
+```
+### Upgrade pip
+```bash
+pip install --upgrade pip
+```
+### Install Pyrealsense2
+```bash
+pip Install pyrealsense2==2.54.2.5684
+```
+### Install OpenCV
+```bash
+pip Install opencv-python
+```
+### Install Open3d
+```bash
+pip install open3d==0.18.0
+```
+### Install Numpy
+```bash
+pip install numpy
+```
+
+### To verify the installations, run this test script:
+
+```python
+import cv2
+import open3d as o3d
+import pyrealsense2 as rs
+
+print("OpenCV version:", cv2.__version__)
+print("Open3D version:", o3d.__version__)
+print("pyrealsense2 version:", rs.__version__)
+```
+
+
+
