@@ -43,32 +43,41 @@ You may also find the following standard modules useful:
 - Press `Win + R`, type `cmd`, and hit **Enter**
 - Or open your IDE's terminal window
 
-### Verify Python Installation
+
+### Creating a virtual environment
+```bash
+cd Documents
+mkdir LiDAR_pose_example
+cd LiDAR_pose_example
+python3.8 -m venv .venv
+```
+* Verify Python Installation
 ```bash
 python --version
 ```
-### Upgrade pip
+* Upgrade pip
 ```bash
 pip install --upgrade pip
 ```
-### Install Pyrealsense2
+
+* Install Pyrealsense2
 ```bash
 pip Install pyrealsense2==2.54.2.5684
 ```
-### Install OpenCV
+* Install OpenCV
 ```bash
 pip Install opencv-python
 ```
-### Install Open3d
+* Install Open3d
 ```bash
 pip install open3d==0.18.0
 ```
-### Install Numpy
+* Install Numpy
 ```bash
 pip install numpy
 ```
 
-### To verify the installations, run this test script:
+* To verify the installations, run this test script:
 
 ```python
 import cv2
@@ -79,6 +88,8 @@ print("OpenCV version:", cv2.__version__)
 print("Open3D version:", o3d.__version__)
 print("pyrealsense2 version:", rs.__version__)
 ```
+
+
 
 
 
