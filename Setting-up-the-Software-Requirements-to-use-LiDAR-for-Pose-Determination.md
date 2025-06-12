@@ -77,7 +77,7 @@ pip install open3d==0.18.0
 pip install numpy
 ```
 
-* To verify the installations, run this test script:
+### To verify the installations, run this test script:
 
 ```python
 import cv2
