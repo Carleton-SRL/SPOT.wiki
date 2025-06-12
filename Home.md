@@ -52,7 +52,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ### Computer Vision (LiDAR)
 * [Getting Started with the LiDAR Camera L515](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-LiDAR-Camera-L515)
-
+* [Setting up the Software Requirements to use LiDAR for Pose Determination](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Software-Requirements-to-use-LiDAR-for-Pose-Determination)
 ### Computer Vision (Laser Range Finder)
 * [Getting Started with the Garmin Lidar-Lite v3](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-the-Garmin-Lidar%E2%80%90Lite-v3)
 
