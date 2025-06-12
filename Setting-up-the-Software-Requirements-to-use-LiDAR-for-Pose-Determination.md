@@ -49,7 +49,7 @@ You may also find the following standard modules useful:
 cd Documents
 mkdir LiDAR_pose_example
 cd LiDAR_pose_example
-python3.8 -m venv .venv
+python3.8 -m venv .lidar_venv
 ```
 * Verify Python Installation
 ```bash
