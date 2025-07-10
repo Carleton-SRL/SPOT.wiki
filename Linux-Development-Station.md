@@ -8,6 +8,6 @@ To keep things clean and organized, we recommend creating a new user account whe
 
 <img width="944" height="1053" alt="image" src="https://github.com/user-attachments/assets/a4e60450-d13b-4ab8-a842-85bfeb2eb4b5" />
 
-On the top right, you will see the `Add User` button -- click it, and create a `Standard` account by filling in the required information. We recommend you enter your full name and thus your username will be firstnamelastname. Select `Set password now` and enter a password for your account.
+On the top right, you will see the `Add User` button -- click it, and create a `Standard` account by filling in the required information. We recommend you enter your full name and thus your username will be firstnamelastname. Select `Set password now` and enter a password for your account. **Make sure you set your account as an Administrator using the toggle, otherwise installing software will be painful**.
 
 Generally, the main usefulness of the development computer is so that you can avoid corrupting the Jetson computers by giving lab members a means to "practice" using and developing software for Linux. What you do with your account is really up to you!
