@@ -10,6 +10,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Overview of the Spacecraft Proximity Operations Testbed](https://github.com/Carleton-SRCL/SPOT/wiki/Overview-of-the-Spacecraft-Proximity-Operations-Testbed)
 * [Notation and Standard Nomenclature](https://github.com/Carleton-SRCL/SPOT/wiki/Notation-and-Standard-Nomenclature)
 * [Reference Frame Definitions](https://github.com/Carleton-SRCL/SPOT/wiki/Reference-Frame-Definitions)
+* [Linux Development Station](https://github.com/Carleton-SRL/SPOT/wiki/Linux-Development-Station)
 
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
