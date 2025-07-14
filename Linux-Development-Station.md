@@ -2,7 +2,7 @@
 
 The Spacecraft Robotics Laboratory now comes equipped with a dedicated Linux development station. This is a desktop computer located to the left of the ground station computer. It uses Ubuntu 22.04.5 LTS so as to get as close to replicating the Jetson computers as possible.
 
-## General Usage
+# General Usage
 
 To keep things clean and organized, we recommend creating a new user account when using the development computer. This way, the odds of toppling someones precarious stack of Linux cards is minimized. 
 
