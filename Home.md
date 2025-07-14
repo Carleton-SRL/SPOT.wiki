@@ -11,6 +11,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Notation and Standard Nomenclature](https://github.com/Carleton-SRCL/SPOT/wiki/Notation-and-Standard-Nomenclature)
 * [Reference Frame Definitions](https://github.com/Carleton-SRCL/SPOT/wiki/Reference-Frame-Definitions)
 * [Linux Development Station](https://github.com/Carleton-SRL/SPOT/wiki/Linux-Development-Station)
+* [Using the 3D Printer - Rules and Recommendations](https://github.com/Carleton-SRL/SPOT/wiki/Using-the-3D-Printer-%E2%80%90-Rules-and-Recommendations)
 
 ## Getting Started
 * [First Time Software Setup](https://github.com/Carleton-SRCL/SPOT/wiki/Initial-Software-Setup)
