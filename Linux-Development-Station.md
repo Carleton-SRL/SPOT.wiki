@@ -7,7 +7,7 @@ The Spacecraft Robotics Laboratory now comes equipped with a dedicated Linux dev
 To keep things clean and organized, we recommend creating a new user account when using the development computer. This way, the odds of toppling someones precarious stack of Linux cards is minimized. 
 
 > [!NOTE]
-> Please reach out to Alexander Crain for first time account creation, as you will need the main administrator login password.** 
+> Please reach out to Alexander Crain for first time account creation, as you will need the main administrator login password. 
 
 To create a new account, you will need to login to the primary account `spot-dev`. Then, open the settings panel and navigate to `Users`:
 
