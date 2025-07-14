@@ -20,6 +20,9 @@ This 3D printer does not belong to the Spacecraft Robotics Laboratory - it belon
 
 6) Be mindful of the noise the printer makes in operation. The printer is not exactly quiet. If you plan to print something that takes a long time, please make sure your fellow office-mates are okay with the noise!
 
+> [!NOTE]
+> There are a TON of resources online when it comes to using these printers! Go watch some YouTube videos and do some small test prints before you try something bigger.
+
 # Printer and Filament Details
 
 **Printer Model**: The printer is a **Creality Ender V3-SE**.
