@@ -7,16 +7,27 @@ The Spacecraft Robotics Laboratory now comes equipped with a dedicated Linux dev
 To keep things clean and organized, we recommend creating a new user account when using the development computer. This way, the odds of toppling someones precarious stack of Linux cards is minimized. 
 
 > [!NOTE]
-> Please reach out to Alexander Crain for first time account creation, as you will need the main administrator login password. 
+> Please reach out to Alexander Crain for first time account creation. Carleton IT does not allow users to access the `localroot` account and thus other existing administration accounts must be used to set up any new users. 
 
-To create a new account, you will need to login to the primary account `localroot`. Then, open the settings panel and navigate to `Users`:
+## Account Creation
 
-<img width="944" height="1053" alt="image" src="https://github.com/user-attachments/assets/a4e60450-d13b-4ab8-a842-85bfeb2eb4b5" />
+To create a new account, you will need to login to an account with administrative rights. Once logged in, open the settings panel (press the `Super` key -- i.e. the `Windows` key on most keyboards) and navigate to `Users` per this sample image below:
 
-On the top right, you will see the `Add User` button -- click it, and create a `Standard` account by filling in the required information. We recommend you enter your full name and thus your username will be firstnamelastname. Select `Set password now` and enter a password for your account. 
+<img width="959" height="800" alt="image" src="https://github.com/user-attachments/assets/f134833d-a754-4ea8-9b5a-287c5d6e2361" />
+
+On the top right, there is a prompt to `Unlock` -- click this button and enter the administrative password for the account being used. Once unlocked, you will see the `Add User` button -- click it, and create a `Standard` account by filling in the required information. We recommend you enter your full name and thus your username will be firstnamelastname. Select `Set password now` and enter a password for your account. 
 
 > [!NOTE]
 > Make sure you set your account as an Administrator using the toggle, otherwise installing software will be painful. 
 
+Once you have created an account, you can log out of the administrative account and log into your personal account.
 
-Generally, the main usefulness of the development computer is so that you can avoid corrupting the Jetson computers by giving lab members a means to "practice" using and developing software for Linux. What you do with your account is really up to you!
+## Recommendations for Setup (Optional)
+
+In this sub-section, I will lay out my preferred setup for Ubuntu, but your account is yours to tweak as you see fit. Thus, this section is entirely **optional**. The first step with your new account is to ensure that everything is up to date. Open the terminal (`Super Key` --> `Terminal`). Type:
+
+`sudo apt update && sudo apt upgrade'
+
+This will update any software currently installed. Installation of Visual Studio Code is often a first step, and can be done by following [this guide](https://code.visualstudio.com/docs/setup/linux).
+
+
