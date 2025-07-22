@@ -50,7 +50,9 @@ cd Documents
 mkdir LiDAR_pose_example
 cd LiDAR_pose_example
 python3.8 -m venv .lidar_venv
+source .lidar_venv/bin/activate
 ```
+
 * Verify Python Installation
 ```bash
 python --version
