@@ -2,7 +2,7 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: June 6, 2025 at 07:55
+Last updated: August 18, 2025 at 09:20
 
 Component  | Status | Notes
 -- | -- | --
@@ -10,7 +10,7 @@ RED Platform  | :green_circle: |Nominal; PhaseSpace Driver: 1545.
 BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement
 ARM | :yellow_circle: | LEDs have been removed as only two PhaseSpace Drivers are available (currently used on RED and BLACK); LEDs currently stored in the bag-o-PhaseSpace supplies in the MISCELLANEOUS drawer
-PhaseSpace | 🟢: | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
+PhaseSpace | 🟢 | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
 Air Compressor | :green_circle: | Nominal;
 Vision Development Station| :green_circle: | Nominal;
 
