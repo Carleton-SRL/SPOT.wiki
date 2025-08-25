@@ -5,7 +5,7 @@ The following outlines the process for getting reimbursement from Carleton Unive
 
 ## Making an SAP Concur Travel and Expense Reimbursement Account 
 
-SAP Concur is the program used by Carleton to manage requests for reimbursements. An account, separate from your other Carleton account, is needed to make a claim. The webpage for this can be found on Carleton's Financial Services website, or at [this link](www.carleton.ca/facts/travel). 
+SAP Concur is the program used by Carleton to manage requests for reimbursements. An account, separate from your other Carleton account, is needed to make a claim. The webpage for this can be found on Carleton's Financial Services website, or at https://carleton.ca/facts/travel/). 
 
 On this page, you can log in (green box below) if you already have an account made and proceed to the Create a Report section of this wiki page or you can request an account (red box below).
 ![Screenshot (1)](https://user-images.githubusercontent.com/108036267/181936062-8786f805-208d-481c-a9c4-9281f9281bc9.jpg)
