@@ -30,4 +30,4 @@ In this sub-section, I will lay out my preferred setup for Ubuntu, but your acco
 
 This will update any software currently installed. Installation of Visual Studio Code is often a first step, and can be done by following [this guide](https://code.visualstudio.com/docs/setup/linux).
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
