@@ -32,3 +32,5 @@ This 3D printer does not belong to the Spacecraft Robotics Laboratory - it belon
 **Slicer Software**: I highly recommend using [Ultimaker Cura](https://ultimaker.com/software/ultimaker-cura/).
 
 **CAD Software**: Use whatever software you prefer. If you have never done any CAD design, [OnShape](https://www.onshape.com/) is a great browser-based option that has a pretty good free version.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
