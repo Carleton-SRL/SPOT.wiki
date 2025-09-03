@@ -20,14 +20,6 @@ On the top right, there is a prompt to `Unlock` -- click this button and enter t
 > [!NOTE]
 > Make sure you set your account as an Administrator using the toggle, otherwise installing software will be painful. 
 
-Once you have created an account, you can log out of the administrative account and log into your personal account.
-
-## Recommendations for Setup (Optional)
-
-In this sub-section, I will lay out my preferred setup for Ubuntu, but your account is yours to tweak as you see fit. Thus, this section is entirely **optional**. The first step with your new account is to ensure that everything is up to date. Open the terminal (`Super Key` --> `Terminal`). Type:
-
-`sudo apt update && sudo apt upgrade'
-
-This will update any software currently installed. Installation of Visual Studio Code is often a first step, and can be done by following [this guide](https://code.visualstudio.com/docs/setup/linux).
+Once you have created an account, you can log out of the administrative account and log into your personal account. You are free to install any development related software you see fit.
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
