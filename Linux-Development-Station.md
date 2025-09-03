@@ -13,7 +13,7 @@ To keep things clean and organized, we recommend creating a new user account whe
 
 To create a new account, you will need to login to an account with administrative rights. Once logged in, open the settings panel (press the `Super` key -- i.e. the `Windows` key on most keyboards) and navigate to `Users` per this sample image below:
 
-<img width="959" height="800" alt="image" src="https://github.com/user-attachments/assets/f134833d-a754-4ea8-9b5a-287c5d6e2361" />
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/f134833d-a754-4ea8-9b5a-287c5d6e2361" />
 
 On the top right, there is a prompt to `Unlock` -- click this button and enter the administrative password for the account being used. Once unlocked, you will see the `Add User` button -- click it, and create a `Standard` account by filling in the required information. We recommend you enter your full name and thus your username will be firstnamelastname. Select `Set password now` and enter a password for your account. 
 
