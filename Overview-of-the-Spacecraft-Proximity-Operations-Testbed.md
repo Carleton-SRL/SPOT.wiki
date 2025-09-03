@@ -56,7 +56,7 @@ The Intel LiDAR camera L515 is also installed on the chaser platform. This LiDAR
 
 Finally, the vision suite also includes a [DVXplorer Micro](https://docs.inivation.com/hardware/current-products/dvxplorer-micro.html). This is a neuromorphic camera from [Inivation](https://inivation.com/) and is the most recent vision sensor addition. Neuromorphic cameras asynchronously measure changes in logarithmic brightness at the pixel level. Data from these sensors is referred to as "event" data. Each event data packet contains the event pixel coordinates, a timestamp in microseconds, and a polarity value which indicates the sign of the change in brightness. This sensor offers interesting advantages over traditional optical cameras, namely: (1) low latency; (2) high dynamic range--up to 120 dB; and (3) sparse data packets and low power consumption. An excellent survey paper on these sensors is available [here](https://arxiv.org/abs/2408.13627).
 
-<img width="1403" height="940" alt="diagram-20250903" src="https://github.com/user-attachments/assets/e3671900-7b49-4c0c-bd90-831336f9181c" />
+<img width="1403" alt="diagram-20250903" src="https://github.com/user-attachments/assets/e3671900-7b49-4c0c-bd90-831336f9181c" />
 
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
