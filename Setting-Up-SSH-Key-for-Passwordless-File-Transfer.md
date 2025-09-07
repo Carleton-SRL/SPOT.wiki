@@ -41,3 +41,5 @@ If you're having trouble:
 * Ensure that all three machines have each other's public keys.
 * Check that the .ssh directory and its contents have the correct permissions (`chmod 700 ~/.ssh`; `chmod 600 ~/.ssh/*`).
 * Look for error messages in the SSH log with `sudo journalctl -f -u ssh`.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
