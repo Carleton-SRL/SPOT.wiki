@@ -147,6 +147,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 
 ## Software Archive
 
-* [Click here to access all past versions of the SPOT software and any CAD files](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
+* [Click here to access all past versions of the SPOT software, standalone PhaseSpace code, and Franks CNN code](https://www.dropbox.com/sh/0d5t0tp7i0umsmc/AAA2nrlK8wtYnJ_rRqDHSPyya?dl=0)
 
 
