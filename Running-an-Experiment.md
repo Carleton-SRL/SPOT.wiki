@@ -64,6 +64,10 @@ There is also an `Extras` panel, which contains the following options:
 
 <img width="1480" alt="image" src="https://github.com/user-attachments/assets/404e98c8-a148-495f-8f36-e105efaef692" />
 
+If the code has built successfully, you should see a message similar to this in the MATLAB Command Window:
+
+<img width="1233" alt="image" src="https://github.com/user-attachments/assets/f9d58564-b2cf-4876-922e-35eb35cd1b3b" />
+
 10. Assuming the code has built properly, the next step is to enable the PhaseSpace cameras. The toggle to do so is located right below the `Build Code` button. Set the toggle for PhaseSpace Cameras to `On`. You should see the cameras light up, and after a few seconds the LEDs on the platforms should illuminate. Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
 
 > [!NOTE]
