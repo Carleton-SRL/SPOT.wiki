@@ -1,6 +1,6 @@
 Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
 
-# Alex's code
+# Basic Code
 
 The Python code is:
 
