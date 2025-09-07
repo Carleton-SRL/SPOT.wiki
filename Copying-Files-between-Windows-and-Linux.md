@@ -12,4 +12,7 @@ Once the information is entered, click on `Quickconnect`, and accept the connect
 
 <img width="1165" alt="image" src="https://github.com/user-attachments/assets/74afe000-7659-4430-b6f4-08e661c07688" />
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
+
+
 
