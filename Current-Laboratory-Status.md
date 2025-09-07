@@ -36,7 +36,7 @@ Vision Development Station| :green_circle: | Nominal;
 
 
 > [!WARNING]
-> All projects must be made in "SPOT 4.0.0-RC.4-Hotfix.1" or later to be compatible with the Jetson Xavier computers. Note, the newest version of the software is "SPOT 4.1.0 Pre-Release.3". See [the release page](https://github.com/Carleton-SRCL/SPOT/releases) for more information and MATLAB version requirements.
+> All projects must be made in "SPOT 4.0.0-RC.4-Hotfix.1" or later to be compatible with the Jetson Xavier computers. Note, the newest version of the software is "SPOT 4.1.0 Release.1", and we recommend using this version. See [the release page](https://github.com/Carleton-SRCL/SPOT/releases) for more information and MATLAB version requirements.
 
 > [!NOTE]
 > As a courtesy to fellow researchers, please refill the air tanks after you are done running experiments.
