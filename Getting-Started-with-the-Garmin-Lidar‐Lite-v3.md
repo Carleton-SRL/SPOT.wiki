@@ -51,7 +51,7 @@ The Python code is:
 >
 > [1] For example, we are currently using `time.sleep()` to wait for a measurement; in contrast, the spec recommends reading register `0x01` until bit 0 (LSB) goes low.
 
-## Constants used in Alex's code
+## Constants 
 
 constant | description
 -- | -- 
@@ -62,7 +62,7 @@ constant | description
 `\x8f` | the read register (two bytes!) for the laser rangefinder measurement
 `>H` | a big-endian unsigned short integer
 
-## ChatGPT code
+## Expanded Code
 
     import time
     from smbus2 import SMBus
@@ -88,7 +88,7 @@ constant | description
     
         print(f"Read value: {result:#06x}")
 
-# Spec sheet
+# Specifications Sheet
 
 ## Source
 
@@ -117,7 +117,7 @@ After discussion with Steve, it was decided that
 - Pin 2 should be driven low by default and driven high when measurements are desired; and
 - Pin 3 should be driven high by default.
 
-## Relevant specifications
+## Relevant Specifications
 
 ### Performance
 
