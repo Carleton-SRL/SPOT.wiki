@@ -17,3 +17,5 @@ In order to perform maintenance on the spacecraft, it is necessary to mechanical
 ![](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/assmintr_8.png)
 
 To disassemble the spacecraft, simply follow the steps in reverse.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
