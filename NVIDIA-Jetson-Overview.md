@@ -6,7 +6,7 @@ This section provides an overview of setting up and connecting to the NVIDIA Jet
 
 Plug the adapter into the "DC Power" plug (Refer to the above image). There is no power button on the Orin board and it will boot up as soon as you plug it in.
 
-## Connecting to the board for development
+## Connecting to the Vision Computer
 
 There are two methods of connecting to the board: `ssh`, and direct connection in Desktop mode.
 
@@ -16,7 +16,7 @@ There are two methods of connecting to the board: `ssh`, and direct connection i
     <p>Password: srcl2023</p>
 </blockquote>
 
-### Connecting via remote ssh:
+### Connecting via SSH:
 
 To connect via remote ssh, you will need:
 
