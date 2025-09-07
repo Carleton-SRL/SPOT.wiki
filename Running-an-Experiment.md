@@ -56,53 +56,43 @@ There is also an `Extras` panel, which contains the following options:
 
 8. After placing one platform, ensure that you have clicked Pucks OFF in the GUI, so that the platform sits down on the table and does not move. Once the first platform is in position, you may place the second platform, then the third (if required).
 
-8. Once you are satisfied with your experiment setup, you can now move on to the `Setup & Run Experiments` tab. In this tab, you have all of the controls and visuals you need when running an experiment. Note that you also have a button called `Step #8: Establish Connection with Selected Platforms`; this button is identical to the one in the `Direct Hardware Control` tab. You do not need to press it again unless you have lost communication with the hardware, or if the platforms are already on the table.
+8. Once you are satisfied with your experiment setup, you can now move on to the `Setup & Run Experiments` tab. In this tab, you have all of the controls and visuals you need when running an experiment. Note that you also have a button called `Step #9: Establish Connection with Selected Platforms`; this button is identical to the one in the `Direct Hardware Control` tab (they call the same function in the backend). You do not need to press it again unless you have lost communication with the hardware.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d0108b2-0f7b-42f4-a812-fc38619860b5)
+<img width="1479" alt="image" src="https://github.com/user-attachments/assets/01dc80b9-8a2b-4233-8a78-7122d20df70d" />
 
-9. Also in this tab is the `Experiment Controls` panel:
+9. There are four main panels on this tab of the GUI: `Experiment Controls`, `Live Animation Options`, `Real-Time Data`, and `Real-Time Visualization`. Users should start with the `Experiment Controls` panel. Inside this panel, you have a button called `Build Code`. When you are ready to deploy your Simulink diagram, simply click this button. This process can take anywhere from 1 to 10 minutes depending on the complexity of your code. The default template should compile in about about 2 minutes (usually). You can monitor the progress of the build procedure in the MATLAB command window. Any errors will also appear here.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/2fb8aa08-fb99-4880-84d6-e3c3f7673cf1)
+<img width="1480" alt="image" src="https://github.com/user-attachments/assets/404e98c8-a148-495f-8f36-e105efaef692" />
 
-Inside this panel, you have a button called `Build Code`. When you are ready to deploy your Simulink diagram, simply click this button. This process can take anywhere from 1 to 10 minutes depending on the complexity of your code. The default template should compile in about about 2 minutes (usually). You can monitor the progress of the build procedure in the MATLAB command window. Any errors will also appear here.
-
-10. Assuming the code has built properly, the next step is to enable the PhaseSpace cameras. The toggle to do so is located right below the `Build Code` button. Set the toggle for PhaseSpace Cameras to `On`. You should see the cameras light up, and after a few seconds the LEDs on the platforms should illuminate. You should also see the LED on the GUI illuminate:
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d92b595-4318-469d-83ad-78cddcdea102)
-
-You will also see a terminal open up and it will display the following information if the cameras are working correctly:
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/8db11b55-d52e-480d-abdf-7388377c7d21)
-
-Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data for any reason, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
+10. Assuming the code has built properly, the next step is to enable the PhaseSpace cameras. The toggle to do so is located right below the `Build Code` button. Set the toggle for PhaseSpace Cameras to `On`. You should see the cameras light up, and after a few seconds the LEDs on the platforms should illuminate. Once the cameras are connected, you will also notice a few other things. Below the Experiment Controls panel is a `Real-Time PhaseSpace Data` panel. This panel allows users to see real-time data from the experiment, which can be useful for troubleshooting. With the live data enabled, you will also get a real-time visualization of the experiment in the `Real-Time Visualization` panel. If you want to disable real-time data, just toggle the `Enable Real-Time Telemetry` switch to `Off`. 
 
 > [!NOTE]
 > When running an experiment, sometimes [the LEDs on a platform do not turn on](https://github.com/Carleton-SRCL/SPOT/wiki/Experiment-Issue-%E2%80%90-LEDs-on-platform(s)-not-turning-on-(or-finicky-connection)). If this happens, then the following steps must be followed. This is not a frequent occurrence, but it does happen occasionally. You may need to:
-> * Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. DO NOT PRESS THE RED BUTTON!
+> * Turn on the Microdriver by pressing and holding the white button until the yellow LED on the Microdriver illuminates. 
 > * More frequently, the Microdriver will go to sleep. When this happens, press the white button briefly (i.e. do not hold it down) until the yellow LED illuminates and starts flashing rapidly.
 
 11. Once the cameras are ON and the code has been deployed, you are ready to start the experiment. Communicate with your lab partner regarding what you expect to happen, and ensure that all sides of the table are covered by someone. 
 
-
 > [!WARNING] 
-> **IN AN EMERGENCY, get control of the platforms FIRST. Once you are sure the platforms will not leave the table, you can have someone press the e-stop, and then you can stop the experiment.**
+> **If the platforms start to do anything unexpected, your first priority is to get control of them. Even at full thrust, holding the platforms still is easy. Once you are sure the platforms will not collide with the barrier, you can have someone press the e-stop, and then you can stop the experiment.**
 
 12. To start an experiment, click on the "Start Experiment" button. As soon as you press the button, the internal clock for the experiment will start counting up. By default, the platforms should:
 
 * Start floating after 10 seconds (Phase #0);
 * Hold a float for 5 seconds (Phase #1);
-* Navigate to their initial positions over a period of 30 seconds (Phase #2);
+* Navigate to their initial positions over a period of 40 seconds (Phase #2);
 * RED \& BLUE will track a circle around the center point of the table while BLACK spins in the center at a constant rate, all over 170 seconds (Phase #3);
 * Go to the home position over a period of 30 seconds (Phase #4);
 * Hold the home position for a period of 20 seconds (Phase #5);
 * Turn off the pucks and thrusters;
 
-13. Once the platforms have stopped floating, you can terminate the experiment by clicking on the "Stop Experiment" button. If the experiment has been successfully ended, the LEDs will turn off. 
+13. Once the platforms have stopped floating, you can terminate the experiment by clicking on the `Stop Experiment` button. If the experiment has been successfully ended, the LEDs will turn off. 
 
 > [!TIP] 
-> **IF EVER THE GUI IS NOT RESPONDING, HIT CTRL-C IN THE MATLAB COMMAND WINDOW.**
+> **If ever the GUI becomes unresponsive, you can force whatever is holding it up in the background to end by pressing `Ctrl-C` in the MATLAB Command Window.**
 
-14. Once the LEDs are OFF, **only now can you save the experiment data**. When you click on "Save Experiment" it will grab the text files from the platforms (ExpLog*.csv), will import them into MATLAB and convert them into structures, and will save them in separate time-stamped folders under Saved Data. 
+14. Once the LEDs are OFF, **only now can you save the experiment data**. When you click on `Save Experiment` it will grab the CVS files from the platforms (ExpLog.csv), will import them into MATLAB, convert them into timeseries, and will save them in separate time-stamped folders under Saved Data. 
+
 > [!CAUTION]
 > If you try to save the data too early, you can corrupt and lose the data. 
 
@@ -110,7 +100,7 @@ Congratulations! You've completed your first experiment!
 
 ## Next Steps
 
-You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though! Download [this](https://www.dropbox.com/scl/fi/3yugn8mg5y4g1z8gngahu/Sample_SPOT_Data_RC4.zip?rlkey=4k00pl1akbpqc8e3pw9hn0dhi&dl=0) folder for a sample post-processing script - this folder contains saved data for the default experiment and was conducted on September 8th, 2023. When you run the script, you will see 9 plots showing the position and attitude tracking performance for all platforms. You will also notice that the comparison between simulation and experiment - while good - is far from perfect. This is a **good time to point out that when you run a simulation and it works, you may then run an experiment and observe differences. Sometimes, these differences can be substantial for any number of reasons.**
+You can load in the .mat files into the `Data Inspector` to see your results at a glance. Feel free to write your own visualization script though!
 
 To generate professional looking plots/animations of your experiment/simulation data to be published in conference papers, journal papers, or for presentations, see the example scripts for [plotting functions found in the GetStarted repo](https://github.com/Carleton-SRCL/GetStarted/tree/main/PlottingFunctions).
 
