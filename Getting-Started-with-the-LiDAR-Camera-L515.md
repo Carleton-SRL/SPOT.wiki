@@ -37,3 +37,5 @@ and download the [Intel.RealSense.Viewer.exe](https://github.com/IntelRealSense/
 Future students will complete software development using the LiDAR, and this page will be updated accordingly. 
 
 Sample code, wrappers, and SDK resources can be found [here](https://dev.intelrealsense.com/docs/supported-platforms-and-languages) and [here](https://dev.intelrealsense.com/docs/sdk-knowledge-base).
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
