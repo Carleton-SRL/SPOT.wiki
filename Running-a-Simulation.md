@@ -15,8 +15,6 @@ To create a new project, run the [Setup_Experiment.m](https://github.com/Carleto
 > [!WARNING]
 > **Using special characters and spaces in the project name is not supported.**. 
 
-<img width="495" alt="image" src="https://github.com/user-attachments/assets/c0aa4633-e93f-4bef-897c-f32c9d13accd" />
-
 Once "OK" has been clicked, all necessary files are copied from `\SPOT\Template_Files\` and renamed according to the project name. While in your newly created project directory, open Run_Initializer.m. This script is mostly empty to start, and simply runs the main GUI - though it does also initialize some parameters for the robotic arm and has example functions for customizing the animations in the GUI. You can add any additional variables for your unique simulations in this script. The default code is shown below:
 
     % The following script is the initializer for SPOT 4.1; in this script,
