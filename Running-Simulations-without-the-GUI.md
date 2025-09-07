@@ -1,4 +1,4 @@
-There are many reasons why someone might want to run the Simulink diagram without relying on the GUI. These reasons include running multiple cases one after the other or running an optimization. The initialization script has been modified for SPOT 4.1.0 to give this option to users. For SPOT 4.0.0, this can be accomplished with the following code sample:
+There are many reasons why someone might want to run the Simulink diagram without relying on the GUI. These reasons include running multiple cases one after the other or running an optimization. **The initialization script has been modified for SPOT 4.1.0 to give this option to users, and thus this entry no longer applies to newer software versions**. For SPOT 4.0.0, this can be accomplished with the following code sample:
 
     runWithoutGUI = true
 
@@ -42,3 +42,5 @@ There are many reasons why someone might want to run the Simulink diagram withou
         set_param(simulinkFileName,'SimulationCommand','start');  
 
     end
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
