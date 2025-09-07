@@ -602,20 +602,30 @@ Briefly, the `optimize_duty_cycle_with_decay` function refines the initial duty 
 
 Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to a UDP block. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one UDP block for the entire diagram. For details on the software PWM code, refer to the relevant [Wiki page](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM).
 
+Lastly, under the `Gyro./Accel. Code` we find the following:
+
+<img width="1197" alt="image" src="https://github.com/user-attachments/assets/1e3cdaa1-f9a7-4235-801e-cc4ce2e43028" />
+
+This code just uses the BMI160 IMU built-in function from Simulink to read in the data from the sensors. There is nothing overly complex here. Th data from the sensors is then parsed into the correct data storage location based on which platform the code is running on.
+
+
 ### Resources
 
 Navigating back to the root of the template, we can now dig into the final section of the diagram: `Resources`.
 
-<img width="522" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/acd78280-b70e-473e-a0a0-b1c6e8c403ce">
+<img width="1096" alt="image" src="https://github.com/user-attachments/assets/2f23afa9-5ba8-4b35-8a36-4e5ec94b53c4" />
 
-This section of the template contains 4 sub-systems:
+This section of the template contains 7 sub-systems:
 
 * `Platform Identification`: This is a Device Driver which identifies which of the three platforms the code is currently running on.
-* `Check Connection`: This contains a UDP Send block which sends a `1` to to a specific port. See the `PhaseSpace Camera Code` for details on what this does.
+* `Check Connection`: This block is not currently being used and will be removed in a future release.
 * `Simulation Status`: This contains a single Memory Store block for the `isSim` parameter.
-* `Send Data to TX2`: This contains a UDP Send block which sends the positions and velocities of all three platforms to the NVIDIA Jetson TX2.
+* `Send Data to Orin`: This contains a UDP Send block which sends the positions and velocities of all three platforms to the NVIDIA Jetson Orin.
+* `Debugger`: This takes in the log messages and parses them before sending the messages to the GUI over UDP.
+* `Receive Data from Orin`: This listens for data coming from the vision computer, and by default excepts 4 data points of type `single`.
+* `Time Sync.`: This effectively replaces what `Check Connection` used to handle, and simply sends out a clock signal that can be intercepted by the different platforms.
 
-The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems are all self-explanatory, so let's focus on the `Platform Identification`. Navigating into this subsystem, users will see the an If-Action block that only runs in experiments. Navigating into this action subsystem, users will find a single device driver labelled `IdentifyPlatform`. The source code for this driver can be located [here](https://github.com/Carleton-SRCL/SPOT/tree/main/Custom_Library/Resources/IdentifyPlatform), but for completeness here is the code:
+The other sub-systems are self-explanatory, so let's focus on the `Platform Identification`. Navigating into this subsystem, users will see the an If-Action block that only runs in experiments. Navigating into this action subsystem, users will find a single device driver labelled `IdentifyPlatform`. The source code for this driver can be located [here](https://github.com/Carleton-SRCL/SPOT/tree/main/Custom_Library/Resources/IdentifyPlatform), but for completeness here is the code:
 
     #include <iostream>
     #include <unistd.h>
@@ -630,6 +640,10 @@ The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems a
             return 2;
         } else if (std::strcmp(hostname, "spot-blue") == 0) {
             return 3;
+        } else if (std::strcmp(hostname, "spot-spare") == 0) {
+            return 4;
+        } else if (std::strcmp(hostname, "spot-vision") == 0) {
+            return 5;
         } else {
             return 0;  // No match found
         }
@@ -649,11 +663,15 @@ The `Simulation Status`, `Check Connection`, and `Send Data to TX2` subsystems a
     }
 
 
-In essence, this code retrieves the hostname of the computer that the code is running on. It compares the retrieved hostname with these specific strings: "spot-red", "spot-black", and "spot-blue", and returns corresponding integer identifiers.
 
-This is accomplished using use functions. First, the `getComputerIdentifier()` function takes the retrieved hostname as an input and compares it with the specified strings using `std::strcmp()`. If a match is found, the function returns the corresponding identifier (1 for "spot-red", 2 for "spot-black", and 3 for "spot-blue"). If there is no match, the function returns 0 as the default value. 
+In essence, this code retrieves the hostname of the computer that the code is running on. It compares the retrieved hostname with these specific strings: "spot-red", "spot-black", "spot-blue", "spot-spare", and "spot-vision" and returns corresponding integer identifiers.
+
+First, the `getComputerIdentifier()` function takes the retrieved hostname as an input and compares it with the specified strings using `std::strcmp()`. If a match is found, the function returns the corresponding identifier (1 for "spot-red", 2 for "spot-black", and 3 for "spot-blue", for example). If there is no match, the function returns 0 as the default value. 
 
 In the `whoAmI()` function, the code retrieves the hostname using `gethostname()` and calls `getComputerIdentifier()` to obtain the identifier based on the matched hostname. The identifier is returned as an integer and is used in identifying the active platform.
+
+# Closing Thoughts
+At this point, you should be well prepared to start editing your diagram. I would like to take this opportunity to indicate that the template diagram is just that: a **template**. 
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
