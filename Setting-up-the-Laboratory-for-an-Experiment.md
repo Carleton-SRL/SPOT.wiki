@@ -62,6 +62,9 @@ To prepare the platforms for experiments, they must be fully assembled and have 
 
 The next step is to ensure their air bearings have been cleaned (as shown in this video demonstration - https://youtu.be/eQQ0q6dXufQ):
 
+> [!IMPORTANT]
+> The video linked above uses an out of date version of the GUI, but the principles remain identical. Simply ensure that the pucks are turned on.
+
 1. Wear the required PPE (gloves).
 2. Retrieve the isopropyl alcohol (the same used to clean the table).
 3. Get Kimwipes from the cleaning supplies drawer in the lab.
