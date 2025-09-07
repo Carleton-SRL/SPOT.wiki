@@ -3,18 +3,18 @@ Basic communication with the Computer Vision Jetson Orin module (located by defa
 ## Simulink
 On the Simulink side, the UDP send block is located in the resources section:
 
-<img width="520" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/54336e7c-1533-44e3-8c3c-472f6eda1aa6">
+<img width="1082" alt="image" src="https://github.com/user-attachments/assets/3c6adb22-f48e-44d4-8579-aa539854da8e" />
 
-Inside the subsystem labelled 'Send Data to TX2`, users will find an If-Action block that checks if a simulation is running or not. Inside the action subsystem which is only executed in experiment, users will see the following:
+Inside the subsystem labelled 'Send Data to Orin`, users will find an If-Action block that checks if a simulation is running or not. Inside the action subsystem which is only executed in experiment, users will see the following:
 
-<img width="197" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/91a9988e-b2c8-4cba-ac87-1154b8925224">
+<img width="569" alt="image" src="https://github.com/user-attachments/assets/b88c1596-582a-41b0-85e1-2aac79d92bc7" />
 
 This simply concatenates the time value and the 19 values (1x time, then 3x positions and 3x velocities for 3x platforms), and then sends this data via UDP to:
 
-<img width="329" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/61b79cde-5de5-49ed-a4c7-635e247f9778">
+<img width="620" alt="image" src="https://github.com/user-attachments/assets/8cb38a18-60ae-4feb-8233-23d2c1f6c6a1" />
 
-## Jetson TX2
-On the TX2 board, a simple python script is used. The Python code is as follows:
+## Jetson Orin
+On the Orin board, a simple python script is used. The Python code is as follows:
 
     import socket
     import struct
@@ -63,7 +63,7 @@ On the TX2 board, a simple python script is used. The Python code is as follows:
     # Close the socket
     server_socket.close()
 
-To run this code, simply SSH into the TX2 via `Ubuntu on Windows`:
+To run this code, simply SSH into the Orin via `Ubuntu on Windows`:
 
 <img width="578" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/3f217653-64a8-4ba8-a329-25028d951258">
 
