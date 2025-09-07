@@ -34,9 +34,7 @@ If extra cleaning is required, spray isopropyl alcohol (location described here:
 > [!WARNING]
 > Check the MSDS sheets for proper procedures when handling Isopropyl Alchohol (https://www.airgas.com/msds/001105.pdf). At a minimum, use always wear gloves and eye protection when cleaning the table.
 
-Once the table is cleaned, the table barriers may be lifted into place and secured at each corner using a bolt and nut. The bolts and nuts for this purpose may be found in the "Table" drawer:
-
-![image](https://github.com/user-attachments/assets/79573e3b-b0b0-4542-af3d-67d6fe44ee67)
+Once the table is cleaned, the table barriers may be lifted into place and secured at each corner using the long bolts located in the `Table` drawer.
 
 ## Preparing the Platforms
 
