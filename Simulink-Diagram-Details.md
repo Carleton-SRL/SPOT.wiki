@@ -1,60 +1,69 @@
 ## Introduction
 
-This wiki page will provide some additional details on how the Simulink diagram `Template_v4_00_2023a_Jetson.slx` works. This page will be useful for anyone who wants to design an experiment or expand the template for their own purposes.
+This wiki page will provide some additional details on how the Simulink diagram `Template_v4_1_0_2024b_Jetson.slx` works. This page will be useful for anyone who wants to design an experiment or expand the template for their own purposes.
 
 ## General Overview
 
-The template file can be sub-divided into 7 different sections. These are:
+The template file can be sub-divided into 7 different sections. 
 
-* `Experiment Loop`: Contains the logic to differentiate between the difference phases of the experiment/simulation.
-* `Memory Store Blocks`: Contains two sub-sections; one for required memory blocks, and one for user memory blocks.
-* `Plant Dynamics`: Contains the dynamics for the platforms.
-* `Log Data`: Contains the data logging logic.
-* `External Hardware Interfaces`: Contains any of the code required to interface with hardware during an experiment.
-* `Resources`: Contains any code that doesn't fit in the other categories; for example, the code that ensures all three platforms are time synchronized.
+<img width="1591" alt="image" src="https://github.com/user-attachments/assets/116c2055-97b4-4352-a0bc-bc8ab0441391" />
 
-### Experiment Loop
+* Guidance and Control: This section contains the experiment logic sub-system, the guidance sub-system, and the control sub-system.
 
-The `Experiment Loop` is where most users will make changes. This contains the control laws for all platforms, including the robotic manipulator. This section is a large If-Else-Action loop; each If-Action subsystem is activated based on the phase durations that the user set up in the GUI. So, Phase #0 starts at `t = 0 s` and stops at `t = Phase0_End`. There are 6 phases that a user can modify in this section of the code, as shown:
+* Required Memory Store Blocks: This section contains memory store blocks that are required for the software to function, thus these should never be changed.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/7e12397d-7b31-4656-a851-c5019153b99f)
+* External Hardware Interfaces: This contains any code needed to interface with external hardware like the robotic arm, the motion tracking cameras, the thrusters, and the inertial measurement units.
+
+* Plant Dynamics: This section contains the models used to simulate the platforms.
+
+* Log Data: This section contains the data logging bus. If you want to add extra parameters to log, this is where you would add them.
+
+* Resources: This section is reserved for any blocks that don't quite fit anywhere else.
+
+* User Defined Memory Store Blocks: Lastly, this is for any user created memory store blocks.
+
+### Guidance and Control
+
+The `Guidance and Control` sections are where most users will make changes. 
+
+<img width="972" alt="image" src="https://github.com/user-attachments/assets/9761b8ef-0203-421c-b2b4-6af043d219f8" />
+
+The Experiment Logic controls which guidance and control laws are active during any given phase. When setting up a new project, start by going into each phase and defining the following three things:
+
+1. For each active platform, define the desired x, y, and attitude endpoints. These will be passed to the path planner which then determines a path to those points.
+
+2. Under the Control Blocks section, select which path planner you are using (custom or none). Selecting none means that your desired points are passed directly to your controller. In such a case, a simple controller (PD) - for example - would make a bee-line for the point.
+
+3. Under the Control Blocks section, select which control law you are using (PD, custom, or disabled). Selected disabled will completely turn off the thrusters. By default, custom is an LQR.
+
+Once you have defined the desired points for each phase of the experiment, you can move on to the Guidance subsystem to define any Path Planners. Generally, users should only change the path planners in the custom if-action subsytem - but there is nothing stopping users from adding 100s of path planners to switch between. 
+
+The path planner then sends the path for x, y, and attitude to the Control subsystem. This subsystem works the exact same as the Path Planner - users can edit the custom control law, or simply add any number of additional controllers to jump between.
+
+Inside the `Experiment Logic` sub-system is a large If-Else-Action loop; each If-Action subsystem is activated based on the phase durations that the user set up in the GUI. So, Phase #0 starts at `t = 0 s` and stops at `t = Phase0_End`. There are 6 phases that a user can modify in this section of the code, as shown:
+
+<img width="985" alt="image" src="https://github.com/user-attachments/assets/84629d2d-b689-4b81-b8d8-e8e59e636a8d" />
 
 The phases are:
 
 * Phase #0: This phase is used to wait for data from the ground truth system.
 * Phase #1: This short phase is used to turn on the flotation.
-* Phase #2: During this phase, the platforms will all move to their `initial` locations using PD controllers.
+* Phase #2: During this phase, the platforms will all move to their `initial` locations using LQR controllers.
 * Phase #3: This is the main experiment phases. User cannot directly edit the duration of this phase, and are instead required to edit the 4 sub-phases. Users can add sub-phases if desired, but will have to circumvent the use of the GUI to do so - this is generally reserved for more advanced users.
-* Phase #4: During this phase, the platforms will all move to their `home` locations using PD controllers.
+* Phase #4: During this phase, the platforms will all move to their `home` locations using LQR controllers.
 * Phase #5: During this phase, the platforms will hold their `home` positions.
 
-When you open a phase If-Action subsystem regardless of phase you will be presented with the following:
+When you open a phase If-Action subsystem, regardless of phase, you will be presented with the following:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/ee99a193-67a9-4550-98ac-df114e3fceb5)
+<img width="1209" alt="image" src="https://github.com/user-attachments/assets/f7d7e936-bb8a-4d6c-a466-369c4923053b" />
 
-Here we have another set of If-Action statements. This time, the code is checking if this is EITHER a simulation (in which case all of the subsystems are activated) or in the case where it is NOT a simulation, which platform (RED, BLACK or BLUE) is the code running on. Inside each of the `Change XXX Behavior` you'll find platform specific commands. The code for phase #0 is not complex - all it does is ensure that the pucks are off and that no forces are being commanded to the platforms.
+Here we have the experiment logic for each of the platforms, as well as a section for controlling the active control law and path planner, and a section for debugging. Each of these panels contains a sub-system, `Desired Position`, which feeds into the corresponding memory store block. Users should change the contents of these sub-systems to define the desired **final goal position** for the current phase. This is the goal position that will be fed directly to the path planner, which in turn will either (1) calculate the next waypoint in the path to this final position or (2) will simply pass the final goal position directly to the active control law. 
 
-Moving back to the root of the diagram, we can take a look at Phase #2 (Phase #1 is the same as Phase #0, except that the pucks are turned on to allow the platforms to float). Phase #2 contains the code that controls the platforms during the `Move to Initial Location` phase. Navigating to `Change RED Behavior` as an example, we can see that RED is being controlled by a PD controller, with the goal positions having been defined in the GUI.
+To control which path planner and control law is active for the given phase, we can use the `Control Blocks` section. Each platform has a memory store block called `Control_Law_Enabler` and `Path_Planner_Selection`. Users must pass a constant value to these blocks, and this will set the active planner and controller. By default, we send `2` for the control law--which is the LQR controller--and `0` to all the path planners--which disables the planners.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/7cfacce3-5039-4d76-980e-ce72280a8b0e)
+The debugging section allows users to send messages that can be received during an experiment in the GUI using the `Open Log` button. Messages must always be preceded with the tag identifying which platform is sending the message.
 
-In this section you will also see the control law for the robotic manipulator. 
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/bedf0ac8-a034-480c-bbd2-f93d24d6b49a)
-
-This section of the code is only active if the user has opted to include the manipulator in the simulations (via the GUI). If the `ARM` is being simulated, then the following code is also executed:
-
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/d757d2b4-2c04-490a-b07c-1e7f5994003f)
-
-This particular logic does one of two things: if this is an experiment, then the desired joint angles are passed through directly to the actuator position controller; if this is a simulation, then the desired joint angles are passed to a PD position controller. At the moment (2023-07-17), this PD controller is NOT equivalent to the one in the Dynamixel actuators, so don't expect identical behavior. However, it should provide a good idea of what to expect. As a general rule the arm in experiment will have little to no overshoot when commanded using the position or speed controller. It is also important to note that by default the template only includes the behavior for the position controller. It is up to the user to change the controller to meet their needs. Just remember to read up on the manipulator control block so that you send the correct commands to the actuators.
-
-Going back once again to the top level of the diagram, let's take a look at `Phase #3`. This is the experiment phases. Navigating into the `Phase #3: Experiment` If-Action block, you'll be presented with the usual If-Statement regarding whether or not this is a simulation and and which platforms are being used. Let's open up the `Change RED Behavior` If-Action block; the other two blocks contain similar logic.
-
-Inside this block, users are presented with yet another If-Statement:
-
-<img width="954" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/682d2a9b-853a-4753-afcb-d96132f94855">
-
-This If-Statement is used to differentiate between the various sub-phases. The reason we have sub-phases is typically to ensure that your true experiment starts at rest. We typically recommend the following:
+Generally speaking users will only need to change the contents of the `Phase #3: Experiment` sub-system, which itself contains 4 sub-systems. The contents of these sub-sub-systems is the same as previously described. The reason we have sub-phases is typically to ensure that your true experiment starts at rest. We typically recommend the following:
 
 * `Sub-Phase #1`: Get to desired starting position for the experiment (assuming it is different from the initial position).
 * `Sub-Phase #2`: Turn off the pucks so that the platform is completely at rest.
@@ -63,9 +72,37 @@ This If-Statement is used to differentiate between the various sub-phases. The r
 
 Users do not need to follow this structure; in fact, simply setting the duration for these phases to 0 in the GUI will allow you to completely skip them. Inside the sub-phase If-Action blocks, users will see identical logic to what was found in the other phases. In the template file - as of writing this entry - the RED platform is following a circular trajectory around the center of the table while rotating:
 
-<img width="499" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b711e49c-4218-4687-b1c2-47895337d653">
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/554d5b8e-0b73-4122-b6a5-11a74308df60" />
 
-Going back to the top level of the diagram, there are three other phases. These won't be covered here, as they are identical to Phase #2 (except that the platforms head towards their `home` locations). Let's instead take a look at the `Memory Store` section.
+Moving back to the root of the diagram, we can enter the `2 - Guidance` sub-system, which contains the path planners for the diagram:
+
+<img width="1180" alt="image" src="https://github.com/user-attachments/assets/5a35d276-7ebc-45d7-908e-b21b90785470" />
+
+Users can add new path planners by either changing the `Custom PPL` sub-system, or by adding a new `else-if` to the system. Note that users must ensure they set the ID of the path planner correctly in the experiment logic. Navigating back up to the root of the diagram, we can now enter the `3 - Control` sub-system:
+
+<img width="1836" alt="image" src="https://github.com/user-attachments/assets/5c10f3e2-3a49-40cc-9182-d1273a85808a" />
+
+The various Control Laws that will be used in any experiment are defined in this subsystem. By Default, a Proportional-Derivative controller is assigned to Control Law #1, and a Linear-Quadratic-Regulator is assigned to Control Law #2. 
+
+To add new control laws, the recommended approach is to create a new If Action Subsystem and edit the If block so that it has a new Else-If statement for u1 == 3, u1 ==4, etc. (up to however many controllers you are adding.
+
+Then, edit the merge so that it accepts the new number of controllers. Place your new controller into the new If Action subsystem.
+
+To use the Control Law, in the Experiment Phases change the input to the relevant Control Law Enabler to match the controller you want to use - in this example, that would be #3.
+
+The RED control law section on this page has been configured to have one extra If Action subsystem to demonstrate how this should look when it is properly set up.
+
+Note, any controller number that is not assigned (in this case, any number other then 1, 2, and 3) will disable the thrusters due to the Else statement. 
+
+In this section you will also see the control law for the robotic manipulator. 
+
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/e1473081-851d-46bb-9fc0-f8c5bd58f228" />
+
+This section of the code is only active if the user has opted to include the manipulator in the simulations (via the GUI). If the `ARM` is being simulated, then the following code is also executed:
+
+<img width="818" alt="image" src="https://github.com/user-attachments/assets/0f574b85-bbc1-4b1e-bb61-dc1a6dde99e3" />
+
+This particular logic does one of two things: if this is an experiment, then the desired joint angles are passed through directly to the actuator position controller; if this is a simulation, then the desired joint angles are passed to a PD position controller. At the moment (2025-09-07), this PD controller is NOT equivalent to the one in the Dynamixel actuators, so don't expect identical behavior. However, it should provide a good idea of what to expect. As a general rule the arm in experiment will have little to no overshoot when commanded using the position or speed controller. It is also important to note that by default the template only includes the behavior for the position controller. It is up to the user to change the controller to meet their needs. Just remember to read up on the manipulator control block so that you send the correct commands to the actuators. 
 
 ### Memory Store (Required and Users)
 
