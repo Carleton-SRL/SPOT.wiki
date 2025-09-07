@@ -34,3 +34,6 @@ Once the progress bar reaches 100%, your selected footage should have been succe
 
 <img width="363" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c9f849da-3a87-44e8-a9f8-4ecbc4a762a1">
 
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
+
