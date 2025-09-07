@@ -99,7 +99,7 @@ This log window will receive a constant stream of messages from the Simulink dia
 
 <img width="426" alt="image" src="https://github.com/user-attachments/assets/faf1892b-4564-4728-9580-716f5884eacb" />
 
-All messages must start with either `Chaser: `, `Target: `, or `Obstacle: ` as this will determine with log window the messages appear inside. After the initial platform identifier, any string is allowed. For example, `Chaser: Now entering experiment phase` is a valid message. By default, the messages being sent indicate the current active phase. But this tool should prove valuable for debugging experiments.
+All messages must start with either `Chaser: `, `Target: `, or `Obstacle: ` as this will determine which log window the messages appear inside. After the initial platform identifier, any string is allowed. For example, `Chaser: Now entering experiment phase` is a valid message. By default, the messages being sent indicate the current active phase. But this tool should prove valuable for debugging experiments.
 
 ## Next Steps
 
