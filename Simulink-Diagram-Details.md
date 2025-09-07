@@ -670,7 +670,7 @@ First, the `getComputerIdentifier()` function takes the retrieved hostname as an
 
 In the `whoAmI()` function, the code retrieves the hostname using `gethostname()` and calls `getComputerIdentifier()` to obtain the identifier based on the matched hostname. The identifier is returned as an integer and is used in identifying the active platform.
 
-# Closing Thoughts
+## Closing Thoughts
 At this point, you should be well prepared to start editing your diagram. I would like to take this opportunity to indicate that the template diagram is just that: a **template**. You can make small changes, or you can make sweeping changes that fundamentally change the approaches presented here. Adam Vigneron has an excellent example of this here: https://github.com/adamvigneron/AdamVigneron-SPOT
 
 His approach completely does away with using Simulink logic and instead relies on class wrappers to manage the simulation and experiment logic. Although this can be less obvious for new users, his approach significantly improves version control and is much more representative of how this kind of software looks in industry. I highly recommend advanced users take a look, perhaps you'll be inspired!
