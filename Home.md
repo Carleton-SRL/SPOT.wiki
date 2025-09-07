@@ -30,7 +30,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Exporting Experiment Videos with QC Viewer](https://github.com/Carleton-SRCL/SPOT/wiki/Exporting-Experiment-Videos-with-QC-Viewer)
 * [PhaseSpace Calibration Procedure](https://github.com/Carleton-SRCL/SPOT/wiki/PhaseSpace-Calibration-Procedure)
 * [Re-assigning or Setting up a PhaseSpace LED Driver](https://github.com/Carleton-SRCL/SPOT/wiki/Re%E2%80%90assigning-or-Setting-up-a-PhaseSpace-LED-Driver) 
-* [How to Submit a GitHub Issue](https://github.com/Carleton-SRCL/SPOT/wiki/Question:-How-do-I-Submit-an-Issue)
+* [How to Submit a GitHub Issue](https://github.com/Carleton-SRL/SPOT/wiki/Submitting-a-Lab-Issue)
 
 ## Communications
 * [Remoting into the a Jetson Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
