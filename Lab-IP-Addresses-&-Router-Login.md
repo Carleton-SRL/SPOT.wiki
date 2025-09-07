@@ -31,4 +31,5 @@ The below devices have been taken out of service, but still have unique IP addre
 | spot-jetson-spare| `spot@192.168.1.114` | `srcl2017`  | The spare Jetson TX2 computer | 
 
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
