@@ -195,31 +195,23 @@ Adding new data is as simple as expanding the bus, connecting a memory store blo
 
 ### Plant Dynamics
 
-The `Plant Dynamics` section of the diagram contains the dynamics models for the platforms. As of SPOT 4.0.0-RC.4 the dynamics do not include Hill's equations - this may change for future versions. Users will note that this section of code is only executed if the `isSim` variable is equal to 1 - thus the code is not run when a experiment is being performed. This variable is set automatically by the GUI.
-
-<img width="578" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ef728a66-97bb-4e62-bef3-b8d9dcfd69fb">
-
-Clicking into the `Simulate Plant Dynamics` subsystem, users will be presented with three additional subsystems:
+The `Plant Dynamics` section of the diagram contains the dynamics models for the platforms. As of SPOT 4.1.0-Release.1 the dynamics do not include Hill's equations - this may change for future versions. Users will note that this section of code is only executed if the `isSim` variable is equal to 1 - thus the code is not run when a experiment is being performed. This variable is set automatically by the GUI. Clicking into the `Simulate Plant Dynamics` subsystem, users will be presented with three additional subsystems:
 
 * `RED and ARM Dynamics`: Contains the dynamics for both the RED platform alone as well as the dynamics for the case where the manipulator is attached.
 * `BLACK Dynamics`: Contains the dynamics for the BLACK platform.
 * `BLUE Dynamics`: Contains the dynamics for the BLUE platform.
 
-<img width="385" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/5a06e313-ef15-48c8-a8a9-adef65fa121f">
+<img width="1195" alt="image" src="https://github.com/user-attachments/assets/3e24988f-c952-482e-8e4b-ec4c108792f2" />
 
 The dynamics for all three platforms are the same for case where there is no manipulator attached to RED. Let's click on the RED and ARM dynamics subsystem as an example. Inside this subsystem is another If-Block, which takes the `platformSelection` as an input. This parameter is determined in the GUI when the user selects different combinations of platforms. This will be discussed in the Advanced GUI Details section of the Wiki. For now, simply know that if the platformSelection is 4, 5, 10, or 11, then the coupled RED+ARM dynamics are used; otherwise, the RED dynamics are used.
 
-<img width="394" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b52d69e9-41cb-4fe6-ae00-132cd20f6f50">
+<img width="1193" alt="image" src="https://github.com/user-attachments/assets/7be78de4-7576-45c4-9767-5a17af89ca5b" />
 
 For now, let's investigate the `RED Only` If-Action block. Inside this block is another subsystem called `RED Dynamics` - click on that one as well. At this point users will see the following:
 
-<img width="778" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/2867e574-c178-4a95-b888-f1b427996f77">
+<img width="622" alt="image" src="https://github.com/user-attachments/assets/8d953117-e7d6-4b19-8092-6b8ec53ca98f" />
 
 From left to right, we have the saturated forces (more on them later) going into the `Red Dynamics Model` subsystem. This function contains the following code:
-
-<img width="427" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/b0359f6e-f2a3-4da7-b8a5-97fd7c5c1f54">
-
-Inside the `RED_dynamics` MATLAB function is the following code:
 
     function x_ddot = RED_dynamics(control_inputs, mRED, IRED)
     
@@ -244,9 +236,13 @@ Inside the `RED_dynamics` MATLAB function is the following code:
 
 This function is taking in the control inputs, the mass of RED, and the inertia of RED, and is calculating the accelerations of for RED using the control inputs and Newton's Second Law (force = mass * acceleration). The accelerations are then integrated twice to get the velocity and position of the RED platform. These are then stored into their corresponding Memory Write blocks. 
 
-The dynamics for BLACK and BLUE are identical, with the only difference being their mass properties. So, let's go back up to the `RED and ARM Dynamics` subsystem and investigate the coupled `RED+ARM` If-Action block. Inside this block, users will see another subsystem called `RED+ARM Dynamics` - click on this one as well. Inside this subsystem, users will see the following:
+The dynamics for BLACK and BLUE are identical, with the only difference being their mass properties. So, let's go back up a level and take a look at how data is being stored and how noise can be added to the system. The output states from the dynamics are split into two: (1) Measured States, and (2) True States. Measured states are intended to represent how the data appears. This means measured states have noise and are downsampled to match the rate of the data coming in (which is at half the rate of the Simulink diagram). Let's enter the `Data @ Measurement Rate` block:
 
-<img width="692" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/58efb309-b65b-40f9-b35b-d215e2d9904e">
+<img width="1191" alt="image" src="https://github.com/user-attachments/assets/f813b6b4-b7f5-4e94-8c91-7d885e55c11f" />
+
+Effectively, this is just taking in the simulation states and holding them constant to match the `dataRate` constant. Note that this custom implementation was required due to limitations with the Simulink compiler and any built in sample and hold functions. Let's go back up to the `RED and ARM Dynamics` subsystem and investigate the coupled `RED+ARM` If-Action block.  Inside this subsystem, users will see the following:
+
+<img width="1190" alt="image" src="https://github.com/user-attachments/assets/18e63940-dd9c-43a7-9bb9-70d47d1f4f9d" />
 
 Similar to the RED dynamics, there are forces and torques being sent into a MATLAB functions simply called `Dynamics Model`. Inside the dynamics model is the following code:
 
@@ -269,13 +265,13 @@ Similar to the RED dynamics, there are forces and torques being sent into a MATL
                
     end
 
-This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf). The `Gamma` parameters were experimentally determined. 
+This function does two things: first, it is calculating the friction based on [this model](https://ieeexplore.ieee.org/document/1511048). Then, it calculates the platform and manipulator joint accelerations, which are then output and integrated to the get the velocity and position states. Users will notice that this model takes in two matrices, InertiaS and CoriolisS. These are highly complex functions which will not be covered here. For details on these equations and where they come from, please refer to [this paper](https://carleton.ca/spacecraft/wp-content/uploads/JGCD-2019.pdf). The `Gamma` parameters were experimentally determined. Similar to the normal models, the manipulator states are also split into true and measured states. Additionally, simulation termination conditions have been added in the `Exceeded Table Limits` sub-system so that when the simulation "explodes", the simulation stops.
 
 ### Hardware Interfaces
 
-The external hardware interface section of the diagram contains 5 subsystems:
+The external hardware interface section of the diagram contains (6) subsystems:
 
-<img width="577" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/bcce6a76-a077-4390-8780-cfd938aa9a7f">
+<img width="966" alt="image" src="https://github.com/user-attachments/assets/b3000850-637a-4bb0-8cc3-b4ab2f42515c" />
 
 The function of each subsystem is as follows:
 
@@ -284,46 +280,51 @@ The function of each subsystem is as follows:
 * `Manipulator Encoder Data`: This contains the code used to interface with the manipulator and read the encoder values.
 * `PhaseSpace Camera Code`: This contains the code used to receive the position data from the PhaseSpace cameras.
 * `Thruster Control Control`: This contains the code used to command the thrusters.
+* `Gyro./Accel. Code`: This contains the code used to log the IMU data.
 
-Navigating into the `Robotic Arm Code`, users will find another If-Else block, which only activates if the user is both NOT running a simulation, and if the platform is RED (identified by the WhoAmI block). If we navigate into the `Change RED Behavior` subsystem, users will find the device driver used to control the robotic manipulator. The code for this block is covered in [this](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview) section of the Wiki and won't be repeated here.
+Navigating into the `Robotic Arm Code`, users will find another If-Else block, which only activates if the user is both NOT running a simulation, and if the platform is RED (identified by the WhoAmI block). If we navigate into the `Change ARM Behavior` subsystem, users will find the device driver used to control the robotic manipulator. The code for this block is covered in [this](https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview) section of the Wiki and won't be repeated here.
 
-<img width="344" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c4347022-75c6-4502-96a8-f70c93980751">
+<img width="1086" alt="image" src="https://github.com/user-attachments/assets/2f663458-42e8-40fc-a517-80daad9d68f7" />
 
-Going back to the top level of the diagram, we can now navigate into the `Manipulator Encoder Data` subsystem. Here, users will find the same logic as in the `Robotic Arm Code`, which prevents this code from running in simulation and on any other platform besides RED. Clicking into the `Change RED Behavior` subsystem, users will find the `ReadArm_Position_Rates` device driver:
+Going back to the top level of the diagram, we can now navigate into the `Manipulator Encoder Data` subsystem. Here, users will find the same logic as in the `Robotic Arm Code`, which prevents this code from running in simulation and on any other platform besides RED. Clicking into the `Change ARM Behavior` subsystem, users will find the `ReadArm_Position_Rates` device driver:
 
-https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview
+https://github.com/Carleton-SRCL/SPOT/wiki/Dynamixel-Actuators-Code-Overview 
 
-This device driver reads the encoder data for the three Dynamixel actuators and returns both the angles and angular velocities. These are then stored into their corresponding Memory Write blocks. Users should also note that this device driver has 3 inputs; these inputs correspond to the joint angles from the previous time-step. The C++ function inside the driver uses this data to ensure that when no new encoder data is available, the previous state is held constant rather then returning `0`. These encoders, as implemented in SPOT 4.0.0-RC.1, are slow to read data and typically return the joint angles at a rate of < 5 Hz.
+This device driver reads the encoder data for the three Dynamixel actuators and returns both the angles and angular velocities. These are then stored into their corresponding Memory Write blocks. Users should also note that this device driver has 3 inputs; these inputs correspond to the joint angles from the previous time-step. The C++ function inside the driver uses this data to ensure that when no new encoder data is available, the previous state is held constant rather then returning `0`. These encoders, as implemented in SPOT 4.1.0-Release.1, are slow to read data and typically return the joint angles at a rate of < 5 Hz.
 
 Back at the top level of the diagram, we can now navigate into the `PhaseSpace Camera Code`. In this subsystem, users will find an If-Else statement. This statement checks if the diagram is running as a simulation. When it is a simulation, a continuous clock is used as the universal time. No states are set in this case, as they are created by the `Plant` subsystem. 
 
-<img width="603" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/ef1a4f6e-6652-468e-9f93-6df3e1deceb8">
+<img width="1001" alt="image" src="https://github.com/user-attachments/assets/41e0c2d0-723f-43eb-ade1-6a48bd30efed" />
 
-In the case of an experiment, the `Use Hardware to Obtain States` If-Action block is activated. Within this block, a lot is happening, so let's break it down. First, a UDP receiver is used to obtain data being sent by the PhaseSpace code:
+In the case of an experiment, the `Use Hardware to Obtain States` If-Action block is activated.
 
-<img width="548" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4d454122-8bb7-4412-a4ed-a7fae3513828">
+<img width="1190" alt="image" src="https://github.com/user-attachments/assets/d5fe914a-f1e2-49d4-9160-3c2fb01209e9" />
 
-This data is ASSUMED to be a [10,1] and of type `double`; in other words, this block will not work if the size or data type is changed. This data is reshaped before being passed into a demux block. This block splits out the time from the rest of the data packet. The time is then passed into the `Adjust Time` subsystem, which looks like:
+Within this block, there are several sub-systems and a lot is happening, so let's break it down. Starting with the `Receive and Process Phasespace Data`:
 
-<img width="781" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/9b01fcea-0f39-46a4-b20e-16b1d877de92">
+<img width="1185" alt="image" src="https://github.com/user-attachments/assets/6ed6999d-ebe9-4258-91b6-fe81a8b77015" />
 
-All this subsystem does is reset the time to start from 0 as soon as it has received confirmation that all of the selected platforms are active and are receiving data. This is done based on the `ClockStart` signal. This signal comes from the `CheckForSync` MATLAB function, which waits until it can communicate with all active platforms before sending a `1`. Once the time has been corrected, it is passed into a mux block and merged with the rest of the packet. Then, it is demuxed again, this time into [4,3,3]. Each of these outputs from the mux block is demuxed another time so that each output from the mux block corresponds to a single variable, like so:
+Within this system we have a UDP receiver listening for data from the motion capture system. This data is ASSUMED to be a [19, 1] and of type `double`; in other words, this block will not work if the size or data type is changed. This data is reshaped before being passed into a `demux` block. This block splits out the time from the rest of the data packet as we currently do not use the Phasespace time data. Instead, we have another subsystem called `Check for Synchronization` which looks like:
 
-<img width="370" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/064e617a-1bdd-4ed1-ada3-f8133e75cbe6">
+<img width="1204" alt="image" src="https://github.com/user-attachments/assets/4e63968e-ba13-4205-a166-122c24283ded" />
 
-The demux for BLACK and BLUE are the same as for RED, except that they only have three outputs (RED includes the time). The position data is then converted from `mm` to `m`, and everything is stored into their corresponding Memory Write blocks. 
+All this system does is receive clock signals from three different UDP addresses. These are passed into a `CheckForSync` function, which checks what platforms should be active and compares that which which platforms are currently sending a clock signal. Once all platforms that should be active are sending out a clock signal, the `StartClock` signal is sent to the `Triggered Subsystem`, which then uses the time stamp from the slowest clock as the basis for all platforms. This way, experiments only start once the last active platform starts sending data.
 
-Going back to the top level of the diagram one last time, we can open up the `Thruster Control Code`. This code controls the control mixer for the platforms.
+If we go back up to investigate the `Store` subsystems, they are all effectively the same. So, let's look at `Store RED Data`:
 
-<img width="855" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/4f7023d4-cb1a-43a9-a0a8-364d4c9489f8">
+<img width="1047" alt="image" src="https://github.com/user-attachments/assets/84e66a47-88f6-4af2-8dd7-a6ca6fbd5fd1" />
 
-The If-Statement blocks in this section of code check if a simulation is running (in which case everything is executed), or if an experiment is running (in which case only the code for RED, BLACK, or BLUE is executed - depending on which platform the code is running on). The logic inside the If-Action blocks is a bit different for RED, so we will use it as the primary example. Clicking into the `Change Red Behavior` subsystem, we see the following logic:
+All this is doing is converting the measurements from millimetres to meters and storing the measurements into the `RED_Measured_States` block. Going back to the top level of the diagram, we can open up the `Thruster Control Code`. This code controls the control mixer for the platforms.
 
-<img width="653" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/538ce91c-82c4-472c-9ee7-4d4cf911a4a7">
+<img width="1192" alt="image" src="https://github.com/user-attachments/assets/58a33367-396e-44c7-b2a4-4770205f2301" />
 
-Thsi subsystem contains two other subsystems. The first one, `Rotate Forces to Body`, contains the following logic:
+The If-Statement blocks in this section of code check if a simulation is running (in which case everything is executed), or if an experiment is running (in which case only the code for RED, BLACK, or BLUE is executed - depending on which platform the code is running on). Let's use RED as an example and open the `Change RED Behavior` subsystem. Inside, we see the following:
 
-<img width="910" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/7aa9c370-eee7-4a7a-b012-5e21453056cd">
+<img width="1188" alt="image" src="https://github.com/user-attachments/assets/0df1e1a3-69c6-41e9-bc8d-a222fd25b15a" />
+
+This subsystem contains two other subsystems. The first one, `Rotate Forces to Body`, contains the following logic:
+
+<img width="1193" alt="image" src="https://github.com/user-attachments/assets/73d731db-9536-49fa-a44c-6debc9b43add" />
 
 This takes the forces calculated in the **inertial** frame and rotates them into the **body** frame. This is done using a rotation matrix `C_bI` under inside the `Create Rotation Matrix` MATLAB User Defined Function:
 
@@ -334,11 +335,11 @@ This takes the forces calculated in the **inertial** frame and rotates them into
     
     end
 
-Going back up two levels we can see that the body forces are being passed alongside the commanded torque into the subsystem called `Calculate Thruster ON/OFF`. Inside this subsystem is a fairly lengthy piece of logic. So, we will break it down in chunks, moving from left to right. The first piece of code is as follows:
+Going back up two levels we can see that the body forces are being passed alongside the commanded torque into the subsystem called `Calculate Duty Cycle`. Inside this subsystem is a fairly lengthy piece of logic. So, we will break it down in chunks, moving from left to right. Because this process ultimately relies on using a custom least-squares solution, we first need an initial guess at the required duty cycles for the thrusters; these can then be iteratively improved.
 
-<img width="326" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/01001a6e-5b84-44c4-917d-3dce1b9e103e">
+<img width="1183" alt="image" src="https://github.com/user-attachments/assets/c7bfea5d-36d3-49e0-9555-1ca903ee81df" />
 
-This code does one of two things: if the robotic manipulator is being used, then the function `MakeHWithArm` is called; otherwise, the function `MakeH` is called. These functions are the thrust distribution matrices; these take the desired thrust and torque, and converts them into individual thruster cycles. Here is the code for `MakeH`:
+This code calls the function `MakeH`. This is the thrust distribution matrix; these take the desired thrust and torque, and converts them into individual thruster cycles. Here is the code for `MakeH`:
 
     function H = MakeH(thruster_dist2CG_RED,F_thrusters_RED)
     
@@ -370,65 +371,234 @@ This code does one of two things: if the robotic manipulator is being used, then
     
     end
 
-This is a [3,8] matrix. The first row represents the approximate forces being applied in the X-direction. The second row represents the same, but for the Y-direction. The last row represents the torques applied by each thruster on the platform COG.
+This is a [3,8] matrix. The first row represents the approximate forces being applied in the X-direction. The second row represents the same, but for the Y-direction. The last row represents the torques applied by each thruster on the platform COG. The output matrix is passed into a pseudo-inverse function. Once the pseudo-inverse has been calculated, it is multiplied by the commanded forces and torque in the body-fixed frame. This calculation results in duty cycle. This is then passed, alongside the desired forces, to the `optimize_duty_cycle_with_decay` function:
 
-Whichever function is used, the output matrix is passed into a pseudo-inverse sub-system. The inside of this sub-system looks like:
-
-<img width="736" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/a0e6f30f-c0a2-4931-9f3c-9bcf505d4339">
-
-Once the pseudo-inverse has been calculated, it is multiplied by the commanded forces and torque in the body-fixed frame. This calculation results in duty cycle. This duty cycle is passed into the `check_thrust_decay` function, which is:
-
-    function [thrust_decay_factor, count]  = check_thrust_decay(PWMs,thruster_count_threshold)
+function [H_final, duty_cycles] = optimize_duty_cycle_with_decay( ...
+        u_desired, x0, thruster_dist2CG_RED, F_red_X_nominal, F_red_Y_nominal, max_iters, tol)
+        %OPTIMIZE_DUTY_CYCLE_WITH_DECAY 
+        %   Iteratively optimizes thruster duty cycles while updating thrust decay.
+        %
+        %   Inputs:
+        %       u_desired           - Desired force/torque vector [Fx; Fy; M] (3x1)
+        %       x0                  - Initial guess for duty cycles (8x1)
+        %       thruster_dist2CG_RED- Distances of thrusters from CG (vector, mm)
+        %       F_red_X_nominal     - Nominal X-direction thruster force (scalar, N)
+        %       F_red_Y_nominal     - Nominal Y-direction thruster force (scalar, N)
+        %       max_iters           - Maximum optimization iterations
+        %       tol                 - Convergence tolerance (on duty cycles)
+        %
+        %   Outputs:
+        %       H_final     - Final H-matrix including thrust decay (3x8)
+        %       duty_cycles - Optimized duty cycles (8x1)
+        %
     
-    % normalize PWMs
-    if max(PWMs) > 1
-        PWMs = PWMs/max(PWMs);
+        % ---------------------------
+        % Initialization
+        % ---------------------------
+        num_thrusters      = length(x0); %#ok<NASGU> % reserved if needed later
+        duty_cycles        = x0;                     % current solution
+        thrust_decay_factor = 1;                     % initial decay
+        prev_duty_cycles   = duty_cycles + 2*tol;    % force first iteration
+    
+        % ---------------------------
+        % Iterative optimization
+        % ---------------------------
+        for iter = 1:max_iters
+            % Build system matrix H with current decay factor
+            H = MakeHWithDecay(thruster_dist2CG_RED, F_red_X_nominal, ...
+                               thrust_decay_factor, F_red_Y_nominal);
+    
+            % Solve constrained least squares (box constraints: 0 ≤ x ≤ 1)
+            duty_cycles = custom_constrained_least_squares(H, u_desired, duty_cycles);
+    
+            % Update decay factor based on the current duty cycles
+            [thrust_decay_factor, ~] = check_thrust_decay(duty_cycles);
+    
+            % Check convergence (∞-norm difference)
+            if norm(duty_cycles - prev_duty_cycles, Inf) < tol
+                H_final = MakeHWithDecayRecalculateForce(thruster_dist2CG_RED, ...
+                            F_red_X_nominal, thrust_decay_factor, F_red_Y_nominal);
+                return;
+            end
+    
+            % Update reference for next iteration
+            prev_duty_cycles = duty_cycles;
+        end
+    
+        % If not converged within max_iters, return final H with last decay
+        H_final = MakeHWithDecayRecalculateForce(thruster_dist2CG_RED, ...
+                    F_red_X_nominal, thrust_decay_factor, F_red_Y_nominal);
     end
     
-    count = sum(PWMs > thruster_count_threshold);
     
-    positives_only = max(PWMs,0);
-    sum_of_duty_cycles = sum(positives_only);
+    % ========================================================================
+    % Custom Constrained Least Squares Solver
+    % ========================================================================
+    function x_opt = custom_constrained_least_squares(H, b, x0)
+        %CUSTOM_CONSTRAINED_LEAST_SQUARES
+        %   Solves min_x ||H*x - b||^2 subject to 0 <= x <= 1
+        %   using projected gradient descent with backtracking line search.
+        %
+        %   Inputs:
+        %       H   - System matrix (3x8)
+        %       b   - Desired vector (3x1)
+        %       x0  - Initial guess (8x1)
+        %
+        %   Output:
+        %       x_opt - Optimal duty cycle vector (8x1)
     
-    average_duty_cycle_per_thruster = sum_of_duty_cycles/count;
+        % Parameters
+        max_iterations = 100;
+        tolerance      = 1e-6;
+        alpha          = 0.01;  % initial step size
+        beta           = 0.5;   % backtracking factor
     
-    % Look up the thrust decay for this average duty cycle
-    if (average_duty_cycle_per_thruster < 0.3) || (count == 0)
-        thrust_decay_factor = 1;
-    else
-        thrust_decay_factor = max(0.6 - 2*average_duty_cycle_per_thruster + 1, 0.5);   
+        % Initialization
+        x      = x0;
+        x_prev = x0 + 2*tolerance;
+    
+        % Precompute matrices
+        HtH = H' * H;
+        Htb = H' * b;
+    
+        for iter = 1:max_iterations
+            % Gradient of ||H*x - b||^2
+            gradient = 2 * (HtH*x - Htb);
+    
+            % Store objective for comparison
+            current_obj = norm(H*x - b)^2;
+    
+            % Backtracking line search
+            step_size = alpha;
+            for ls_iter = 1:20
+                x_new = x - step_size * gradient;
+                x_new = max(0, min(1, x_new)); % project into [0,1]
+    
+                new_obj = norm(H*x_new - b)^2;
+                if new_obj < current_obj
+                    break; % accept step
+                else
+                    step_size = step_size * beta;
+                end
+            end
+    
+            % Update
+            x = x_new;
+    
+            % Convergence check
+            if norm(x - x_prev) < tolerance
+                break;
+            end
+    
+            % Adaptive step size tuning
+            if iter > 1 && new_obj < current_obj
+                alpha = min(alpha * 1.1, 0.1); % speed up if progress
+            else
+                alpha = alpha * 0.9;           % slow down otherwise
+            end
+    
+            % Store for next iteration
+            x_prev = x;
+        end
+    
+        x_opt = x;
     end
-
-This function normalizes the signal such that it falls between 0 and 1, then it ensures that there is no negative signal. A simple decay function is then applied to estimate how much the thrust decreases as more thrusters are turned on at the same time. Once the 'decayed' thruster forces are obtained, the thrust distribution matrix is recalculated to account for the decay, the pseuo-inverse is taken again, the inverse of H is multiplied by the forces and torques in the body frame, negatives are removed, and the new signal is passed into a function called `ThrusterSat`:
-
-    function ThrustPer_Final  = ThrusterSat(ThrustPer, PWMFreq)
     
-    ValveTime       = 0.007;
-    TControl        = 1/PWMFreq;
-    ThrustPer_Final = zeros(8,1);
     
-    if max(ThrustPer) > 1
-        ThrustPer_Sat = ThrustPer/max(ThrustPer);
-    else
-        ThrustPer_Sat = ThrustPer;
+    % ========================================================================
+    % Construct H-matrix (with decay factor)
+    % ========================================================================
+    function H = MakeHWithDecay(thruster_dist2CG, F_X_nominal, thrust_decay_factor, F_Y_nominal)
+        %MAKEHWITHDECAY
+        %   Builds the H matrix that maps thruster duty cycles to [Fx; Fy; M],
+        %   applying thrust decay.
+        %
+        %   Outputs H as (3x8)
+    
+        % Convert thruster arm distances to meters
+        adjusted_dist = thruster_dist2CG / 1000;
+    
+        % Thruster directions (X, Y, and moment arm)
+        Vec1 = [-1; -1;  0;  0;  1;  1;  0;  0]; % X
+        Vec2 = [ 0;  0;  1;  1;  0;  0; -1; -1]; % Y
+        Vec3 = adjusted_dist;                    % moment (Z)
+    
+        Mat1 = [Vec1, Vec2, Vec3]';
+    
+        % Thruster forces (scaled by decay)
+        F_thrusters = [F_X_nominal; F_X_nominal; ...
+                       F_Y_nominal; F_Y_nominal; ...
+                       F_X_nominal; F_X_nominal; ...
+                       F_Y_nominal; F_Y_nominal] * thrust_decay_factor;
+    
+        % Build diagonal scaling
+        Mat2 = diag(F_thrusters / 2);
+    
+        % Final mapping
+        H = Mat1 * Mat2;
     end
     
-    for i = 1:8
-        if ThrustPer_Sat(i) > ValveTime/TControl 
-            ThrustPer_Final(i) = ThrustPer_Sat(i);
+    
+    % ========================================================================
+    % Construct H-matrix (recalculate full force with decay)
+    % ========================================================================
+    function H = MakeHWithDecayRecalculateForce(thruster_dist2CG, F_X_nominal, thrust_decay_factor, F_Y_nominal)
+        %MAKEHWITHDECAYRECALCULATEFORCE
+        %   Same as MakeHWithDecay but applies full nominal force scaling.
+    
+        adjusted_dist = thruster_dist2CG / 1000;
+    
+        Vec1 = [-1; -1;  0;  0;  1;  1;  0;  0];
+        Vec2 = [ 0;  0;  1;  1;  0;  0; -1; -1];
+        Vec3 = adjusted_dist;
+    
+        Mat1 = [Vec1, Vec2, Vec3]';
+    
+        F_thrusters = [F_X_nominal; F_X_nominal; ...
+                       F_Y_nominal; F_Y_nominal; ...
+                       F_X_nominal; F_X_nominal; ...
+                       F_Y_nominal; F_Y_nominal] * thrust_decay_factor;
+    
+        Mat2 = diag(F_thrusters);
+    
+        H = Mat1 * Mat2;
+    end
+    
+    
+    % ========================================================================
+    % Thrust Decay Update Rule
+    % ========================================================================
+    function [thrust_decay_factor, count] = check_thrust_decay(PWMs)
+        %CHECK_THRUST_DECAY
+        %   Updates thrust decay factor based on average duty cycle.
+        %
+        %   Inputs:
+        %       PWMs - Duty cycle vector (8x1)
+        %
+        %   Outputs:
+        %       thrust_decay_factor - Adjusted decay factor (scalar)
+        %       count               - Number of active thrusters
+    
+        % Normalize if needed
+        if max(PWMs) > 1
+            PWMs = PWMs / max(PWMs);
+        end
+        
+        % Active thrusters
+        count = sum(PWMs > 0);
+        
+        % Mean duty cycle (only active thrusters)
+        avg_duty = sum(max(PWMs, 0)) / max(count, 1);
+        
+        % Update rule (piecewise)
+        if avg_duty < 0.3 || count == 0
+            thrust_decay_factor = 1;
         else
-            ThrustPer_Final(i) = 0;
+            thrust_decay_factor = max(0.6 - 2*avg_duty + 1, 0.5);
         end
     end
-       
-    
-    end
 
-This function exists because there is a minimum time required for the thruster to fully actuate. This time is estimated to be 0.007 (from specifications), but this number is only an estimate. This function also includes a parameter called `TControl`; this parameter is the inverse of the software PWM frequency and is defined using a parameter from the initializer.
-
-Next in this function, the maximum commanded thruster signal is checked to ensure it does not exceed 1. If it does, then the new thruster command is set to be the previous command divided by the maximum value (to normalize it). The final `for` loop in this function checks to ensure that the commanded duty cycle is greater than the ratio of the valve time and the thruster control (which is 3.5%). Essentially, this means that when a duty cycle below 3.5% is commanded, it is rounded to zero to reflect the fact that that the thruster does not have enough time to fully open.
-
-The rest of the subsystem reverses the calculations to get a new force estimate (for example, `RED_Fx_Sat`) which are only used in simulations to better model the real behavior of the platforms.
+Briefly, the `optimize_duty_cycle_with_decay` function refines the initial duty cycle estimates through an iterative optimization that also includes thrust degradation under continuous operation. At each iteration, the algorithm reconstructs the H matrix with an updated thrust decay factor, solves a constrained least-squares problem to determine duty cycles bounded between 0 and 1, and recalculates the decay factor based on the average duty cycle of active thrusters. The decay factor follows a piecewise function that maintains nominal thrust (factor = 1.0) for average duty cycles below 30%, then progressively reduces thrust output to a minimum of 50% for higher duty cycles. The optimization employs projected gradient descent with backtracking line search to solve the constrained least-squares problem; once the cost function (which is the match between the desired forces and torque and that which can be achieved through the duty cycles) is below the target tolerance, the optimization stops.
 
 Going back up to the `Thruster Control Code`, the output of the If-Action subsystems is demuxed into 8 individual signals for all three platforms. These are then summed up and passed to a UDP block. The summation of these signals works because in an experiment, only one of the If-Action subsystems is running on a given platform. The other two are not running, and thus output a vector of zeros. This way, we only need one UDP block for the entire diagram. For details on the software PWM code, refer to the relevant [Wiki page](https://github.com/Carleton-SRCL/SPOT/wiki/Software-PWM).
 
