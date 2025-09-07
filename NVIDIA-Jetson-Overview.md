@@ -1,10 +1,8 @@
 # Getting started with the Jetson
 
-This section provides an overview of setting up and connecting to the NVIDIA Jetson TX2 for the first time. The Jetson TX2 is an embedded computer built for AI-based applications. Fig. 1 shows one of the Jetson Developer kits that is available in the Spacecraft Robotics and Control Lab.
+This section provides an overview of setting up and connecting to the NVIDIA Jetson Xavier and Orin computers
 
-![NVIDIA-Jetson-TX2-module-Image-Courtesy-NVIDIA-12-USB-Universal-Serial-Bus-M2-E](https://user-images.githubusercontent.com/78455693/190308101-1a5113d6-5b0c-4436-b223-23104c819df9.png)
-
-<p align="center">Fig. 1 The Jetson TX2 Board with all important peripherals highlighted</p>
+<img width="1400" alt="image" src="https://github.com/user-attachments/assets/015cfe52-4687-449f-9b90-82adf636f68b" />
 
 To get started, you need an AC power adapter with the following specifications:
 | **Specification**     | **Value**  |
