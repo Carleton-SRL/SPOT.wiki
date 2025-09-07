@@ -295,6 +295,8 @@ Finally, the users can tune the default control gains and thruster parameters in
 
 <img width="1385" alt="image" src="https://github.com/user-attachments/assets/e3130bf3-38a9-4631-9883-35c8a420f8b9" />
 
+The last panel is `Step #7: Set Sampling Rate`, and it contains the sampling rate for the simulation and experiment. This number represents the time step between each execution of the logic loop in Simulink. So, the default of 20 Hz means that every 0.05 seconds your control law, path planer, etc... will run. Generally, users should not change this value. 
+
 > [!WARNING]
 > The current gains are tuned for 20 Hz experiments and a thruster PWM frequency of 5 Hz. Retuning the diagram is not recommended unless you are looking for a specific behavior from the spacecraft. The values currently being used are generally good for minimizing air waste, at the cost of inferior position tracking. 
 
