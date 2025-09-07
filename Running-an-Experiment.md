@@ -50,8 +50,9 @@ There is also an `Extras` panel, which contains the following options:
 6. Once the platforms have been prepared, ensure that **all active platforms have air flowing through the bearings**, i.e. that "Pucks ON" has been clicked.
 
 7. Carefully place the active platforms on their approximate initial positions as defined in the GUI. 
+
 > [!WARNING]
-> **If you do not position the platforms near their initial locations, they will attempt to get there during Phase #2 of the experiment. If their initial location is far enough from their drop location, depending on your gains there may be an overshoot and the platforms could potentially fall of the table. Be vigilant!**
+> **If you do not position the platforms near their initial locations, they will attempt to get there during Phase #2 of the experiment. If their initial location is far enough from their drop location, depending on your gains there may be an overshoot. Although with the barriers installed, the platforms should not fall off, it is still bad practice to let them collide with the barrier.**
 
 8. After placing one platform, ensure that you have clicked Pucks OFF in the GUI, so that the platform sits down on the table and does not move. Once the first platform is in position, you may place the second platform, then the third (if required).
 
