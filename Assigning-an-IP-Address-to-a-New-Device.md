@@ -35,3 +35,4 @@ If you are adding a new device to the SRL on a permanent or semi-permanent basis
 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/c4a7ad70-52f5-440d-8d2f-f9f714d8565c)
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
