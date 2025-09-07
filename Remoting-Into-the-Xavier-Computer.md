@@ -31,4 +31,4 @@ Once done, a gentle exit from the ssh session is to use the keyboard shortcut `C
 
 You can also access the platform computers remotely using the SPOT GUI. Under the `Direct Hardware Control` tab, you can click on any of the `Open Remote SSH Command Shell` buttons to remotely access the selected platform. Note that the buttons are disable in the image below; you need to have selected your active platforms and established a connection with them.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/9f5a7fbf-0139-4090-a3df-5ac657ce48bc)
+<img width="1475" alt="image" src="https://github.com/user-attachments/assets/718ea9fd-7ea4-4d9f-97f0-bd53947272a9" />
