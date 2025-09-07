@@ -121,3 +121,5 @@ chmod +x ZED_SDK_Tegra_L4T36.4_v4.2.5.zstd.run
         - When asked which Python executable to use, if you keep the default of `python3` this will install the ZED SDK to the global Python executable. There are more steps below to install it into a virtual environment.
     - Do NOT run the ZED Diagnostics unless you have a lot of time to spare;
 - Once everything is installed, reboot the Jetson to ensure everything is set correctly. You can then proceed to [recording footage with the camera](https://github.com/Carleton-SRCL/SPOT/wiki/Recording-ZED2-Camera-Footage).
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
