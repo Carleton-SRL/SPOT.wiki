@@ -72,7 +72,7 @@ The next step is to ensure their air bearings have been cleaned (as shown in thi
 6. Power on the platform using the power panel. A blue light should illuminate.
 7. Open MATLAB and run the GUI if you have not done so already. If required, select the platforms you are using in the `Initialize Parameters` tab. Click on the `Establish Connection with Selected Platforms` button located on the `Direct Hardware Control` tab to establish communication with the platforms. Click on the `Pucks On` button to turn on the air flow to the air bearings for the desired platform. There should be an audible click and a change in pressure on the gauges.
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/32bf33a6-db12-4c43-be77-6f8d4f149dc9)
+<img width="667" alt="image" src="https://github.com/user-attachments/assets/6bbaed8a-be0d-4f32-9fbd-baa9062f3415" />
 
 8. Take a Kimwipe and liberally spray some alcohol on it. 
 
