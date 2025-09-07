@@ -112,21 +112,21 @@ If data flows from an If-Action block to other blocks that execute at a differen
 
 Right now the `User Memory Store` section is empty, but there are many required blocks already present. These include things like commanded forces and torques, spacecraft positions, experiment time, and so on.
 
-<img width="530" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/c888e750-af54-4593-a0c1-dbb1d95fb0f9">
+<img width="2031" alt="image" src="https://github.com/user-attachments/assets/035004cb-1594-456c-8252-7ad0e7956bcf" />
 
-When adding a new memory store block, you must have a `Data Store Memory` Simulink block at the top level of your diagram. Then when you write data to the block you add a `Data Store Write` block and pass data to the block. If you want to read the data, you add a `Data Store Read` block. You cannot write arrays to a memory store block - you can only write single values.
+When adding a new memory store block, you must have a `Data Store Memory` Simulink block at the top level of your diagram. Then when you write data to the block you add a `Data Store Write` block and pass data to the block. If you want to read the data, you add a `Data Store Read` block. You can write arrays to memory store blocks by changing the `Initial value` parameter under the `Signal Attributes`. The SPOT software is now designed to handle arrays.
 
-<img width="364" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/bdb4e42f-2ef8-464d-b808-b0c3ec0faa2c">
+<img width="693" alt="image" src="https://github.com/user-attachments/assets/155a8c62-27bc-4b00-869b-e93aa4616fc8" /> 
 
 Let's now move on to the data logging section of the template.
 
 ### Log Data
 
-Navigating into the `Data Logger Subsystem`, users will see the following:
+Navigating into the `Data Logger Subsystem`, users will see the following (note the screenshot below is trimmed):
 
-<img width="506" alt="image" src="https://github.com/Carleton-SRCL/SPOT/assets/68435427/e0475d70-523e-4353-804b-29becc0b45b4">
+<img width="446" alt="image" src="https://github.com/user-attachments/assets/5c53ec6e-eb99-4135-a1c6-3abc25aeeea2" />
 
-This subsystem uses the `mux` blocks to combine the different memory store blocks into one array. This array is then written to either:
+This subsystem uses the `demux` blocks to split memory store blocks into individual signals, then combines them all using a data bus. The contents of this bus are then logged as either:
 
 * `out.dataPacket`: This array only exists in simulation. After a simulation is performed, this array is saved to the workspace. An additional function built into the GUI also converts this packet into a structure to more easily identify the variables. 
 * `Data Logger`: This subsystem is a custom device driver (i.e. a C++ function) which writes the data to a text file while an experiment is performed. The data is stored as a comma-delimited data set. When the user clicks on the `Save Experiment Data` in the GUI, the data is copied from the target platforms onto the ground station, where it is imported and then converted to a structure (identical to what is done to the simulation data). The `CustomDataLogger` function is as follows:
@@ -191,7 +191,7 @@ This subsystem uses the `mux` blocks to combine the different memory store block
 
 The function is fairly self-descriptive, but in brief there are two functions: the `createFile` function takes no inputs and creates a text file with the name ExpLog*, where the * is replaced with an integer. This number is set based on how many data files exist on the platform computer. This way, no data is every accidentally overwritten. The `appendDataToFile` takes in an array and the number of parameters, and then writes the data to the text file that was opened using the `createFile` function.
 
-Adding new data is as simple as expanding the mux block which is writing to the `dataPacket_AUX_2` GoTo block. Once you have added a Memory Store block at the top level, and have passed data into a Memory Write block, then you can connect the corresponding Memory Read block to the mux block. By default, when creating the structure the function will have no way of knowing the name of the variable you have added. It will simply name the variable `CustomUserDataX`, where X will increment based on how many variables the user has added to the mux block.
+Adding new data is as simple as expanding the bus, connecting a memory store block, and editing the name of the connecting wire. Note that you do not need to split of arrays, and the software will handle it properly. Splitting up the arrays has the benefit of letting you choose the names for each data vector, but without splitting them the software will name them according to their position in the array (Desired State (1), Desired State (2), etc...).
 
 ### Plant Dynamics
 
