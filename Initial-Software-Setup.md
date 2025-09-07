@@ -28,6 +28,9 @@ If you are going through a first time setup on your own personal computer, pleas
 
 3. Ensure MATLAB has been installed, and ensure that all toolboxes are installed (Carleton University provides all toolboxes to students and faculty for free! Follow the instructions at: https://carleton.ca/its/all-services/computers/site-licensed-software/).
 
+> [!WARNING]
+> **If you don't install at least the Optimization Toolbox and DSP Toolbox, the Simulink diagram will not work. I recommend just installing everything to ensure no problems.**. 
+
 4. Open MATLAB and navigate to the `Home` tab; once there, under the `Environment` sub-header, click on `Add-Ons`.
 
 5. Once open, use the `Search for add-ons` function to locate and install the `MATLAB Coder Support Package for NVIDIA Jetson and NVIDIA DRIVE Platforms`. 
