@@ -33,7 +33,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [How to Submit a GitHub Issue](https://github.com/Carleton-SRL/SPOT/wiki/Submitting-a-Lab-Issue)
 
 ## Communications
-* [Remoting into the a Jetson Computers](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
+* [Remoting into the a Xaiver Computer](https://github.com/Carleton-SRCL/SPOT/wiki/Remoting-Into-the-Xavier-Computer)
 * [Manually Controlling GPIO Pins (Pucks)](https://github.com/Carleton-SRCL/SPOT/wiki/Manually-Controlling-GPIO-Pins-(Pucks))
 * [Copying Files between Windows and Linux](https://github.com/Carleton-SRCL/SPOT/wiki/Copying-Files-between-Windows-and-Linux)
 * [Lab IP Addresses & Router Login](https://github.com/Carleton-SRCL/SPOT/wiki/Lab-IP-Addresses-&-Router-Login)
