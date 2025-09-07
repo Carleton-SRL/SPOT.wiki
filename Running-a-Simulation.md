@@ -350,7 +350,7 @@ Simply use the dropdown menus to pick the x-y data pairing you want to plot. Let
 
 By default, you can now select another parameter (let's say `RED_Py_m`) and click on `Show Fig. #1` again to overplot new data on top of the previous data.
 
-<img width="1375" height="985" alt="image" src="https://github.com/user-attachments/assets/239269c5-ea2a-4b80-9cfa-9d3dd967c2b2" />
+<img width="1375" alt="image" src="https://github.com/user-attachments/assets/239269c5-ea2a-4b80-9cfa-9d3dd967c2b2" />
 
 This can be disabled by unchecking the `Allow Overplot` option on the right-hand side. Alternatively, you can also clear the figure using the `Clear Figure` button before plotting. The inspector also let's you export figures using the `Export to PDF` option, but this will not generate a publication quality figure and is intended for creating quick plots. Users can also change the labels for the axis here:
 
