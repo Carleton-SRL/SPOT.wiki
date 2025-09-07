@@ -55,3 +55,6 @@ Now, simply find the LEDs in the display and confirm that the ID's are correct. 
 To close the connection, click on **Connect** a second time. NOTE: It may take some time for the driver - especially a new driver - to properly encode and for LEDs to turn on. If it is giving you trouble, hold the white button until the driver turns off, then turn it on. If the light is solid and the LEDs are not turning on, press the white button once. The orange light on the driver should start flashing. Repeat these steps until the LEDs turn on.
 
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
+
+
