@@ -6,32 +6,42 @@ Assuming you have successfully performed a simulation and the system behaves as 
 
 2. Once the platforms are on, ensure that the LED on the power panel is BLUE, as shown in the above image. This indicates that the platform has good communication with the emergency stop button, and that the emergency stop is not engaged.
 
-3. Return to the ground station and the SPOT GUI. You may now navigate to the `Direct Hardware Control` tab. In this tab, users can directly control each of the platforms. Click on the `Step #8: Establish Connection with Selected Platforms` button. This will open communication with the platforms that you selected in the `Initialize Parameters` tab. If successful, you will see the indicator next to the button go green. **At this time, this is not a real-time ping and thus you will not be notified if the connection is lost.**
+3. Return to the ground station and the SPOT GUI. You may now navigate to the `Direct Hardware Control` tab. In this tab, users can directly control each of the platforms. Click on the `Step #9: Establish Connection with Selected Platforms` button. This will open communication with the platforms that you selected in the `Initialize Parameters` tab. If successful, you will see the indicator next to the button go green. **At this time, this is not a real-time ping and thus you will not be notified if the connection is lost.**
 
 <img width="1482" alt="image" src="https://github.com/user-attachments/assets/9ea2f3c8-d142-4e1b-8ec6-b6492f435e27" />
 
 4. At this point, the live controls for all of the selected platforms should be enabled, as shown:
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/1b57c384-70a6-45aa-8eaa-f9c083947c5a)
+<img width="1480" height="1007" alt="image" src="https://github.com/user-attachments/assets/bece71d6-917f-470d-bc12-1081e29de62e" />
 
-Each of the platforms has the same controls:
+Each of the platforms has the same controls (though BLACK has a few additional ones):
 
-`Pucks On`: This actuates the valve for the air bearings, which allows the platform to float on the table.
+* `Pucks On`: This actuates the valve for the air bearings, which allows the platform to float on the table.
 
-`Pucks Off`: This turns off the air bearings, causes the platforms to no longer float on the table.
+* `Pucks Off`: This turns off the air bearings, causes the platforms to no longer float on the table.
 
-`Ping Jetson Xavier`: This uses the "ping" command to check if the platform computer is properly turned on. If the computer can be pinged, then the LED will illuminate.
+* `Ping Jetson Xavier`: This uses the "ping" command to check if the platform computer is properly turned on. If the computer can be pinged, then the LED will illuminate.
 
-`Fire Thrusters in Sequence`: This button fires the 8 thrusters on the platform in order (1,2,3...).
+* `Fire Thrusters in Sequence`: This button fires the 8 thrusters on the platform in order (1,2,3...).
 
-`Cycle GPIOs ON/OFF`: This button cycles the enable state for all of the GPIO pins. This is good for debugging.
+* `Cycle GPIOs ON/OFF`: This button cycles the enable state for all of the GPIO pins. This is good for debugging.
 
-`Open Remote SSH Command Shell`: This button establishes a remote connection via SSH to the target platform. From this terminal, you can send any Linux commands you normally would if you were directly controlling the Jetsons.
+* `Open Remote SSH Command Shell`: This button establishes a remote connection via SSH to the target platform. From this terminal, you can send any Linux commands you normally would if you were directly controlling the Jetsons.
 
-There is also an `Extras` panel, which contains a button to `Refresh Software on Platforms`. This button completely wipes the MATLAB_ws directory from the computers. If things are running SLOW, you can use this to clean things up. 
+For the `BLACK` platform specifically, it also has buttons for:
+
+* `Magnet On`: This turns ON the electromagnet currently on BLACK.
+
+* `Magnet Off`: This turns OFF the electromagnet currently on BLACK.
+
+There is also an `Extras` panel, which contains the following options:
+
+* `Empty /MATLAB_ws/`: This button clears out the MATLAB workspace folder on the Xavier, and this is good for making room. Over time, experiments can start to clutter the Xavier. If the time it takes for files to copy over during the build process starts to get very long, it is likely time to clear out the Xavier.
+
+* `Empty /ExperimentSoftware/`: This button is a step above the MATLAB folder and should be reserved primarily for troubleshooting.
 
 > [!CAUTION]
-> THIS WILL CLEAR ALL EXPERIMENT DATA ON THE PLATFORMS, so make sure you have made a backup!
+> In either case, pressing these buttons will delete all data currently on the platforms. Ensure you have your data backed up before pressing them.
 
 5. Follow [laboratory preparation procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Laboratory-for-an-Experiment) to fold the table cover, clean the table, lift the table barriers into place, and clean the platform pucks. Recall that to clean the pucks, the platforms must have Pucks ON. Also ensure you have read and understood the [emergency procedures](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Procedures) prior to using the platforms and air compressor. Always remember that experiments should generally be conducted in pairs, unless you have significant experience.
 
