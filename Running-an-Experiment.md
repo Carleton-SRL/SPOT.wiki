@@ -12,7 +12,7 @@ Assuming you have successfully performed a simulation and the system behaves as 
 
 4. At this point, the live controls for all of the selected platforms should be enabled, as shown:
 
-<img width="1480" height="1007" alt="image" src="https://github.com/user-attachments/assets/bece71d6-917f-470d-bc12-1081e29de62e" />
+<img width="1480" alt="image" src="https://github.com/user-attachments/assets/bece71d6-917f-470d-bc12-1081e29de62e" />
 
 Each of the platforms has the same controls (though BLACK has a few additional ones):
 
