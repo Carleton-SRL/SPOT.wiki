@@ -1,4 +1,4 @@
-If you are adding a new device to the SRCL on a permanent of semi-permanent basis, you will likely want to assign a static IP address to the device. This can be done in the router options.
+If you are adding a new device to the SRL on a permanent of semi-permanent basis, you will likely want to assign a static IP address to the device. This can be done in the router options.
 
 1. Ensure the new device is connected to the right WiFi network (`SRCL`).
 2. Open up `Chrome` and in the favorites you should see `NETGEAR Router`. Click on it.
