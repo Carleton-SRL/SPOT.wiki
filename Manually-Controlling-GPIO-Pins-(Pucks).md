@@ -36,3 +36,5 @@ To set a pin LOW:
 ## Disabling Pins
 
 `echo 428 > /sys/class/gpio/unexport`
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
