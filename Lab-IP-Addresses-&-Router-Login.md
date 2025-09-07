@@ -15,11 +15,7 @@ Most of the IP addresses are well labelled in the image below, but for full clar
 
 # Router Login
 
-To log into the router, go to [this link](https://www.routerlogin.net/start.htm). Here is the login information:
-
-USERNAME: `admin`
-
-PASSWORD: `jee5VJz*^eHx6K`
+To log into the router, go to [this link](https://www.routerlogin.net/start.htm). For security reasons, we can't post the login information here. Please contact Alexander Crain or Professor Ulrich for the login information.
 
 # Obsolete Devices
 
