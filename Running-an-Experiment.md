@@ -91,12 +91,15 @@ There is also an `Extras` panel, which contains the following options:
 > [!TIP] 
 > **If ever the GUI becomes unresponsive, you can force whatever is holding it up in the background to end by pressing `Ctrl-C` in the MATLAB Command Window.**
 
-14. Once the LEDs are OFF, **only now can you save the experiment data**. When you click on `Save Experiment` it will grab the CVS files from the platforms (ExpLog.csv), will import them into MATLAB, convert them into timeseries, and will save them in separate time-stamped folders under Saved Data. 
+14. Once the LEDs are OFF, **only now can you save the experiment data**. When you click on `Save Experiment` it will grab the CVS files from the platforms (ExpLog.csv), will import them into MATLAB, convert them into timeseries, and will save them in separate time-stamped folders under Saved Data. Congratulations! You've completed your first experiment! But there are a few extras to discuss that can help you during experiments. In the `Real-Time Data` panel, you may notice the `Open Log` button. This is a new feature (as of 4.1), and if you click on it during an experiment it will open a log window:
 
-> [!CAUTION]
-> If you try to save the data too early, you can corrupt and lose the data. 
+<img width="586" alt="image" src="https://github.com/user-attachments/assets/c54527a3-295d-4dee-8448-c8a164b63e45" />
 
-Congratulations! You've completed your first experiment! 
+This log window will receive a constant stream of messages from the Simulink diagram while it is running. These messages are completely editable by the user by changing was string is sent to the corresponding `Memory Store Block`:
+
+<img width="426" alt="image" src="https://github.com/user-attachments/assets/faf1892b-4564-4728-9580-716f5884eacb" />
+
+All messages must start with either `Chaser: `, `Target: `, or `Obstacle: ` as this will determine with log window the messages appear inside. After the initial platform identifier, any string is allowed. For example, `Chaser: Now entering experiment phase` is a valid message. By default, the messages being sent indicate the current active phase. But this tool should prove valuable for debugging experiments.
 
 ## Next Steps
 
