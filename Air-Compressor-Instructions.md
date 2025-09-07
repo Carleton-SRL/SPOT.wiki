@@ -30,3 +30,5 @@ To fill up an empty air tank, follow these steps:
 10. Open C for **1 second only** then close C.
 11. Open A and allow all air to drain from the system. Watch the pressure gauge on the compressor and the gauge at A. They should both decrease to 0.
 12. It is now safe to disconnect the air tank. Leave A open, leave B and C closed.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
