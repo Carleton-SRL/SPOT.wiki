@@ -39,3 +39,5 @@ If the remote ssh is not working, you may use the Jetson in Desktop mode to sign
 3. A wireless USB-A keyboard+mouse set
 
 Connect the monitor to the Jetson by using the HDMI cable provided. Plug the keyboard and mouse USB receiver into the Jetson. You should see a login screen on the monitor. The username `spot-vision` should be selected by default. Enter the password `srcl2023` and press the login button to complete the login process. You can continue using the Jetson as a regular desktop computer and proceed with development.
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
