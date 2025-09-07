@@ -40,6 +40,8 @@ There is also an `Extras` panel, which contains the following options:
 
 * `Empty /ExperimentSoftware/`: This button is a step above the MATLAB folder and should be reserved primarily for troubleshooting.
 
+* `Post-Process Saved Data Folder`: This button will clean up your saved data folder by combining datasets from RED, BLACK, and BLUE, since normally each platform has it's own data set.
+
 > [!CAUTION]
 > In either case, pressing these buttons will delete all data currently on the platforms. Ensure you have your data backed up before pressing them.
 
