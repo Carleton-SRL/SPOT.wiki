@@ -373,7 +373,7 @@ This code calls the function `MakeH`. This is the thrust distribution matrix; th
 
 This is a [3,8] matrix. The first row represents the approximate forces being applied in the X-direction. The second row represents the same, but for the Y-direction. The last row represents the torques applied by each thruster on the platform COG. The output matrix is passed into a pseudo-inverse function. Once the pseudo-inverse has been calculated, it is multiplied by the commanded forces and torque in the body-fixed frame. This calculation results in duty cycle. This is then passed, alongside the desired forces, to the `optimize_duty_cycle_with_decay` function:
 
-function [H_final, duty_cycles] = optimize_duty_cycle_with_decay( ...
+    function [H_final, duty_cycles] = optimize_duty_cycle_with_decay( ...
         u_desired, x0, thruster_dist2CG_RED, F_red_X_nominal, F_red_Y_nominal, max_iters, tol)
         %OPTIMIZE_DUTY_CYCLE_WITH_DECAY 
         %   Iteratively optimizes thruster duty cycles while updating thrust decay.
