@@ -8,7 +8,7 @@ Assuming you have successfully performed a simulation and the system behaves as 
 
 3. Return to the ground station and the SPOT GUI. You may now navigate to the `Direct Hardware Control` tab. In this tab, users can directly control each of the platforms. Click on the `Step #8: Establish Connection with Selected Platforms` button. This will open communication with the platforms that you selected in the `Initialize Parameters` tab. If successful, you will see the indicator next to the button go green. **At this time, this is not a real-time ping and thus you will not be notified if the connection is lost.**
 
-![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/9c7959f5-9e97-4673-acab-e8d44b18a6f5)
+<img width="1482" alt="image" src="https://github.com/user-attachments/assets/9ea2f3c8-d142-4e1b-8ec6-b6492f435e27" />
 
 4. At this point, the live controls for all of the selected platforms should be enabled, as shown:
 
