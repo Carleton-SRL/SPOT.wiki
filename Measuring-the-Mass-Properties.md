@@ -53,3 +53,5 @@ Note: If you want to override the calculations and simply enter a value for the 
 ![image](https://github.com/Carleton-SRCL/SPOT/assets/68435427/996b7f4a-a7f4-47f9-8062-0fc46fba30e6)
 
 
+
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
