@@ -89,11 +89,6 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Hardware PWM Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Setting-up-the-Adafruit-PCA9685-PWM-Board-with-NVIDIA-Jetson-Xavier-NX)
 * [Solar Panel Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Solar-Panels-Subsystem)
 
-## Pre-Release Software Guides
-* [First Time Software Setup - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/First-Time-Software-Setup-%E2%80%90-SPOT-4.1-PR.1-Hotfix.1)
-* [Running a Simulation - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/Running-a-Simulation-%E2%80%90-SPOT-4.1-PR.1-Hotfix.1)
-* [Running an Experiment - SPOT 4.1 PR.1 Hotfix.1](https://github.com/Carleton-SRCL/SPOT/wiki/Running-an-Experiment-%E2%80%90-SPOT-4.1-PR.1-Hotifx.1)
-
 ## Other
 * [Reimbursement Process for Out of Pocket Expenses](https://github.com/Carleton-SRCL/SPOT/wiki/Reimbursement-Process-for-Out-of-Pocket-Expenses)
 * [SPOT Velocity Estimator -- Summer 2024 Showdown](https://github.com/Carleton-SRCL/SPOT/wiki/SPOT-velocity-estimator-%E2%80%90%E2%80%90-Summer-2024-Showdown)
