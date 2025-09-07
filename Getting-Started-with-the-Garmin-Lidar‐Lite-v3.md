@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> THIS ENTRY IS A WIP!! 
-
 Getting the distance from the Lidar-Lite is actually pretty easy once you have it hooked up right. 
 
 # Alex's code
@@ -161,8 +158,8 @@ The device has a 7-bit address with a default value of `0x62`; this corresponds 
 The simplest method of obtaining measurements is as follows:
 1. write `0x04` to register `0x00`.
    - "Take distance measurement with receiver bias correction"
-1. read register `0x01` until bit 0 (LSB) goes low.
-1. read two bytes from `0x8f` to obtain the 16-bit measured distance in centimetres.
+2. read register `0x01` until bit 0 (LSB) goes low.
+3. read two bytes from `0x8f` to obtain the 16-bit measured distance in centimetres.
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
