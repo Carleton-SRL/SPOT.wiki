@@ -73,4 +73,4 @@ Once you are connected to the Jetson, you can navigate to your directory of choi
 
 When you are ready to save and quit, press `Ctrl-O` then 'Enter' to save, and then `Ctrl-X` to quit. To run the code simply type `python3 receive-data.py` and the code will execute. By default this code simply print to the terminal any data it receives. Users will likely want to change this to suit their needs.
 
-
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
