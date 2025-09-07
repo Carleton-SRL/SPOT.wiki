@@ -81,7 +81,7 @@ The next step is to ensure their air bearings have been cleaned (as shown in thi
 
 9. Gently rub the wet Kimwipe on the bottom of the air bearing in a circular motion for a few seconds (1-2 should suffice). 
 
-Confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. 
+Confirm that the LED battery pack (Microdriver) has been attached to the platform. There should be two connections. One connects to the LEDs, and the other connects to the platform computers via USB-A - this provides continuous power to the LEDs. Generally, these are never removed and thus there is nothing to do here. But, if you have trouble getting the LEDs to turn on, the drivers may not be plugged in correctly.
 
 ## Next Step
 
