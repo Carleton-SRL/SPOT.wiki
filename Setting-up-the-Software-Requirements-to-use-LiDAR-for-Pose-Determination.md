@@ -91,6 +91,8 @@ print("Open3D version:", o3d.__version__)
 print("pyrealsense2 version:", rs.__version__)
 ```
 
+**[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
+
 
 
 
