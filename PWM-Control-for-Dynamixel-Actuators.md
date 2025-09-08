@@ -10,7 +10,7 @@ Where (Kt) is the motor torque constant. PWM controls the average voltage applie
 
 <img width="249" alt="image" src="https://github.com/user-attachments/assets/2c211151-dbc0-4a07-8992-ba7bf7e1c216" />
 
-Where the average voltage is equal to the PWM duty cycle times the supply voltage. The Voltage-Current relationship in the a motor at steady state is:
+Where the average voltage is equal to the PWM duty cycle times the supply voltage. The Voltage-Current relationship in a motor at steady state is:
 
 <img width="291" alt="image" src="https://github.com/user-attachments/assets/8638a75a-1e09-4505-a7a6-08c3522b453f" />
 
