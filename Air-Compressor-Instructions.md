@@ -27,8 +27,7 @@ To fill up an empty air tank, follow these steps:
 7. After ~1 minute, you will hear air flowing through A. When you do, close A.
 8. Wait for the tank to fill (~7 minutes). Compressor will automatically shut off when filling is complete.
 9. Purge moisture from the compressor. We want to drain the moisture while minimizing the pressure loss. Open B for **1 second only** then close B. 
-10. Open C for **1 second only** then close C.
-11. Open A and allow all air to drain from the system. Watch the pressure gauge on the compressor and the gauge at A. They should both decrease to 0.
-12. It is now safe to disconnect the air tank. Leave A open, leave B and C closed.
+10. Open A and allow all air to drain from the system. Watch the pressure gauge on the compressor and the gauge at A. They should both decrease to 0.
+11. It is now safe to disconnect the air tank. Leave A open, leave B and C closed.
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
