@@ -80,7 +80,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
 * [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
 * [Power Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem)
-* [Vision Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem)
+* [Vision Subsystem (Out of Date)](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem)
 * [Reaction Wheel Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem)
 * [Robotic Manipulator Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Robotic-Manipulator-Subsystem)
 * [Emergency Stop System](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System)
