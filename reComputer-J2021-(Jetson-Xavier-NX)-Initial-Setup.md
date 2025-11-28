@@ -1,3 +1,8 @@
+> [!WARNING]
+> The Jetson computers are highly sensitive to the power supply being used. When powering the Jetson externally (i.e. not using the platform power), it is critically important to only use the appropriate power supply. See the image below:
+
+<img width="538" height="389" alt="OrinPowerSupply" src="https://github.com/user-attachments/assets/0bed62cd-3952-4e4b-8a99-957abd04135f" />
+
 ## Introduction
 
 In the lab we use the reComputer J2021, which is a Jetson Xavier NX-based development board designed by Seeed Studio. It boasts a six-core NVIDIA Carmel ARM® CPU, a 384-core NVIDIA Volta™ GPU, and 8GB of LPDDR4x memory. This guide will help you set up a new reComputer J2021 for the first time.
