@@ -1,3 +1,8 @@
+> [!WARNING]
+> The Jetson computers are highly sensitive to the power supply being used. When powering the Jetson externally (i.e. not using the platform power), it is critically important to only use the appropriate power supply. See the image below:
+
+<img width="538" height="389" alt="OrinPowerSupply" src="https://github.com/user-attachments/assets/0bed62cd-3952-4e4b-8a99-957abd04135f" />
+
 # Getting started with the Jetson
 
 This section provides an overview of setting up and connecting to the NVIDIA Jetson Xavier and Orin computers
