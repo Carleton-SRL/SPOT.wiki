@@ -12,6 +12,25 @@ To get started with the Intel RealSense **LiDAR L515** for computer vision appli
 
 ---
 
+## 🧩 Required Software Development Kit (SDK)
+
+The **L515** comes with its own SDK, available at https://github.com/realsenseai/librealsense.
+
+> [!IMPORTANT]
+> The installation of this SDK is _required_ for the use of Python module `pyrealsense2`.
+
+Picking the right SDK version can be tricky; you need to keep an eye on:
+- the Ubuntu release version (`lsb_release -a`),
+- the Ubuntu kernel version (`uname -a`), and
+- the JetPack version (`sudo apt-cache show nvidia-jetpack`).
+
+It may be necessary to use a beta release of the SDK; if so, follow the instructions to download the source code and build it directly on the Orin.  Otherwise, you can follow the usual instructions for installing it on a Jetson device.
+
+> [!TIP]
+> During a build-from-source undertaken on 13 Jan 2026, it was necessary to modify `./scripts/patch-realsense-ubuntu-L4T.sh` to accommodate a specific version of the NVIDIA&reg; Tegra&reg; Linux Driver Package (L4T).  Specifically, the list of accepted JETSON_L4T_VERSION values was modified to include 36.4.7, the version listed in the first line of `/etc/nv_tegra_release`.
+
+---
+
 ## 🔧 Required Python Libraries
 
 The **L515** requires the following Python libraries (versions recommended):
