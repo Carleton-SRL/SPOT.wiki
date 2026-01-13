@@ -7,7 +7,7 @@ To get started with the Intel RealSense **LiDAR L515** for computer vision appli
 
 ## 📦 Required Python Version & IDE
 
-- Install any **Python 3.8.0 - 3.11.0**
+- Install only **Python 3.8.0**
 - Use any suitable IDE (e.g., **VS Code**, **PyCharm**, or **Spyder**)
 
 ---
@@ -35,7 +35,16 @@ You may also find the following standard modules useful:
 5. Click **“Install Now”**
 
 ---
-
+## Installing Python through LINUX Terminal
+```bash
+sudo apt update
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.8
+sudo apt install python3.8-dev python3.8-venv
+```
+---
 ## 💻 Installing Required Libraries
 
 ### Open Command Prompt
