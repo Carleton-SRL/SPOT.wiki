@@ -27,7 +27,7 @@ Picking the right SDK version can be tricky; you need to keep an eye on:
 It may be necessary to use a beta release of the SDK; if so, follow the instructions to download the source code and build it directly on the Orin.  Otherwise, you can follow the usual instructions for installing it on a Jetson device.
 
 > [!TIP]
-> During a build-from-source undertaken on 13 Jan 2026, it was necessary to modify `./scripts/patch-realsense-ubuntu-L4T.sh` to accommodate a specific version of the NVIDIA&reg; Tegra&reg; Linux Driver Package (L4T).  Specifically, the list of accepted JETSON_L4T_VERSION values was modified to include 36.4.7, the version listed in the first line of `/etc/nv_tegra_release`.
+> During a "Building from Source using Native Backend" undertaken on 13 Jan 2026, it was necessary to modify `./scripts/patch-realsense-ubuntu-L4T.sh` to accommodate a specific version of the NVIDIA&reg; Tegra&reg; Linux Driver Package (L4T).  Specifically, the list of accepted JETSON_L4T_VERSION values was modified to include 36.4.7, the version listed in the first line of `/etc/nv_tegra_release`.
 
 ---
 
