@@ -64,11 +64,11 @@ pip install --upgrade pip
 
 * Install Pyrealsense2
 ```bash
-pip Install pyrealsense2==2.54.2.5684
+pip install pyrealsense2==2.54.2.5684
 ```
 * Install OpenCV
 ```bash
-pip Install opencv-python
+pip install opencv-python
 ```
 * Install Open3d
 ```bash
