@@ -100,6 +100,7 @@ It is actually possible to complete the flashing for any Jetson computer entirel
 7. Ensure that your Linux computer has the proper software to support ARM emulation as well as Docker:
 
 ```
+sudo dnf install podman-docker
 sudo dnf install qemu-user-static
 sudo systemctl restart systemd-binfmt
 ```
