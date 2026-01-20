@@ -12,7 +12,7 @@ The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (f
 > [!WARNING]
 > **Only use power supplies provided by NVIDIA, as using other boards may cause electrical damage.** 
 
-# Procedure
+# First Steps
 The following steps can be used to flash either board:
 
 1. Using the female-to-female jumper cable, short the **GND** and **FC REC** pins, as shown:
@@ -32,9 +32,11 @@ The following steps can be used to flash either board:
 > [!IMPORTANT]
 > **The ID for all Xavier computers will be the same, and the ID for all Orin boards will also be the same. These IDs indicate the computers are in recovery mode. If the IDs are different them those listed above, then the computers are NOT in recovery mode**. 
 
-7. Next, download the NVIDIA SDK manager onto the Ubuntu 20.04 machine from [this link](https://developer.nvidia.com/sdk-manager). Note, you will need to have an NVIDIA developer account to download this file.
+# Using an Ubuntu PC
 
-8. Place the sdkmanager .deb file somewhere accessible, such as the home folder. Then, install the manager from the terminal using the command `sudo apt install ./sdkmanager_2.2.0-12021_amd64.deb`.
+7. Next, download the NVIDIA SDK manager from [this link](https://developer.nvidia.com/sdk-manager). Note, you will need to have an NVIDIA developer account to download this file.
+
+8. Place the **sdkmanager.deb** file somewhere accessible, such as the home folder. Then, install the manager from the terminal using the command `sudo apt install ./sdkmanager_2.2.0-12021_amd64.deb`.
 
 9. Once the sdkmanager is installed, run it from the terminal by typing `sdkmanager`. This will open the following window:
 
