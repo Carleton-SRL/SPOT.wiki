@@ -108,11 +108,15 @@ sudo systemctl restart systemd-binfmt
 
 9. Navigate to the Downloads folder (or wherever the Docker image is located) and load the image:
 
-    'sudo docker load -i sdkmanager-2.4.0.13235-Ubuntu_18.04_docker.tar.gz'
+```
+sudo docker load -i sdkmanager-2.4.0.13235-Ubuntu_18.04_docker.tar.gz
+```
 
 10. Create a directory to store downloads from the SDK:
 
-    'mkdir -p ~/nvidia/downloads'
+```
+mkdir -p ~/nvidia/downloads
+```
 
 11. Run the container to start the command-line interface:
 
