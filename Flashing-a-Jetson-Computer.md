@@ -19,15 +19,15 @@ The following steps can be used to flash either board:
 
 ![image](https://github.com/user-attachments/assets/c4512c81-0843-43a9-9350-16e5a69fa62e)
 
-2. Connect the ethernet cable from your Jetson to your router.
+2. (Optional) Connect the ethernet cable from your Jetson to your router.
 
-3. Connect the board to the Ubuntu 20.04 computer via USB (note that the Orin has a USB-C port while some of the older Xavier boards use a USB Micro B port).
+3. Connect the board to the Linux computer via USB (note that the Orin has a USB-C port while some of the older Xavier boards use a USB Micro B port).
 
 4. Connect the 12V/5A power supply to the Jetson.
 
 5. If you have not already done so, create an [NVIDIA Developer Account](https://developer.nvidia.com/login).
 
-6. On the Ubuntu 20.04 computer, open the terminal and confirm that the boards are connected and have booted into recovery mode. Type `lsusb` into the terminal. For the Jetson Xavier NX, you should see `ID 0955:7e19 NVIDIA Corp. APX`. For the Jetson Orin, you should see `ID 0955:7323 NVIDIA Corp. APX`. 
+6. On your Linux computer, open the terminal and confirm that the boards are connected and have booted into recovery mode. Type `lsusb` into the terminal. For the Jetson Xavier NX, you should see `ID 0955:7e19 NVIDIA Corp. APX`. For the Jetson Orin, you should see `ID 0955:7323 NVIDIA Corp. APX`. 
 
 > [!IMPORTANT]
 > **The ID for all Xavier computers will be the same, and the ID for all Orin boards will also be the same. These IDs indicate the computers are in recovery mode. If the IDs are different them those listed above, then the computers are NOT in recovery mode**. 
