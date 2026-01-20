@@ -4,10 +4,10 @@ The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (f
 - 1x Female-to-Female Jumper Cable;
 - 1x Ethernet Cable;
 - 1x 12V/5A Power Supply;
-- 1x Spare Computer w/ Ubuntu 20.04;
+- 1x Spare Computer w/ Ubuntu 22.04 LTS (for the Orin) or Ubuntu 18.04 LTS (for the Xavier);
 
 > [!WARNING]
-> **While you can get quite far into the process using Windows Subsystem for Linux, the flashing WILL eventually fail. The process of flashing the Jetson REQUIRES a dedicated Ubuntu 20.04 computer with USB ports. Note, using Ubuntu 18.04 is possible but you will only be able to install Jetson 5.1.4 on the Jetson Orin. Using Ubuntu 22.04 or newer is also possible, but you will not be able to flash the Xavier's. Thus, Ubuntu 20.04 is the happy middle ground OS for the moment**. 
+> **While you can get quite far into the process using Windows Subsystem for Linux, the flashing WILL eventually fail. The process of flashing the Jetson REQUIRES a dedicated Linux computer with USB ports. Note, using Ubuntu 18.04 is possible but you will only be able to install JetPack 5.1.4 on the Jetson Orin. Furthermore, the Xavier boards are required to have JetPack 4.6.6 to ensure proper GPIO pin control. This means it is often simpler to have a primary Linux computer you are comfortable using and relying instead on Docker.**. 
 
 # Procedure
 The following steps can be used to flash either board:
