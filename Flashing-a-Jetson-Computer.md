@@ -32,7 +32,7 @@ The following steps can be used to flash either board:
 > [!IMPORTANT]
 > **The ID for all Xavier computers will be the same, and the ID for all Orin boards will also be the same. These IDs indicate the computers are in recovery mode. If the IDs are different them those listed above, then the computers are NOT in recovery mode**. 
 
-# Using an Ubuntu PC
+# Flashing from an Ubuntu Desktop
 
 7. Next, download the NVIDIA SDK manager from [this link](https://developer.nvidia.com/sdk-manager). Note, you will need to have an NVIDIA developer account to download this file.
 
@@ -92,6 +92,35 @@ The following steps can be used to flash either board:
 * Vision - username: spot-vision - password: srcl2023
 
 20. Allow the process to complete, which can take upwards of an hour depending on which components are being installed and the speed of the host machine.
+
+# Flashing from the Command Line (via Docker)
+
+This method is highly recommended for users on **Fedora**, Arch, or newer Ubuntu versions where installing the specific dependencies for the SDK Manager native app is difficult. It isolates the build environment while using the host's USB hardware to communicate with the Jetson.
+
+7. **Prerequisites (Host Machine Configuration)**
+   Before starting, you must ensure your host machine supports ARM emulation (required for building the Jetson file system) and has the Docker engine installed.
+
+   *   **For Fedora Users:** You must install `qemu-user-static` and register it with the kernel. Without this, the flashing process will fail with an `Exec format error` when trying to install packages into the Jetson's root file system.
+       ```bash
+       sudo dnf install qemu-user-static
+       sudo systemctl restart systemd-binfmt
+       ```
+   *   **Verify Emulation:** Run `cat /proc/sys/fs/binfmt_misc/qemu-aarch64` and ensure the status is `enabled` and flags include `F`.
+
+8. **Load and Prepare the Docker Image**
+   Locate your downloaded SDK Manager Docker image (e.g., `sdkmanager-[version]_docker.tar.gz`) and load it. We recommend tagging it as `latest` to simplify the run commands.
+
+   ```bash
+   # Load the image
+   sudo docker load -i sdkmanager-2.4.0.13235-Ubuntu_18.04_docker.tar.gz
+   
+   # Check the loaded image name/tag
+   sudo docker images
+   
+   # Tag it for ease of use (replace [EXISTING_TAG] with the tag from the command above)
+   sudo docker tag sdkmanager:[EXISTING_TAG] sdkmanager:latest
+
+
 
 You have now successfully flashed your Jetson computer!
 
