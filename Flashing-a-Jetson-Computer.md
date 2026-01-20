@@ -95,32 +95,36 @@ The following steps can be used to flash either board:
 
 # Flashing from the Command Line (via Docker)
 
-This method is highly recommended for users on **Fedora**, Arch, or newer Ubuntu versions where installing the specific dependencies for the SDK Manager native app is difficult. It isolates the build environment while using the host's USB hardware to communicate with the Jetson.
+It is actually possible to complete the flashing for any Jetson computer entirely using Docker, which means you can use whatever operating system you prefer. For these instructions, I'll be using **Fedora 43**.
 
-7. **Prerequisites (Host Machine Configuration)**
-   Before starting, you must ensure your host machine supports ARM emulation (required for building the Jetson file system) and has the Docker engine installed.
+7. Ensure that your Linux computer has the proper software to support ARM emulation as well as Docker:
 
-   *   **For Fedora Users:** You must install `qemu-user-static` and register it with the kernel. Without this, the flashing process will fail with an `Exec format error` when trying to install packages into the Jetson's root file system.
-       ```bash
-       sudo dnf install qemu-user-static
-       sudo systemctl restart systemd-binfmt
-       ```
-   *   **Verify Emulation:** Run `cat /proc/sys/fs/binfmt_misc/qemu-aarch64` and ensure the status is `enabled` and flags include `F`.
+```
+sudo dnf install qemu-user-static
+sudo systemctl restart systemd-binfmt
+```
 
-8. **Load and Prepare the Docker Image**
-   Locate your downloaded SDK Manager Docker image (e.g., `sdkmanager-[version]_docker.tar.gz`) and load it. We recommend tagging it as `latest` to simplify the run commands.
+8. Download the required Docker image from NVIDIA (same link as above). Use 18.04 for the Xavier and 22.04 for the Orin.
 
-   ```bash
-   # Load the image
-   sudo docker load -i sdkmanager-2.4.0.13235-Ubuntu_18.04_docker.tar.gz
-   
-   # Check the loaded image name/tag
-   sudo docker images
-   
-   # Tag it for ease of use (replace [EXISTING_TAG] with the tag from the command above)
-   sudo docker tag sdkmanager:[EXISTING_TAG] sdkmanager:latest
+9. Navigate to the Downloads folder (or wherever the Docker image is located) and load the image:
 
+    'sudo docker load -i sdkmanager-2.4.0.13235-Ubuntu_18.04_docker.tar.gz'
 
+10. Create a directory to store downloads from the SDK:
+
+    'mkdir -p ~/nvidia/downloads'
+
+11. Run the container to start the command-line interface:
+
+```
+sudo docker run -it --privileged --net=host \
+-v /dev/bus/usb:/dev/bus/usb \
+-v /dev:/dev \
+-v ~/nvidia/downloads:/home/nvidia/Downloads \
+localhost/sdkmanager:2.4.0.13235-Ubuntu_18.04 --cli install
+```
+
+12. When running this code, you may need to log in using your NVIDIA credentials. Once logged in, you can navigate the CLI using your keyboard. Select the same options when following the steps for a dedicated PC.  
 
 You have now successfully flashed your Jetson computer!
 
