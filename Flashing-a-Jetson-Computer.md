@@ -15,7 +15,7 @@ The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (f
 # Procedure
 The following steps can be used to flash either board:
 
-1. Using the female-to-female jumper cable, short the **GND** and FC **REC** pins, as shown:
+1. Using the female-to-female jumper cable, short the **GND** and **FC REC** pins, as shown:
 
 ![image](https://github.com/user-attachments/assets/c4512c81-0843-43a9-9350-16e5a69fa62e)
 
