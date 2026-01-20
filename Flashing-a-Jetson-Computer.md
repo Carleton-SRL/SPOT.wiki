@@ -9,6 +9,9 @@ The lab utilizes two different Jetson boards as of 2024: the Jetson Xavier NX (f
 > [!WARNING]
 > **While you can get quite far into the process using Windows Subsystem for Linux, the flashing WILL eventually fail. The process of flashing the Jetson REQUIRES a dedicated Linux computer with USB ports. Note, using Ubuntu 18.04 is possible but you will only be able to install JetPack 5.1.4 on the Jetson Orin. Furthermore, the Xavier boards are required to have JetPack 4.6.6 to ensure proper GPIO pin control. This means it is often simpler to have a primary Linux computer you are comfortable using and relying instead on Docker.** 
 
+> [!WARNING]
+> **Only use power supplies provided by NVIDIA, as using other boards may cause electrical damage.** 
+
 # Procedure
 The following steps can be used to flash either board:
 
