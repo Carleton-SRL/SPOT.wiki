@@ -131,8 +131,8 @@
 
 **Output Variables**
 - _calibration_matrix_
-   - This output provides a camera calibration matrix that is used in [Live_Pose_Det.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection) for calibration.
+   - This output provides a camera calibration matrix that is used in [Live_Pose_Det.py](https://github.com/Carleton-SRL/DOT23-24/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection) for calibration.
 - _distortion_coefficients_
-   - This output provides a camera distortion matrix that is used in [Live_Pose_Det.py](https://github.com/Carleton-SRCL/SPOT/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection) to accommodate lens distortion.
+   - This output provides a camera distortion matrix that is used in [Live_Pose_Det.py](https://github.com/Carleton-SRL/DOT23-24/wiki/Single-Camera-Single-ArUco-Marker-Pose-Detection) to accommodate lens distortion.
 
 **[Click here to go BACK](https://github.com/Carleton-SRCL/SPOT/wiki/Getting-Started-with-Computer-Vision)**
