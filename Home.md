@@ -78,7 +78,7 @@ Welcome to the SPOT Wiki! You are currently on the 'Home' page, which is the roo
 * [Docking Specifications](https://github.com/Carleton-SRCL/SPOT/wiki/Docking-Specifications)
 * [Propulsion Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Propulsion-Subsystem)
 * [Flotation Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Flotation-Subsystem)
-* [Power Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem)
+* [Power Subsystem (Out of Date)](https://github.com/Carleton-SRCL/SPOT/wiki/Power-Subsystem)
 * [Vision Subsystem (Out of Date)](https://github.com/Carleton-SRCL/SPOT/wiki/Vision-Subsystem)
 * [Reaction Wheel Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Reaction-Wheel-Subsystem)
 * [Robotic Manipulator Subsystem](https://github.com/Carleton-SRCL/SPOT/wiki/Robotic-Manipulator-Subsystem)
