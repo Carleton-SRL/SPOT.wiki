@@ -22,7 +22,7 @@ The power system is responsible for delivering 5 V and 12 V to the various on-bo
 
 The following Figure shows the main components how they are installed on the avionics deck of the spacecraft platforms. 
 
-![Avionics deck](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/power_avionics_annotated.jpg)
+<img width="720" height="724" alt="image" src="https://github.com/user-attachments/assets/77bfef88-ce0f-4067-824d-49e4ff3a9180" />
 
 A control panel was designed that has a main power switch, as well as status LEDs. An Arduino Mini microcontroller is installed on the control panel and provides some basic functionality to the platform. It acts as a battery monitoring computer. It does this by measuring the voltage across a voltage divider on the 24 V battery line, such that the battery voltage is scaled to a range readable by the Arduino Mini. When the battery voltage drops below 23.8 V, a yellow light on the control panel is illuminated, signaling to the operator that the battery needs to be charged shortly. A charging port is incorporated into the control panel, such that no disassembly is required to charge the battery. If the operator does not charge the battery as it continues to drain, the Arduino Mini will trigger the emergency stop and repeatedly flash the low battery LED when the battery voltage drops below 23.3 V. This is for safety, as when the battery voltage drops too far, the battery circuitry cuts power suddenly. By triggering the [emergency stop](https://github.com/Carleton-SRCL/SPOT/wiki/Emergency-Stop-System), all non-critical components are safely stopped. A schematic of the power system is shown in the Figure below.
 
