@@ -58,6 +58,11 @@ Many fittings are used. The following figure shows the air flow from the top of 
 
 <img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png>
 
+Below are figures showing the new plumbing on BLUE.
+
+<img width="573" height="586" alt="image" src="https://github.com/user-attachments/assets/270c98cd-f81f-461c-8f62-d48a4274a07f" />
+
+
 # Using PVC Fittings
 The flexible PVC tubing is attached to the various components using barbed fittings. Barbed fittings have a small raised edge that prevents the hose from coming detached from the fitting, shown below.
 
