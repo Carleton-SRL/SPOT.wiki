@@ -54,7 +54,7 @@ Many fittings are used. The following figure shows the air flow from the top of 
 
 <img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_top_flow_annotated.jpg>
 
-<img width="576" height="586" alt="image" src="https://github.com/user-attachments/assets/ee5e9cb8-5289-4078-af7a-0673c0d07de7" />
+<img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg>
 
 <img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png>
 
