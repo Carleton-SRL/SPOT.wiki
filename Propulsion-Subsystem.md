@@ -46,13 +46,15 @@ The components used are listed in the Table below.
 |Steel Tubing Cutter |MMC |[2751A12](https://www.mcmaster.com/2751A12/) |1|
 
 
-Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any 'last minute' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. A schematic of the air flow and corresponding pressures is shown below. ![Air flow diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_flow_diagram.JPG)
+Air is released from the air tank through the tank adapter, and flows through stainless steel tubing at 800 psi to the high pressure regulator, which regulates it to 80 psi, and is shown on the bottom pressure gauge. After the high pressure regulator, the air flows past a pressure relief valve that vents the lines if the pressure exceeds 100 psi (in the event that the high pressure regulator fails). Following this, the line is split. One line goes to the air bearings, and the other goes to the thrusters. The air bearing branch passes through a low pressure regulator which brings the pressure to 60 psi for the air bearings. The air then passes through an air filter to remove any 'last minute' contaminants. Following this, the air passes through the air bearing solenoid valve and then branches off to the bearings themselves. The thruster branch immediately goes to the underside of the bus deck, where it branches off to all 8 solenoid valves. A schematic of the air flow and corresponding pressures is shown below. 
+
+![Air flow diagram](https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_flow_diagram.JPG)
 
 Many fittings are used. The following figure shows the air flow from the top of the bus deck, and the subsequent figure shows the air flow from the underside of the bus deck.
 
 <img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_top_flow_annotated.jpg>
 
-<img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/propulsion_bottom_flow_annotated.jpg>
+<img width="576" height="586" alt="image" src="https://github.com/user-attachments/assets/ee5e9cb8-5289-4078-af7a-0673c0d07de7" />
 
 <img width="800" alt="image" src=https://github.com/Carleton-SRCL/SPOT/blob/main/Pictures/fig-thrusternumbering.png>
 
