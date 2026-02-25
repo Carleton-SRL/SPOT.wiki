@@ -14,7 +14,7 @@ Distance | Average Depth Error      | Std Dev Depth Error     |
 
 The LiDAR also has a RGB camera (field of view is 70&deg; x 45&deg;, +/- 3&deg;) that operates at 30 fps, outputting 1920 x 1080 pixel images. 
 
-The sensor also has an IMU.
+The sensor also has an IMU -- see sample code below.
 
 <img width="400" src="https://github.com/user-attachments/assets/cdc9cae3-4421-4172-96c2-c1d4a9e53fe6">
 
@@ -37,5 +37,77 @@ and download the [Intel.RealSense.Viewer.exe](https://github.com/IntelRealSense/
 Future students will complete software development using the LiDAR, and this page will be updated accordingly. 
 
 Sample code, wrappers, and SDK resources can be found [here](https://dev.intelrealsense.com/docs/supported-platforms-and-languages) and [here](https://dev.intelrealsense.com/docs/sdk-knowledge-base).
+
+## Using the onboard IMU
+
+The L515 lidar also includes an IMU accessible through standard API methods.  Currently, the lidar reference frame maps onto the servicer reference frame as:
+
+lidar | servicer
+-- | --
+$x$-axis | negative $y$-axis
+$y$-axis | negative $z$-axis
+$z$-axis | positive $x$-axis
+
+A code snippet for streaming IMU values by UDP can be found below.
+
+<details>
+  <summary>Click to view the code block</summary>
+
+```python
+import pyrealsense2 as rs
+import socket
+import struct
+
+sock_send = socket.socket(socket.AF_INET,socket.SOCK_DGRAM)
+imu_server_address  = ('192.168.1.110',10097)
+
+pipeline = rs.pipeline()
+config = rs.config()
+
+config.enable_stream(rs.stream.accel)
+config.enable_stream(rs.stream.gyro)
+
+pipeline.start(config)
+
+loopCount = 0
+
+while True:
+
+    frames = pipeline.wait_for_frames()
+
+    accel_frame = frames.first_or_default(rs.stream.accel)
+    if accel_frame:
+        accel_data = accel_frame.as_motion_frame().get_motion_data()
+        xAccel = accel_data.x
+        yAccel = accel_data.y
+        zAccel = accel_data.z
+    else:
+        xAccel = 0
+        yAccel = 0
+        zAccel = 0
+
+    gyro_frame= frames.first_or_default(rs.stream.gyro)
+    if gyro_frame:
+        gyro_data = gyro_frame.as_motion_frame().get_motion_data()
+        xGyro = gyro_data.x
+        yGyro = gyro_data.y
+        zGyro = gyro_data.z
+    else:
+        xGyro = 0
+        yGyro = 0
+        zGyro = 0
+
+    imu_udp  = bytearray(struct.pack("ffffff", xAccel, yAccel, zAccel, xGyro, yGyro, zGyro))
+
+    sock_send.sendto(imu_udp, imu_server_address)
+
+    if loopCount < 100:
+        loopCount += 1
+    else:
+        loopCount = 0
+        print(f"xAccel={xAccel}, zAccel={zAccel}, yGyro={yGyro}.")
+```
+</details>
+
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
