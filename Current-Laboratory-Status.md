@@ -2,16 +2,16 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: January 16th, 2026 at 12:46 PM
+Last updated: June 10th, 2026 at 6:49 PM
 
 Component  | Status | Notes
 -- | -- | --
-RED Platform  | :yellow_circle: | Repairs in-progress; All primary components replaced, except for IMU and laser range finder; PhaseSpace Driver: 1545.
-BLACK Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
-BLUE Platform | :red_circle: | Out of service; Plumbing being replaced with a prototype copper/steel plumbing; Thruster breadboard was replaced Mar 04, 2024 with temporary breadboard; PhaseSpace Driver: Requires replacement
-ARM | :yellow_circle: | LEDs have been removed as only two PhaseSpace Drivers are available (currently used on RED and BLACK); LEDs currently stored in the bag-o-PhaseSpace supplies in the MISCELLANEOUS drawer
+RED (Chaser) Platform  | :green_circle: | Nominal; All hardware upgrades completed  PhaseSpace Driver: 1545.
+BLACK (Target) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
+BLUE (Obstacle) Platform | :green_circle: | Nominal; Phasespace Driver: 1423.
+Robotic Manipulator | :green_circle: | Nominal; 
 PhaseSpace | 🟢 | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
-Air Compressor | :green_circle: | Nominal;
+Air Compressor | :green_circle: | Nominal; Last Maintenance: September 2025
 Vision Development Station| :green_circle: | Nominal;
 
 
@@ -36,10 +36,16 @@ Vision Development Station| :green_circle: | Nominal;
 
 
 > [!WARNING]
-> All projects must be made in "SPOT 4.0.0-RC.4-Hotfix.1" or later to be compatible with the Jetson Xavier computers. Note, the newest version of the software is "SPOT 4.1.0 Release.1", and we recommend using this version. See [the release page](https://github.com/Carleton-SRCL/SPOT/releases) for more information and MATLAB version requirements.
+> All projects must be made in "SPOT 5.0 Pre-Release.1" or later to be compatible with the latest hardware changes. Note, the newest version of the software is "SPOT 5.0 Pre-Release.1", and we recommend using this version. See [the release page](https://github.com/Carleton-SRCL/SPOT/releases) for more information and MATLAB version requirements.
 
 > [!NOTE]
 > As a courtesy to fellow researchers, please refill the air tanks after you are done running experiments.
+
+> [!NOTE]
+> At the end of every day, the lab counter should look exactly like this, no exceptions. Keeping the lab in working order is everyone's responsibility!
+
+<img width="1317" height="551" alt="image" src="https://github.com/user-attachments/assets/1bab57af-b38d-490b-a646-46015d5dcf66" />
+
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
 
