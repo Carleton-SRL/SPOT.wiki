@@ -6,7 +6,7 @@ Last updated: June 10th, 2026 at 6:49 PM
 
 Component  | Status | Notes
 -- | -- | --
-RED (Chaser) Platform  | :green_circle: | Nominal; All hardware upgrades completed  PhaseSpace Driver: 1545.
+RED (Chaser) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 1545.
 BLACK (Target) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE (Obstacle) Platform | :green_circle: | Nominal; Phasespace Driver: 1423.
 Robotic Manipulator | :green_circle: | Nominal; 
