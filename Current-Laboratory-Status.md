@@ -44,7 +44,7 @@ Vision Development Station| :green_circle: | Nominal;
 > [!NOTE]
 > At the end of every day, the lab counter should look exactly like this, no exceptions. Keeping the lab in working order is everyone's responsibility!
 
-<img width="1317" height="551" alt="image" src="https://github.com/user-attachments/assets/1bab57af-b38d-490b-a646-46015d5dcf66" />
+<img width="1317" alt="image" src="https://github.com/user-attachments/assets/1bab57af-b38d-490b-a646-46015d5dcf66" />
 
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
