@@ -2,7 +2,7 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: June 10th, 2026 at 6:49 PM
+Last updated: June 17th, 2026 at 7:12 AM
 
 Component  | Status | Notes
 -- | -- | --
@@ -10,8 +10,8 @@ RED (Chaser) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 1545.
 BLACK (Target) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE (Obstacle) Platform | :green_circle: | Nominal; Phasespace Driver: 1423.
 Robotic Manipulator | :green_circle: | Nominal; 
-PhaseSpace | 🟢 | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
-Air Compressor | :green_circle: | Nominal; Last Maintenance: September 2025
+PhaseSpace | :green_circle: | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
+Air Compressor | :red_circle: | Out of Service; Regulator has failed and tanks cannot be charged to > 1,500 PSI; Last Maintenance: September 2025
 Vision Development Station| :green_circle: | Nominal;
 
 
