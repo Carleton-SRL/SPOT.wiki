@@ -11,7 +11,7 @@ BLACK (Target) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE (Obstacle) Platform | :green_circle: | Nominal; Phasespace Driver: 1423.
 Robotic Manipulator | :green_circle: | Nominal; 
 PhaseSpace | :green_circle: | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
-Air Compressor | :red_circle: | Out of Service; Regulator has failed and tanks cannot be charged to > 1,500 PSI; Last Maintenance: September 2025
+Air Compressor | :red_circle: | Nominal; Regulator replaced June 2026; Last Maintenance: September 2025
 Vision Development Station| :green_circle: | Nominal;
 
 
