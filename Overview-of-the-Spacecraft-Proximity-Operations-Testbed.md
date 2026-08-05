@@ -57,5 +57,42 @@ Finally, the vision suite also includes a [DVXplorer Micro](https://docs.inivati
 
 <img width="1403" alt="diagram-20250903" src="https://github.com/user-attachments/assets/e3671900-7b49-4c0c-bd90-831336f9181c" />
 
+## Latest Mass Properties
+**Table 1 Specifications of Spacecraft Proximity Operations Testbed components [G = gripper; RM = robotic manipulator (with gripper); DP = docking port (electromagnetic); SP = solar panels]**
+
+| Category | Property | Chaser (red) | Target (black) | Obstacle (blue) |
+| :--- | :--- | :---: | :---: | :---: |
+| Platform geometry | Length, width, and height | 0.3 m × 0.3 m × 0.3 m | 0.3 m × 0.3 m × 0.3 m | 0.3 m × 0.3 m × 0.3 m |
+| | Weight<sup>a</sup> | 12.852 kg | 11.896 kg | 11.418 kg |
+| | Inertia<sup>a</sup> | 0.222 kg &middot; m² | 0.208 kg &middot; m² | 0.198 kg &middot; m² |
+| | Center of mass<sup>a</sup> (*x*, *y*) | (0.0089 m, −0.0110 m) | (0.0116 m, −0.0141 m) | (0.0066 m, −0.0148 m) |
+| | Accessory add-ons | G, RM, SP | DP, SP | SP |
+| Platform propulsion and air bearings | Propellant | Air | Air | Air |
+| | Number of thrusters | 8 | 8 | 8 |
+| | Maximum thrust (single axis) | 0.25 N | 0.25 N | 0.25 N |
+| | Thruster operating pressure | 80 psig | 80 psig | 80 psig |
+| | Number of air bearings | 3 | 3 | 3 |
+| | Air bearing operating pressure | 60 psig | 60 psig | 60 psig |
+| | Actuators | Solenoid valves | Solenoid valves | Solenoid valves |
+| Dynamixel MX-64 | Stall torque (12 V) | 6 Nm | — — | — — |
+| | No-load speed | 63 rpm | — — | — — |
+| | Weight | 126 g | — — | — — |
+| | Resolution | 0.088° | — — | — — |
+
+| Category | Property | Value |
+| :--- | :--- | :---: |
+| Vision system (ZED 2) | Output resolution | Max. 2 × (2208 × 1242) @ 15 frames/s |
+| | Field of view | Max. 110°(H) × 70°(V) × 120°(D) |
+| | Depth range | 0.3 to 20 m |
+| | Depth accuracy | &lt;5% up to 15 m |
+| | Weight | 166 g |
+| PhaseSpace Impulse X2E motion capture | Number of cameras | 10 |
+| | Capture rate | Max. 960 frames/s |
+| | Tracking precision | 0.01 mm |
+| MATLAB® Simulink | Diagram base rate | Min. 20 Hz–Max. 960 Hz |
+
+<sup>a</sup>Platform properties include a 1.352 kg air tank and exclude all docking hardware and accessories.<br>
+N&middot;m: a measure of torque.
+
 
 **[Click here to go HOME](https://github.com/Carleton-SRCL/SPOT/wiki)**
