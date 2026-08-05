@@ -2,7 +2,7 @@
 <!-- $\&#x1F7E2$ : use this for a green circle -->
 <!-- $\&#x1F7E1$ : use this for a yellow circle -->
 
-Last updated: June 17th, 2026 at 7:12 AM
+Last updated: August 5th, 2026 at 1:34 PM
 
 Component  | Status | Notes
 -- | -- | --
@@ -11,7 +11,7 @@ BLACK (Target) Platform  | :green_circle: | Nominal; PhaseSpace Driver: 14D0.
 BLUE (Obstacle) Platform | :green_circle: | Nominal; Phasespace Driver: 1423.
 Robotic Manipulator | :green_circle: | Nominal; 
 PhaseSpace | :green_circle: | Nominal; Hub replaced: August 19, 2025; Last calibrated: Mar 14, 2025
-Air Compressor | :red_circle: | Not Functional; Regulator replaced June 2026; Last Maintenance: September 2025; Dry air filter broken
+Air Compressor | :green_circle: | Nominal; Regulator replaced June 2026; Last Maintenance: September 2025; Dry air filter removed July 21st, 2026
 Vision Development Station| :green_circle: | Nominal;
 
 
